@@ -7,11 +7,11 @@ keywords: ['Dume Pilot troubleshooting', 'Pilot not working', 'macOS permissions
 ---
 
 <AccordionGroup>
-  <Accordion title="I don't see the Pilot button or the Dume Pilot settings tab">
-    Pilot is in Cowork desktop 4.3 and later, on Macs with Apple Silicon. It isn't in the web app or on Windows. Check your version under **Settings → Desktop App** and update if needed.
+  <Accordion title="I don't see the Pilot button, or the Dume Pilot tab says it's macOS only">
+    Pilot is in Cowork desktop 4.3 and later, on Macs with Apple Silicon. It isn't in the web app or on Windows. On Windows the **Dume Pilot** settings tab is there, but it only says Pilot is available on macOS for now. Check your version under **Settings → Cowork** and update if needed.
   </Accordion>
   <Accordion title="&quot;Dume could not start listening&quot;">
-    The most common cause is the OpenAI key. Open **Settings → AI providers** and check that an OpenAI key is there and shows **Working**. Use **Test** to check it again, or **Replace key** if it was rejected. Your OpenAI account also needs billing set up and access to OpenAI's live voice model.
+    The most common cause is the OpenAI key. Open **Settings → AI providers** and check that an OpenAI key is there and shows **Working**. Use **Test** to check it again, or **Replace key** if it was rejected. If the key works for chat but Pilot still won't start, check in your OpenAI account that billing is set up and that the account can use OpenAI's live voice models.
 
     If the page says using your own API keys is turned off, Pilot can't start until it's turned back on.
   </Accordion>
@@ -25,13 +25,16 @@ keywords: ['Dume Pilot troubleshooting', 'Pilot not working', 'macOS permissions
     Allow **Dume Pilot** under **System Settings → Privacy & Security → Screen Recording**, then quit and reopen Dume. If you chose **Voice only**, Pilot doesn't get live video; turn on **Share my screen** in **Settings → Dume Pilot** if you want it to.
   </Accordion>
   <Accordion title="Pilot talks but doesn't click or type">
-    Allow **Dume Pilot** under **System Settings → Privacy & Security → Accessibility**. Also check you didn't choose **Don't Allow** for that app: Pilot can't act in an app you declined. Ask it again and choose **Allow This Conversation**.
+    Allow **Dume Pilot** under **System Settings → Privacy & Security → Accessibility**. Also check you didn't choose **Don't Allow** for that app. Pilot can't act in an app you declined, and it won't ask again in the same conversation. Stop Pilot, start a new conversation, ask again, and choose **Allow This Conversation**.
   </Accordion>
   <Accordion title="A permission is switched on, but Pilot still says it's missing">
     macOS sometimes holds on to an old entry. In the relevant list under **Privacy & Security**, switch **Dume Pilot** off and on again, or select it, remove it with the minus button and add it back by dragging the icon from Pilot's permission guide. Then quit and reopen Dume.
   </Accordion>
   <Accordion title="The shortcut doesn't do anything">
     Another app may already be using that combination. Pick a different one under **Settings → Dume Pilot → Shortcut**. The shortcut only works while Dume is running; turn on **Start Dume at login** to keep it available.
+  </Accordion>
+  <Accordion title="Pressing Escape twice doesn't stop Pilot">
+    The double-Escape gesture needs the Accessibility permission. Until it's allowed, stop Pilot with the stop button on the pill, the shortcut, or the Dume menu bar icon.
   </Accordion>
   <Accordion title="Pilot won't type into a field">
     If a password field has the keyboard, macOS blocks other apps from typing and Pilot stops on purpose. Type the password yourself, then ask Pilot to carry on.
@@ -46,8 +49,8 @@ keywords: ['Dume Pilot troubleshooting', 'Pilot not working', 'macOS permissions
     Tell it what went wrong ("that was the wrong button, use the one labelled Export") and it tries again. Some apps describe very little of their interface to macOS, and Pilot is less precise in those. Naming the app and the exact label of what you want helps.
   </Accordion>
   <Accordion title="I was charged more than I expected by OpenAI">
-    A conversation bills your key for as long as it is open, including while nobody is talking. Stop Pilot with Escape twice when you're done. You can see usage and set spending limits in your OpenAI account.
+    A conversation can keep costing money for as long as it is open, so stop Pilot with Escape twice when you're done. OpenAI sets the rates. You can see usage and set spending limits in your OpenAI account.
   </Accordion>
 </AccordionGroup>
 
-Still stuck? Run **Diagnostics** under **Settings → Advanced**; see [Troubleshooting](/account-settings/troubleshooting).
+Still stuck? Click **Run Diagnostics** under **Settings → Advanced**; see [Troubleshooting](/account-settings/troubleshooting).
