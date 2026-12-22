@@ -1,61 +1,101 @@
 ---
 title: "Use Your Own API Keys"
 sidebarTitle: "AI Providers"
-description: "Connect your own OpenAI, Anthropic, Google or other provider account in Cowork desktop, so requests are billed by the provider instead of using Dume credits."
+description: "Bring your own key (BYOK): connect OpenAI, Anthropic, Google, or another AI provider to Cowork desktop and pay them directly instead of using Dume credits."
 icon: "key"
-keywords: ['BYOK', 'bring your own key', 'API key', 'AI providers', 'OpenAI key', 'Anthropic', 'Ollama', 'custom endpoint']
+keywords: ['BYOK', 'bring your own key', 'API key', 'AI providers', 'custom endpoint', 'OpenAI', 'Anthropic', 'Google', 'GitHub Copilot', 'OpenRouter', 'Ollama', 'LM Studio', 'local models', 'Dume credits']
 ---
 
-Cowork desktop lets you bring your own API keys. Add a key for OpenAI, Anthropic, Google or one of hundreds of other providers, and you can chat with that provider's models from Dume. Requests go directly from your computer to the provider and are billed by them; they don't use Dume [credits](/account-settings/billing-and-plans).
+Already pay for an AI provider? Connect that account to [Cowork desktop](/product/dume-cowork) and use its models in Dume. This is often called "bring your own key", or BYOK. It works on every Dume plan, including Free.
 
-An OpenAI key is also what [Dume Pilot](/pilot/overview) runs on.
+- Your provider bills you for these models. They don't use [Dume credits](/account-settings/billing-and-plans).
+- Requests go straight from your computer to the provider.
+- Your models work in chats and in every [Dume Office](/office/overview) editor.
+- An OpenAI key is also what Dume Pilot, the voice assistant for Mac, runs on.
 
-{/* TODO: Phase 3 screenshot — Settings, AI providers tab with one key connected */}
-
-<Info>
-AI providers is a Cowork desktop setting. It isn't in the web app.
-</Info>
+{/* TODO: screenshot — Settings, AI providers with one connected key */}
 
 ## Add a key
 
 <Steps>
-  <Step title="Open Settings → AI providers">
-    Under **Add a provider**, search for the provider you want.
+  <Step title="Get an API key from your provider">
+    You create it on the provider's own website, usually under "API keys". Most providers ask you to set up billing there first.
   </Step>
-  <Step title="Add the key, or sign in">
-    Most providers take an API key: click **Add key**, paste it, and save. Some let you **Sign in** with your account in your browser instead.
+  <Step title="Open AI providers">
+    In Dume, go to **Settings → AI providers**.
   </Step>
-  <Step title="Let Dume test it">
-    Saving sends one short test request to check the key. A key the provider rejects isn't kept.
+  <Step title="Choose your provider">
+    Find it under **Add a provider** and click **Add key**. OpenAI, Anthropic, Google, OpenRouter, Mistral, Groq, DeepSeek, Azure, and Amazon Bedrock are there, along with many more.
+  </Step>
+  <Step title="Paste the key and save">
+    Dume sends one short test request to check that the key works. If the provider rejects it, the key isn't saved.
   </Step>
 </Steps>
 
-Connected providers appear under **Your keys** with a status:
+Your provider's models now appear in the model picker under **Your API keys**. See [Choosing a model](/features/multiple_llm).
+
+Connected providers are listed under **Your keys** with a status:
 
 | Status | Meaning |
 |---|---|
-| **Working** | The last test succeeded |
-| **Key rejected** | The provider refused the key. Replace it |
-| **Not verified** | The key is saved but hasn't been tested successfully yet |
+| **Working** | The last test succeeded. |
+| **Key rejected** | The provider refused the key. Choose **Replace key**. |
+| **Not verified** | The key is saved but hasn't passed a test yet. Choose **Test**. |
 
-From there you can **Test** a key again, **Replace key**, or **Remove** it.
+## Sign in instead of using a key
 
-## Use your models
+Some providers, such as GitHub Copilot, let you sign in with your account. Choose **Sign in**, finish in your browser, and come back to Dume.
 
-Once a provider is connected, its models appear in the model picker in the composer alongside Dume's own. Pick one per message, the same as any other model. See [Choosing a model](/features/multiple_llm).
+## Run AI on your own computer
 
-## Add a custom endpoint
+Dume can use models running in Ollama, LM Studio, vLLM, or any other server that works like OpenAI's API, including one your company runs.
 
-**Add a custom endpoint** connects any OpenAI-compatible server, such as Ollama, LM Studio, vLLM or your company's own gateway. Give it a name and base URL, an API key if it needs one, and either load the model list from the endpoint or type the model names in, one per line.
+<Steps>
+  <Step title="Choose Add a custom endpoint">
+    It's under **Settings → AI providers**.
+  </Step>
+  <Step title="Enter the address">
+    Give it a name and the **Base URL**. For Ollama on the same computer, that's usually `http://localhost:11434/v1`.
+  </Step>
+  <Step title="Load the models">
+    Click **Load from endpoint**, or type the model names yourself, one per line.
+  </Step>
+</Steps>
 
-## What still runs on Dume
+<Warning>
+Pick a model that supports tool calling. Without it, a model can chat but can't work with your files, browser, or connected tools.
+</Warning>
 
-Your key covers the model's replies. Web search, image generation and your [connected integrations](/integrations/overview) still run on Dume.
+## What you pay
 
-## Where your key is kept
+The model picker shows your provider's price per million tokens where it's known. During a chat, the **Context** panel shows the estimated cost so far. It's an estimate from the provider's published prices, so treat your provider's own bill as the final number.
 
-Your key is stored encrypted on your computer and is only sent to the provider it belongs to. If you sign in instead of pasting a key, the sign-in is stored on your computer only.
+Web search, image generation, and your connected integrations still run on Dume, whichever model you use.
 
-<Note>
-If the page says using your own API keys is turned off, your saved keys are kept and will work again when it's turned back on.
-</Note>
+## Where your own models don't work
+
+- **Routines** use Dume's models only.
+- **The web app** doesn't have this setting. Your keys stay on the computer where you added them, so add them again on a second computer.
+
+## Your key's safety
+
+- Your key is stored encrypted on your computer and only sent to that provider.
+- Logging out of Dume removes your keys and sign-ins from it. Have them ready for when you log back in.
+- To stop using one sooner, click **Remove** in **Settings → AI providers**. To cancel the key itself, delete it on the provider's website.
+
+## If something isn't working
+
+<AccordionGroup>
+  <Accordion title="The key was rejected">
+    Copy the whole key again, without spaces. Then check on the provider's website that the key is active and that billing is set up.
+  </Accordion>
+  <Accordion title="The key shows as Not verified">
+    Dume couldn't confirm it, for example because the provider didn't answer. Click **Test** to try again.
+  </Accordion>
+  <Accordion title="The models aren't in the picker">
+    Check that the provider is listed under **Your keys**. If one model is missing, look under **Show hidden models** in the picker.
+  </Accordion>
+  <Accordion title="A custom endpoint won't connect">
+    Make sure the app running the model is open and that the address starts with `http://` or `https://`.
+  </Accordion>
+</AccordionGroup>
