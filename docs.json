@@ -188,6 +188,7 @@
         "group": "Core Workspace",
         "pages": [
           "core-workspace/sessions",
+          "core-workspace/workspace",
           "core-workspace/voice-mode",
           "core-workspace/history",
           "features/multiple_llm"
@@ -208,7 +209,10 @@
           "office/docs",
           "office/sheets",
           "office/slides",
-          "office/pdf"
+          "office/pdf",
+          "office/markdown",
+          "office/html",
+          "office/whiteboard"
         ]
       },
       {
@@ -272,6 +276,7 @@
           "account-settings/billing-and-plans",
           "account-settings/credit-cost-guide",
           "account-settings/desktop-app",
+          "account-settings/ai-providers",
           "account-settings/troubleshooting"
         ]
       },

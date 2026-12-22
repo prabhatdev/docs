@@ -8,6 +8,17 @@ Dume.ai is an AI executive assistant you talk to like a person. It reads your in
 - [Connect Tools](/getting-started/connect-your-first-tool) - Link your first integration
 - [Chat Interface](/getting-started/chat-interface) - Learn to communicate with your AI assistant
 
+## Dume Office and files (Cowork desktop)
+- [Dume Office](/office/overview) - Seven native editors with Dume's AI copilot built in
+- [Docs](/office/docs), [Sheets](/office/sheets), [Slides](/office/slides), [PDF](/office/pdf) - Real .docx, .xlsx, .pptx, and .pdf files
+- [Markdown](/office/markdown) - Linked plain-text notes
+- [HTML](/office/html) - Web pages, edited visually or in code
+- [Whiteboard](/office/whiteboard) - Flowcharts, mind maps, and org charts
+- [Workspace](/core-workspace/workspace) - Search inside files on your computer and ask questions across starred files
+
+## Models
+- [Choosing a model](/features/multiple_llm) - Dume's models, favorites, and credit use
+
 ## Integrations
 - [Gmail](/integrations/gmail) - Email summarization, triage, search, and drafting
 - [Google Calendar](/integrations/calendar) - Scheduling and meeting management

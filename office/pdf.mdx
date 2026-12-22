@@ -15,14 +15,14 @@ Dume PDF opens, reads, and edits real `.pdf` files on your machine in Cowork des
 ## Opening a PDF
 
 - **Ask in chat**: attach or reference a PDF and ask Dume to work on it; it opens in Dume PDF.
-- **New File** inside Dume Office if you're building a PDF from other content.
-- **Open an existing `.pdf`** from Cowork; it launches in Dume PDF already editable.
+- **New → PDF** on the [Workspace page](/core-workspace/workspace) if you're building a PDF from other content.
+- **Open an existing `.pdf`** with **Open file** on the Workspace page; it launches in Dume PDF already editable.
 
 See [Dume Office](/office/overview) for all three entry points in detail.
 
 ## What the copilot can do
 
-Because the copilot has the PDF open, it can do anything you'd otherwise do by hand: summarize a long document, answer questions about what's in it, fill out a form, or edit the text directly instead of you exporting it elsewhere first. Point it at a specific page or section rather than the whole file for a tighter result.
+Because the copilot has the PDF open, it can do anything you'd otherwise do by hand: summarize a long document, answer questions about what's in it, fill out a form, or edit the text directly instead of you exporting it elsewhere first. Point it at a specific page or section rather than the whole file for a tighter result, or select the text and choose [Ask AI](/office/overview#ask-about-a-selection).
 
 ```
 Summarize this PDF in five bullet points
@@ -32,6 +32,25 @@ Edit page 2 to fix the typo in the second paragraph
 Pull the line items from this invoice into a table
 ```
 
-## A note on scanned documents
+To show the copilot a chart, table, or part of a scan, use **Select region for AI** and drag a box around it.
 
-Editing and Q&A work best on PDFs that already contain real text (exported from a document, not a photo or scan). A scanned PDF may need OCR to work reliably; if Dume can't read text from a page, that's usually why.
+The toolbar has shortcuts for common jobs, including **AI Summarize**, **AI Key Points**, **AI Fill Form**, and **AI Review Summary**, which goes through the comments in a document and lists what still needs a decision.
+
+## Doing it yourself
+
+- **Mark up**: highlight, underline, strike through, and add comments.
+- **Organize pages**: rotate, delete, reorder, crop, split, and merge pages, or extract some into a new PDF.
+- **Protect and sign**: set a password, or sign with a digital certificate (`.p12` or `.pfx`).
+- **Save As**: keep the original and save your changes as a new file.
+
+## Scanned documents
+
+A scanned page is a picture, so there's no text to select, search, or edit until Dume recognizes it.
+
+**On a Mac**, choose **Recognize text** to read every scanned page. This happens on your computer, using the text recognition built into macOS. Then save the PDF to keep the text in the file, so you and [file search](/core-workspace/workspace) can find it later.
+
+**On Windows**, text recognition isn't available yet. You can still drag a box around part of a page with **Select region for AI** and ask about it.
+
+<Note>
+Recognition works best on clear, straight scans. Check names and numbers against the page.
+</Note>
