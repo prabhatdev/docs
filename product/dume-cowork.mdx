@@ -1,7 +1,7 @@
 ---
 title: "Dume Cowork"
 sidebarTitle: "Dume Cowork"
-description: "Dume Cowork is the desktop version of Dume: local file access, browser automation, Dume Pilot voice control on Mac, your own API keys, a Skill Library, on-device routines, and WhatsApp control."
+description: "Dume Cowork is the desktop version of Dume: local file access, seven file editors, file search, browser automation, Dume Pilot voice control on Mac, your own API keys, a Skill Library, on-device routines, and WhatsApp control."
 keywords: ['Dume Cowork', 'desktop AI assistant', 'WhatsApp AI assistant', 'Electron app']
 "og:title": "Dume Cowork - Desktop AI Assistant"
 "og:description": "The desktop app for Dume: the same assistant as the web app, plus local file access, browser automation, a Skill Library, and on-device routines."
@@ -18,7 +18,10 @@ Dume Cowork is the desktop app version of Dume, for macOS and Windows. It's the 
     Point Dume at a folder on your machine and it can read, organize, and write files there directly, not just talk about them.
   </Card>
   <Card title="Dume Office" icon="file-word">
-    Native Docs, Sheets, Slides, and PDF editors with the AI copilot built in, for real local `.docx`/`.xlsx`/`.pptx`/`.pdf` files. Beta. See [Dume Office](/office/overview).
+    Seven native editors with the AI copilot built in: Docs, Sheets, Slides, PDF, Markdown, HTML, and Whiteboard. Beta. See [Dume Office](/office/overview).
+  </Card>
+  <Card title="File search and answers" icon="folder-magnifying-glass">
+    Search inside the documents on your computer, and ask questions across the ones you star. See [Workspace](/core-workspace/workspace).
   </Card>
   <Card title="Browser automation" icon="window-maximize">
     The agent-browser skill drives an actual browser session (navigate, click, fill forms, scrape) and can optionally reuse your existing Chrome profile, so you don't lose your logins. See [Control the browser](/do-work-with-it/control-the-browser).
@@ -87,6 +90,6 @@ Use WhatsApp for describing what you want; if a task needs a specific file path 
     Cowork can act on your actual filesystem and browser, and on a Mac the apps on your screen, not just generate text about them, on top of the Skill Library and local routines the web app doesn't have.
   </Accordion>
   <Accordion title="Does Dume see my whole computer?">
-    No. Dume works within the folders and browser sessions you point it at for a given task; it doesn't have standing access to your entire filesystem. [Dume Pilot](/pilot/overview) is the exception by design: during a Pilot conversation it can see your screen if you chose to share it, and it asks before using each app. See [Privacy and control](/pilot/privacy-and-control).
+    No. Dume works within the folders and browser sessions you point it at. File search covers only the folders you add, Dume's own folder, your recent documents, and files you star; see [Workspace](/core-workspace/workspace#choose-whats-searched). [Dume Pilot](/pilot/overview) is the exception by design: during a Pilot conversation it can see your screen if you chose to share it, and it asks before using each app. See [Privacy and control](/pilot/privacy-and-control).
   </Accordion>
 </AccordionGroup>

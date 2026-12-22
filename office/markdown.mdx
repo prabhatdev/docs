@@ -1,0 +1,58 @@
+---
+title: "Dume Markdown"
+sidebarTitle: "Markdown"
+description: "Write linked notes as plain files on your computer, with tables, diagrams, and math, and Dume's AI copilot built in."
+icon: "markdown"
+keywords: ['Dume Markdown', 'markdown editor', 'AI notes', 'linked notes', 'wiki links', 'Obsidian', 'graph view', 'Cowork desktop']
+---
+
+<Note>Part of [Dume Office](/office/overview), currently in **beta**.</Note>
+
+Dume Markdown is for notes and plain-text documents. Each note is an ordinary `.md` file on your computer, so any other app that reads Markdown can open it too. You see formatted text while you write, and you don't need to know Markdown to use it.
+
+{/* TODO: screenshot — Dume Markdown with a note, the outline, and the AI panel */}
+
+## Opening a note
+
+- **Describe it**: on the [Workspace page](/core-workspace/workspace), choose **Create**, set the file type to **Markdown**, and type what you want written.
+- **Start blank**: **New → Markdown** on the Workspace page.
+- **Open a file**: **Open file → Markdown** opens `.md`, `.markdown`, `.txt`, and `.json` files.
+
+## Writing
+
+Type `/` on an empty line to insert a heading, list, table, picture, formula, or diagram. Diagrams use Mermaid and formulas use LaTeX. Choose **Source** to see and edit the raw Markdown.
+
+## Linking notes together
+
+Type `[[` and pick a note to link to it. If the note doesn't exist yet, you can create it from the same menu. Then use:
+
+- **Backlinks** to see every note that links to the one you have open.
+- **Tags** to browse the `#tags` in your notes.
+- **Graph view** to see how all your notes connect.
+
+These links use the same `[[ ]]` format as Obsidian, so notes you wrote there work here.
+
+<Info>
+Links, tags, and the graph cover one folder at a time. For a note saved in Dume's own folder, that's the whole Dume folder. For a note anywhere else, it's the folder the note is in. Keep related notes together, up to 2,000 per folder.
+</Info>
+
+## What the copilot can do
+
+The toolbar has shortcuts for common jobs:
+
+- **AI Summarize** pulls out the key points.
+- **AI Polish** makes the writing clearer.
+- **AI Format** fixes headings, lists, and spacing without changing your words.
+- **AI Mind Map** turns the note into a mind map you can insert into the note or export.
+
+You can also ask for anything else in the AI panel, or select a passage and use [Ask AI](/office/overview#ask-about-a-selection):
+
+```
+Turn these meeting notes into decisions and next steps
+Add a table comparing the three options
+Break these tasks into smaller steps
+```
+
+## Exporting
+
+Export a note as Word, PDF, or images. **Convert and Open in Docs** makes a Word copy and opens it in [Dume Docs](/office/docs).

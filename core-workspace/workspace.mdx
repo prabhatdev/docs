@@ -1,0 +1,107 @@
+---
+title: "Workspace: Create, Find, and Ask Your Files"
+sidebarTitle: "Workspace"
+description: "Create documents, search inside the files on your computer, and ask questions across the ones you star. Cowork desktop only."
+icon: "folder-magnifying-glass"
+keywords: ['workspace', 'file search', 'search inside files', 'ask your files', 'starred files', 'chat with documents', 'recent files', 'Cowork desktop']
+---
+
+The Workspace page is where your files live in [Cowork desktop](/product/dume-cowork). Open it from **Workspace** in the sidebar to create something new, get back to a recent file, search inside your documents, or ask a question about them.
+
+{/* TODO: screenshot — Workspace page with the Create / Ask files box and recent files */}
+
+<Warning>
+Workspace works with files on your computer, so it's only in Cowork desktop, not the web app.
+</Warning>
+
+## Create something new
+
+<Steps>
+  <Step title="Choose Create">
+    Use the box at the top of the page.
+  </Step>
+  <Step title="Pick a file type">
+    Docs, Slides, Sheets, PDF, Markdown, HTML, or Whiteboard.
+  </Step>
+  <Step title="Say what you want">
+    Dume opens the matching [Dume Office](/office/overview) editor and starts working on it there.
+  </Step>
+</Steps>
+
+To start with an empty file instead, use **New**. To open one that's already on your computer, use **Open file**.
+
+## Search inside your files
+
+Type a few words into **Search your files**. Dume looks at file names, folder names, and the text inside each document, and shows the passage where your words appear.
+
+- Put words in quotes to find an exact phrase: `"payment terms"`
+- Put a minus sign before a word to leave it out: `invoice -draft`
+
+### Choose what's searched
+
+Dume doesn't search your whole computer. It covers:
+
+- the folders you add under **Folders to search**
+- Dume's own folder
+- documents you opened recently in Dume Office
+- files you starred
+
+Choose **Add folder** to include more. You can't add a whole disk or your whole home folder, so pick a folder inside it. New files can take a moment to show up while Dume reads them.
+
+### What can be found
+
+| | |
+|---|---|
+| **File types** | PDF, Word (`.docx`, `.doc`), Excel (`.xlsx`), PowerPoint (`.pptx`, `.ppt`), Markdown, HTML, whiteboards, `.txt`, and `.csv` |
+| **Large files** | Files over 64 MB are found by name only. |
+| **Very long files** | The first million characters are searched. |
+| **Scanned PDFs** | A scan is a picture, so its words can't be found until you [recognize the text](/office/pdf#scanned-documents) and save the file. |
+
+<Info>
+Search matches words, not meaning. If "revenue" finds nothing, try "sales".
+</Info>
+
+## Star files and ask about them
+
+<Steps>
+  <Step title="Star the files that matter">
+    Click the star next to a file. Starred files get their own tab on the Workspace page.
+  </Step>
+  <Step title="Choose Ask files">
+    Switch the box at the top from **Create** to **Ask files**.
+  </Step>
+  <Step title="Ask your question">
+    Dume starts a new chat, reads your starred files, and answers from them.
+  </Step>
+</Steps>
+
+```
+What did we agree with Acme on payment terms?
+Compare the pricing in these three proposals
+Which of these reports mentions the Berlin office?
+```
+
+Dume can say which file an answer came from, and which page for a PDF. Check the source before you rely on something important.
+
+You don't have to start from the Workspace page. In any Cowork chat you can say "find the contract that mentions a notice period" and Dume searches the same files.
+
+## Privacy
+
+The search index is built and kept on your computer, and searching doesn't send your files anywhere. Asking is different: to answer, Dume sends the parts it reads to the AI model you're using, the same as when you share text in a chat.
+
+## If you can't find a file
+
+<AccordionGroup>
+  <Accordion title="The file is in a folder Dume doesn't search">
+    Check **Folders to search** and add the folder, or star the file.
+  </Accordion>
+  <Accordion title="The file is new or just changed">
+    Wait until the "Indexing your files" message is gone, then search again.
+  </Accordion>
+  <Accordion title="Only the name is found, not the words inside">
+    The file may be over 64 MB, or it may be a scanned PDF. See the table above.
+  </Accordion>
+  <Accordion title="A starred file says File not found">
+    It was moved, renamed, or deleted. Star it again in its new place.
+  </Accordion>
+</AccordionGroup>
