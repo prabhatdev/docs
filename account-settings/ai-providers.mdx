@@ -1,0 +1,61 @@
+---
+title: "Use Your Own API Keys"
+sidebarTitle: "AI Providers"
+description: "Connect your own OpenAI, Anthropic, Google or other provider account in Cowork desktop, so requests are billed by the provider instead of using Dume credits."
+icon: "key"
+keywords: ['BYOK', 'bring your own key', 'API key', 'AI providers', 'OpenAI key', 'Anthropic', 'Ollama', 'custom endpoint']
+---
+
+Cowork desktop lets you bring your own API keys. Add a key for OpenAI, Anthropic, Google or one of hundreds of other providers, and you can chat with that provider's models from Dume. Requests go directly from your computer to the provider and are billed by them; they don't use Dume [credits](/account-settings/billing-and-plans).
+
+An OpenAI key is also what [Dume Pilot](/pilot/overview) runs on.
+
+{/* TODO: Phase 3 screenshot — Settings, AI providers tab with one key connected */}
+
+<Info>
+AI providers is a Cowork desktop setting. It isn't in the web app.
+</Info>
+
+## Add a key
+
+<Steps>
+  <Step title="Open Settings → AI providers">
+    Under **Add a provider**, search for the provider you want.
+  </Step>
+  <Step title="Add the key, or sign in">
+    Most providers take an API key: click **Add key**, paste it, and save. Some let you **Sign in** with your account in your browser instead.
+  </Step>
+  <Step title="Let Dume test it">
+    Saving sends one short test request to check the key. A key the provider rejects isn't kept.
+  </Step>
+</Steps>
+
+Connected providers appear under **Your keys** with a status:
+
+| Status | Meaning |
+|---|---|
+| **Working** | The last test succeeded |
+| **Key rejected** | The provider refused the key. Replace it |
+| **Not verified** | The key is saved but hasn't been tested successfully yet |
+
+From there you can **Test** a key again, **Replace key**, or **Remove** it.
+
+## Use your models
+
+Once a provider is connected, its models appear in the model picker in the composer alongside Dume's own. Pick one per message, the same as any other model. See [Choosing a model](/features/multiple_llm).
+
+## Add a custom endpoint
+
+**Add a custom endpoint** connects any OpenAI-compatible server, such as Ollama, LM Studio, vLLM or your company's own gateway. Give it a name and base URL, an API key if it needs one, and either load the model list from the endpoint or type the model names in, one per line.
+
+## What still runs on Dume
+
+Your key covers the model's replies. Web search, image generation and your [connected integrations](/integrations/overview) still run on Dume.
+
+## Where your key is kept
+
+Your key is stored encrypted on your computer and is only sent to the provider it belongs to. If you sign in instead of pasting a key, the sign-in is stored on your computer only.
+
+<Note>
+If the page says using your own API keys is turned off, your saved keys are kept and will work again when it's turned back on.
+</Note>

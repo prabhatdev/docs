@@ -9,7 +9,6 @@
   },
   "appearance": {
     "default": "light"
-    
   },
   "icons": {
     "library": "fontawesome"
@@ -197,8 +196,20 @@
         "group": "Do Work With It",
         "pages": [
           "do-work-with-it/control-the-browser",
+          "do-work-with-it/control-your-mac",
           "do-work-with-it/cross-session-memory",
           "do-work-with-it/what-uses-credits"
+        ]
+      },
+      {
+        "group": "Dume Pilot",
+        "pages": [
+          "pilot/overview",
+          "pilot/setup",
+          "pilot/using-pilot",
+          "pilot/privacy-and-control",
+          "pilot/settings",
+          "pilot/troubleshooting"
         ]
       },
       {
@@ -272,6 +283,7 @@
           "account-settings/billing-and-plans",
           "account-settings/credit-cost-guide",
           "account-settings/desktop-app",
+          "account-settings/ai-providers",
           "account-settings/troubleshooting"
         ]
       },

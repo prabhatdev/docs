@@ -1,7 +1,7 @@
 ---
 title: "Dume Cowork"
 sidebarTitle: "Dume Cowork"
-description: "Dume Cowork is the desktop version of Dume: local file access, browser automation, a Skill Library, on-device routines, and WhatsApp control."
+description: "Dume Cowork is the desktop version of Dume: local file access, browser automation, Dume Pilot voice control on Mac, your own API keys, a Skill Library, on-device routines, and WhatsApp control."
 keywords: ['Dume Cowork', 'desktop AI assistant', 'WhatsApp AI assistant', 'Electron app']
 "og:title": "Dume Cowork - Desktop AI Assistant"
 "og:description": "The desktop app for Dume: the same assistant as the web app, plus local file access, browser automation, a Skill Library, and on-device routines."
@@ -23,6 +23,12 @@ Dume Cowork is the desktop app version of Dume, for macOS and Windows. It's the 
   <Card title="Browser automation" icon="window-maximize">
     The agent-browser skill drives an actual browser session (navigate, click, fill forms, scrape) and can optionally reuse your existing Chrome profile, so you don't lose your logins. See [Control the browser](/do-work-with-it/control-the-browser).
   </Card>
+  <Card title="Dume Pilot" icon="wand-magic-sparkles">
+    Talk to Dume and it sees your screen and uses your Mac for you: opening apps, clicking and typing while you watch. Mac only, and runs on your own OpenAI key. See [Dume Pilot](/pilot/overview).
+  </Card>
+  <Card title="Your own API keys" icon="key">
+    Connect your own OpenAI, Anthropic, Google or other provider account and be billed by them instead of using Dume credits. See [Use your own API keys](/account-settings/ai-providers).
+  </Card>
   <Card title="Skill Library" icon="puzzle-piece">
     Manage bundled skills and build your own locally; not available on web. See [Skills](/skills/overview).
   </Card>
@@ -38,7 +44,7 @@ Dume Cowork is the desktop app version of Dume, for macOS and Windows. It's the 
     First launch walks you through a short onboarding: an intro, then linking [WhatsApp](/interfaces/whatsapp), then a settings step before you land on the dashboard.
   </Step>
   <Step title="Grant system permissions">
-    macOS and Windows both ask for explicit permission before Dume can use your microphone (for voice mode and dictation) or, if you use browser automation, access accessibility features. You can review or change these later in [Desktop app settings](/account-settings/desktop-app).
+    macOS and Windows both ask for explicit permission before Dume can use your microphone (for voice mode and dictation) or, if you use browser automation, access accessibility features. You can review or change these later in [Desktop app settings](/account-settings/desktop-app). On a Mac, [Dume Pilot](/pilot/setup) asks for Microphone, Screen Recording and Accessibility the first time you start it.
   </Step>
   <Step title="Connect your tools">
     Same as the web app: see [Connect your first tool](/getting-started/connect-your-first-tool).
@@ -78,9 +84,9 @@ Use WhatsApp for describing what you want; if a task needs a specific file path 
     No. Cowork keeps running in your system tray so background sessions and local routines keep going. Quit from the tray icon to actually exit.
   </Accordion>
   <Accordion title="Is this different from a regular chat AI?">
-    Cowork can act on your actual filesystem and browser, not just generate text about them, on top of the Skill Library and local routines the web app doesn't have.
+    Cowork can act on your actual filesystem and browser, and on a Mac the apps on your screen, not just generate text about them, on top of the Skill Library and local routines the web app doesn't have.
   </Accordion>
   <Accordion title="Does Dume see my whole computer?">
-    No. Dume works within the folders and browser sessions you point it at for a given task; it doesn't have standing access to your entire filesystem.
+    No. Dume works within the folders and browser sessions you point it at for a given task; it doesn't have standing access to your entire filesystem. [Dume Pilot](/pilot/overview) is the exception by design: during a Pilot conversation it can see your screen if you chose to share it, and it asks before using each app. See [Privacy and control](/pilot/privacy-and-control).
   </Accordion>
 </AccordionGroup>

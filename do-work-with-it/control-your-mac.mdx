@@ -1,0 +1,39 @@
+---
+title: "Control Your Mac"
+sidebarTitle: "Control Your Mac"
+description: "How Dume operates the apps on your Mac: by voice with Dume Pilot, or from a normal session when a task needs an app."
+icon: "computer-mouse"
+keywords: ['desktop control', 'computer use', 'Mac automation', 'Dume Pilot', 'control apps']
+---
+
+On a Mac, Dume can operate your apps the way you would: looking at the window, clicking, typing and pressing keys. There are two ways to use it.
+
+| | [Dume Pilot](/pilot/overview) | In a normal session |
+|---|---|---|
+| How you ask | Out loud, or typed into Pilot's tray | In the message box |
+| Best for | Hands-free work, quick actions, being shown where things are | A step inside a larger task that needs an app |
+| Runs on | Your own OpenAI key | The model you picked for the session |
+| Feedback | Spoken, with Pilot's cursor and status on screen | Written, in the session |
+
+Both need Cowork desktop 4.3 or later on a Mac with Apple Silicon, and the Accessibility and Screen Recording permissions for **Dume Pilot** in System Settings. See [Set up Dume Pilot](/pilot/setup).
+
+## From a normal session
+
+Just ask. When a task can only be done in an app's interface, Dume uses it:
+
+```
+Open the Reminders app and add "call the dentist" for tomorrow
+In Preview, rotate the open PDF and save it
+```
+
+Dume asks for your approval before it uses these tools, the same way it asks before other sensitive actions.
+
+Operating an app through its interface is the slowest route, so Dume prefers a faster one when it exists: a [connected integration](/integrations/overview), the [Dume Office](/office/overview) editors, your files directly, or the [browser](/do-work-with-it/control-the-browser). It reaches for the app's interface only when nothing else fits.
+
+## What Dume won't do
+
+- Type passwords, card numbers or other secrets. It asks you to type them.
+- See into or control password prompts, the login window, Keychain Access, Passwords, or Dume itself.
+- Act while you're using the mouse or keyboard. It waits for you to pause.
+
+Dume is told to check with you before it sends a message, deletes something, pays or submits a form. Treat that as its judgment, not a guarantee, and stay with it for anything you couldn't undo. See [Privacy and control](/pilot/privacy-and-control).

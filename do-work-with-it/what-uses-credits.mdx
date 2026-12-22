@@ -16,6 +16,13 @@ Setup doesn't cost anything on its own. Connecting an integration, enabling a sk
 
 There's no flat per-message fee. Cost scales with how much the model actually reads and writes: a short answer on a light model can be a single credit, a long research task on a premium model can run into the dozens. See the [Credit Cost Guide](/account-settings/credit-cost-guide) for real numbers by task and model.
 
+## What doesn't use Dume credits
+
+In Cowork desktop, anything that runs on [your own API key](/account-settings/ai-providers) is billed by that provider, not in Dume credits:
+
+- **Messages sent to a model from a provider you connected.** Web search, image generation and connected integrations still run on Dume.
+- **[Dume Pilot](/pilot/overview) conversations.** OpenAI bills your key by the minute while a conversation is open, plus the usage of the model that carries out the actions. A job Pilot hands to Dume's agent is a normal session and costs what that session's model costs.
+
 ## Keeping usage down
 
 - Use a cheaper or free model (like Ternary Bonsai 27B) for quick questions, and save premium models for work that actually needs the extra reasoning; see [Choosing a model](/features/multiple_llm).

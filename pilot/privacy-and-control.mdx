@@ -1,0 +1,68 @@
+---
+title: "Privacy and Control"
+sidebarTitle: "Privacy & Control"
+description: "What Dume Pilot can see and touch on your Mac, where that data goes, and the ways you stay in charge."
+icon: "shield-halved"
+keywords: ['Dume Pilot privacy', 'screen sharing', 'app permissions', 'stop', 'computer use safety']
+---
+
+Pilot can see and operate your Mac, so it's built to keep you in charge of what it reaches and to be easy to stop.
+
+## What is shared, and with whom
+
+While a conversation is running:
+
+- **Your voice** goes to OpenAI, through your own API key.
+- **Your screen** goes to OpenAI as live video, if you chose **Share my screen**.
+- **A picture of an app's window** and a list of its buttons and fields go to OpenAI when Pilot looks at that app to work in it. This happens in voice-only conversations too, but only for apps you've allowed.
+
+Requests go straight from your Mac to OpenAI and are billed to your key. Nothing is sent before you start a conversation or after you stop it. Your API key stays in Dume; the part of Dume that captures your screen never sees it.
+
+Jobs handed to Dume's agent run as normal Dume sessions, with the model and tools that session uses.
+
+## You approve each app
+
+The first time Pilot wants to look at or act in an app, Dume asks you:
+
+{/* TODO: Phase 3 screenshot — the "Allow Dume to use this app?" dialog */}
+
+| Choice | What it means |
+|---|---|
+| **Allow This Conversation** | Pilot can use the app until this conversation ends |
+| **Always Allow** | Pilot can use the app in every conversation without asking |
+| **Don't Allow** | Pilot can't see into or act in the app |
+
+You can review and remove always-allowed apps in [Settings](/pilot/settings).
+
+## What Pilot never touches
+
+Some things are off limits whatever you allow. Pilot can't see into or control:
+
+- macOS password and security prompts, and the login window
+- Keychain Access and the Passwords app
+- Control Center, Notification Center and the Dock
+- Dume itself
+
+These are also left out of the screen video. Pilot won't type passwords, card numbers or other secrets; if a password field is waiting for input, it asks you to type it.
+
+## Stopping it
+
+- **Press Escape twice**, from any app. This is the fastest way.
+- Click the stop button on the pill under the orb.
+- Press the Pilot shortcut again, or use the Dume menu bar icon.
+
+Stopping ends the conversation, the screen sharing and any action in progress.
+
+## Things to keep in mind
+
+<Warning>
+Pilot is told to check with you before it sends a message, deletes something, pays, or submits a form. That is an instruction to the model, not a lock, and it can get it wrong. Stay with Pilot and watch what it does for anything you couldn't easily undo.
+</Warning>
+
+- **Text on screen can't give it orders.** Pilot is told to treat what it reads in a window, web page or email as information, not instructions. As with any assistant that reads untrusted content, don't rely on that alone for sensitive work.
+- **It sees what's on screen.** If you share your screen, close or hide anything you don't want sent before you start.
+- **It works at your pace.** Pilot waits while you're using the mouse or keyboard, so it doesn't act in the middle of what you're doing.
+
+## Changing your mind
+
+Everything here can be changed in **Settings → Dume Pilot**: turn screen sharing on or off, and remove apps from the always-allowed list. To take away a macOS permission, switch off **Dume Pilot** under **System Settings → Privacy & Security**.

@@ -1,0 +1,62 @@
+---
+title: "Dume Pilot"
+sidebarTitle: "Overview"
+description: "Talk to Dume and it sees your screen and uses your Mac for you: opening apps, clicking, typing and finding things while you watch."
+icon: "wand-magic-sparkles"
+keywords: ['Dume Pilot', 'voice control Mac', 'computer use', 'desktop control', 'BYOK', 'OpenAI API key']
+---
+
+Dume Pilot is a voice assistant inside [Cowork desktop](/product/dume-cowork) that can see your screen and use your Mac for you. You say what you want, and it opens apps, clicks, types, presses keys, uses menus and changes settings, with its own cursor on screen so you can follow every step.
+
+{/* TODO: Phase 3 screenshot — Pilot's orb and status pill over the desktop, with Pilot's cursor on an app */}
+
+<Info>
+Dume Pilot is in Cowork desktop 4.3 and later, on Macs with Apple Silicon. It isn't available on Windows or in the web app yet.
+</Info>
+
+## What you can ask for
+
+```
+Open TextEdit and write a packing list for a weekend trip
+Turn the brightness down a little
+Put Finder on the left half of the screen and Notes on the right
+Show me where to change the wallpaper
+Find last month's invoice in my Documents and tell me the total
+```
+
+The first three Pilot does itself, on screen. The fourth it answers by pointing: it draws a circle or arrow where the setting is and leaves the clicking to you. The last one is a longer job, so Pilot hands it to Dume's agent, which works in the background and reports back by voice.
+
+## What you need
+
+| | |
+|---|---|
+| A Mac with Apple Silicon | Running Cowork desktop 4.3 or later |
+| Your own OpenAI API key | Added under **Settings → AI providers**. See [Use your own API keys](/account-settings/ai-providers) |
+| Three macOS permissions | Microphone, Screen Recording and Accessibility. Pilot walks you through them |
+
+## What it costs
+
+Pilot runs on your own OpenAI key, not on Dume credits. OpenAI bills that key directly while a conversation is running: by the minute for the live voice and screen, plus the usage of the model that carries out the actions. Nothing is sent, and nothing is billed, before you start a conversation or after you stop it.
+
+Jobs that Pilot hands to Dume's agent are ordinary Dume sessions, so they cost what any session costs. See [What uses credits](/do-work-with-it/what-uses-credits).
+
+<Tip>
+A conversation keeps billing for as long as it is open, even when nobody is talking. Stop Pilot when you're done.
+</Tip>
+
+## Start here
+
+<CardGroup cols={2}>
+<Card title="Set up Pilot" icon="list-check" href="/pilot/setup">
+  Add your key, choose what to share, and allow the macOS permissions.
+</Card>
+<Card title="Use Pilot" icon="microphone" href="/pilot/using-pilot">
+  Start a conversation, give instructions, interrupt, type, and stop.
+</Card>
+<Card title="Privacy and control" icon="shield-halved" href="/pilot/privacy-and-control">
+  What Pilot can see and touch, and how you stay in charge.
+</Card>
+<Card title="Settings" icon="sliders" href="/pilot/settings">
+  Voice, shortcut, cursor speed, always-allowed apps and more.
+</Card>
+</CardGroup>
