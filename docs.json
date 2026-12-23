@@ -98,8 +98,56 @@
       "destination": "/account-settings/profile-and-security"
     },
     {
-      "source": "/workflows/:slug*",
-      "destination": "/"
+      "source": "/workflows/getting-started",
+      "destination": "/workflows/overview"
+    },
+    {
+      "source": "/workflows/how-to-create-workflows",
+      "destination": "/workflows/build-a-workflow"
+    },
+    {
+      "source": "/workflows/trigger-node",
+      "destination": "/workflows/start-automatically"
+    },
+    {
+      "source": "/workflows/condition-node",
+      "destination": "/workflows/flow-steps#decide-yes-or-no"
+    },
+    {
+      "source": "/workflows/delay-node",
+      "destination": "/workflows/flow-steps#wait"
+    },
+    {
+      "source": "/workflows/http-node",
+      "destination": "/workflows/advanced-steps#web-request"
+    },
+    {
+      "source": "/workflows/input-node",
+      "destination": "/workflows/ai-steps#start"
+    },
+    {
+      "source": "/workflows/llm-node",
+      "destination": "/workflows/ai-steps#ask-ai"
+    },
+    {
+      "source": "/workflows/loop-node",
+      "destination": "/workflows/flow-steps#repeat-for-each-item"
+    },
+    {
+      "source": "/workflows/note-node",
+      "destination": "/workflows/advanced-steps#sticky-note"
+    },
+    {
+      "source": "/workflows/output-node",
+      "destination": "/workflows/flow-steps#show-the-result"
+    },
+    {
+      "source": "/workflows/template-node",
+      "destination": "/workflows/advanced-steps#prepare-values"
+    },
+    {
+      "source": "/workflows/tool-node",
+      "destination": "/workflows/app-steps"
     },
     {
       "source": "/agents/:slug*",
@@ -107,11 +155,11 @@
     },
     {
       "source": "/system-workflows/:slug*",
-      "destination": "/"
+      "destination": "/workflows/overview"
     },
     {
       "source": "/workflow-examples/:slug*",
-      "destination": "/"
+      "destination": "/workflows/templates"
     },
     {
       "source": "/integrations/confluence",
@@ -190,7 +238,8 @@
           "core-workspace/workspace",
           "core-workspace/voice-mode",
           "core-workspace/history",
-          "features/multiple_llm"
+          "features/multiple_llm",
+          "features/image_gen"
         ]
       },
       {
@@ -224,6 +273,31 @@
           "office/markdown",
           "office/html",
           "office/whiteboard"
+        ]
+      },
+      {
+        "group": "Workflows",
+        "pages": [
+          "workflows/overview",
+          "workflows/build-a-workflow",
+          {
+            "group": "Steps",
+            "icon": "list-check",
+            "expanded": true,
+            "pages": [
+              "workflows/steps",
+              "workflows/ai-steps",
+              "workflows/file-steps",
+              "workflows/web-and-image-steps",
+              "workflows/app-steps",
+              "workflows/flow-steps",
+              "workflows/advanced-steps"
+            ]
+          },
+          "workflows/start-automatically",
+          "workflows/runs-and-approvals",
+          "workflows/templates",
+          "workflows/troubleshooting"
         ]
       },
       {

@@ -1,0 +1,62 @@
+---
+title: "Runs and Approvals"
+sidebarTitle: "Runs and Approvals"
+description: "Follow a run, approve the steps that change something, fix one that failed, and see what stays on your computer."
+icon: "circle-check"
+keywords: ['workflow runs', 'approve workflow step', 'retry workflow', 'workflow history', 'workflow privacy', 'workflow safety']
+---
+
+Each time a workflow runs, you can follow it step by step. Click **Runs** in the workflow to see the current run and earlier ones.
+
+<Frame caption="This run is waiting for you. You can correct the text before it goes on">
+  <img src="/images/workflows/approval.png" alt="A run waiting for approval, with a reply to check and the list of finished steps" />
+</Frame>
+
+## When it asks you
+
+Steps that send, save, change or delete something show you exactly what they're about to do and wait:
+
+<Frame caption="Nothing is saved until you click Approve">
+  <img src="/images/workflows/approve-step.png" alt="A run waiting for approval to save a file, with the folder, name and content" />
+</Frame>
+
+- **Approve** lets the step go ahead.
+- **Stop the run** ends it there. If you only want to change the step, correct it in the workflow and run it again.
+
+Inside a [Give AI a task](/workflows/ai-steps#give-ai-a-task) step, you can also choose **Decline, go on without it**. The AI then looks for another way.
+
+Nothing has been sent or changed until you approve. Dume shows a notification when a run is waiting, finished or failed, unless you've turned notifications off.
+
+For an app action that only looks something up, you can turn off **Ask me before it runs** in the step's settings.
+
+## What a run's status means
+
+| Status | Meaning |
+|---|---|
+| **Running** | It's working. |
+| **Waiting for you** | It needs an approval, an answer or a sign-in. |
+| **Goes on later** | It's in a **Wait** step and continues by itself. |
+| **Done** | It finished. Open it to see the result. |
+| **Failed** | A step didn't work. The run says which one and why. |
+| **Stopped** | You stopped it. |
+
+Click a step in the run to see what it got and what it gave back. Pictures appear in the result: click one to see it large, open it, or show it in its folder.
+
+## When a step fails
+
+- **Try again** continues from the step that failed. Finished steps aren't repeated, so nothing is sent twice.
+- **Fix with Dume** looks at what went wrong and suggests a change to the workflow. You see it before it's made.
+
+Sometimes Dume can't tell whether a step went through, for example if the internet dropped while an email was being sent. Then it asks you to check, and you say whether it happened, instead of risking doing it twice.
+
+## What stays on your computer
+
+- Your workflows and their runs are saved only on this computer. They don't sync to the web app or another computer.
+- Finished runs are deleted after 30 days. Files a run saved stay where they are.
+- Dume asks before a workflow uses a folder for the first time.
+- Keys and sign-ins are never part of a workflow or an exported file.
+- What an AI step reads goes to the provider of the model you chose, as in a chat. What an app step sends goes to that app.
+
+<Warning>
+AI can make mistakes and may be misled by text in an email, file or web page. Keep approvals on for anything you couldn't take back.
+</Warning>

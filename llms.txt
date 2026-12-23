@@ -26,32 +26,41 @@ Dume.ai is an AI executive assistant you talk to like a person. It reads your in
 - [Whiteboard](/office/whiteboard) - Flowcharts, mind maps, and org charts
 - [Workspace](/core-workspace/workspace) - Search inside files on your computer and ask questions across starred files
 
-## Models
+## Workflows (Cowork desktop 4.4 and later)
+- [Workflows](/workflows/overview) - Build a repeated job from steps; saved only on the user's computer
+- [Build a Workflow](/workflows/build-a-workflow) - Describe it to Dume or drag and connect steps, then test it
+- [All Steps at a Glance](/workflows/steps) - Which step to use for what
+- [Start and AI Steps](/workflows/ai-steps) - Start, Ask AI, Give AI a task
+- [File and Spreadsheet Steps](/workflows/file-steps) - List, read, save and move files; read and add rows
+- [Web and Image Steps](/workflows/web-and-image-steps) - Search the web, read a page, create or edit an image
+- [App, Website and Mac Steps](/workflows/app-steps) - Connected apps, Dume documents, websites, Mac apps
+- [Steps That Steer the Workflow](/workflows/flow-steps) - Decide, repeat, wait for approval, wait, run another workflow, show the result
+- [Advanced Steps](/workflows/advanced-steps) - Prepare values, code, web request, sticky note
+- [Start Automatically](/workflows/start-automatically) - Set times, new files, new app items, shortcut, another workflow
+- [Runs and Approvals](/workflows/runs-and-approvals) - Approving steps, retrying failed runs, privacy
+- [Templates](/workflows/templates) - Company research, SEO audit, competitor finder, invoice intake, LinkedIn post, inbox triage
+- [Workflow Troubleshooting](/workflows/troubleshooting) - Fixes for common problems
+
+## Models and pictures
 - [Choosing a model](/features/multiple_llm) - Dume's models, favorites, and credit use
+- [Create and Edit Pictures](/features/image_gen) - In chats, Dume Office and workflows, with the user's own OpenAI or Google key
 
 ## Integrations
 - [Gmail](/integrations/gmail) - Email summarization, triage, search, and drafting
-- [Google Calendar](/integrations/calendar) - Scheduling and meeting management
+- [Google Calendar](/integrations/google-calendar) - Scheduling and meeting management
 - [Google Docs](/integrations/google_docs) - Document creation and editing
 - [Google Sheets](/integrations/google_sheets) - Spreadsheet management
 - [Google Drive](/integrations/google-drive) - File search and storage
 - [GitHub](/integrations/github) - Repository management and PR reviews
-- Slack - Tool access for messages and channels (dedicated page coming in the integrations rewrite)
+- [Slack](/integrations/slack) - Tool access for messages and channels
 - [Notion](/integrations/notion) - Knowledge base management
 - [Microsoft 365](/integrations/microsoft_365) - Outlook and Office document access
 - [MCP Servers](/integrations/mcp/overview) - Connect any custom MCP server by URL
 
-## Tools
-- [Artifacts](/tools/artifacts) - Create and manage documents, spreadsheets, code, and images
-- [Charts](/tools/charts) - Interactive data visualization and chart creation
-- [Web Search](/tools/web-search) - AI-powered internet research tools
-- [Web Scraper](/tools/web-scraper) - Intelligent data extraction from websites
-- [People Search](/tools/people-search) - Professional contact discovery
-- [Notifications](/tools/notification) - Automated email alerts and notifications
-
 ## Key Features
 - **Real integrations**: Gmail, Google Calendar, Docs, Sheets, Drive, GitHub, Slack, Notion, Microsoft 365, plus any custom MCP server
 - **Routines**: schedule a recurring instruction and Dume runs it on its own, locally or in the cloud
+- **Workflows**: in Cowork desktop, build a repeated job from steps, with approvals and automatic starts
 - **Natural language interface**: no commands to memorize, just ask
 - **WhatsApp and phone**: message or call Dume directly, no app required
 - **Dume Pilot**: on a Mac, talk to Dume and it sees your screen and uses your apps for you, on your own OpenAI key

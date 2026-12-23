@@ -1,0 +1,106 @@
+---
+title: "Build a Workflow"
+sidebarTitle: "Build a Workflow"
+description: "Describe the job and let Dume draw up the steps, or add and connect them yourself. Then test it before you use it."
+icon: "hammer"
+keywords: ['create workflow', 'workflow editor', 'drag and drop', 'workflow steps', 'Ask Dume', 'export workflow']
+---
+
+The easiest way is to say what you want. You can change every step afterwards.
+
+## Describe it
+
+<Steps>
+  <Step title="Say what the job is">
+    On the **Workflows** page, type it in the box. Say what goes in, what should happen, and what you want at the end.
+
+    ```
+    Read the PDF I choose, summarize it in five bullet points,
+    let me correct the summary, then save it as a Word document
+    ```
+  </Step>
+  <Step title="Check the steps">
+    Dume shows the steps it suggests, and may ask you a question first. Steps marked **Asks first** wait for your OK when they run. If something you asked for isn't possible yet, Dume says so.
+  </Step>
+  <Step title="Create it">
+    Click **Create workflow**. Nothing is saved before that.
+  </Step>
+</Steps>
+
+To change it later, open the workflow, click **Ask Dume** and say what should be different, such as "also save the reply as a draft". You see every change before it's made.
+
+## Build it yourself
+
+Choose **New workflow → Start from scratch**.
+
+<Frame caption="The editor. Each box is a step, and the lines show the order">
+  <img src="/images/workflows/editor.png" alt="A workflow in the editor with a start, an AI step and a yes or no decision" />
+</Frame>
+
+<Steps>
+  <Step title="Say what you fill in at the start">
+    Click the **Start** step to add what the workflow should ask for each time: a short or long text, a number, yes or no, a file or a folder. Leave it empty if it needs nothing.
+  </Step>
+  <Step title="Add steps">
+    Click the **+** on a line and pick what should happen next. See [All steps at a glance](/workflows/steps).
+  </Step>
+  <Step title="Fill in each step">
+    Click a step to open its settings. An open question is marked on the step until you've answered it.
+  </Step>
+  <Step title="Show the result">
+    End with **Show the result** to say what you want to see when it's done.
+  </Step>
+</Steps>
+
+### Use the result of an earlier step
+
+Type **/** in a longer text, or press the **+** in a field, and choose what you want to put there, such as the customer's message or the summary from the step before. It appears as a small label in your text. When the workflow runs, the real content takes its place.
+
+<Frame caption="Results are grouped by the step they come from">
+  <img src="/images/workflows/insert-result.png" alt="The list of earlier results, such as the text of a file and the answers from the start" />
+</Frame>
+
+You can use only results from steps that come before this one. If something you need isn't in the list, check that the steps are connected.
+
+If an app action has a lot of fields, use **Fill in with AI** and say in your own words what the step should do.
+
+### Move, link and unlink
+
+- Drag a step to move it. **Tidy up** puts everything back in order.
+- Drag from the dot below one step to another to connect them.
+- Right-click a step, or click its **…**, to rename, duplicate or delete it, add a step after it, or use **Link to** and **Unlink from**.
+- Right-click the background to add a step or a sticky note there.
+- **Undo** and **Redo** are in the bar at the lower left.
+
+<Frame caption="The menu of a step">
+  <img src="/images/workflows/step-menu.png" alt="The menu of a step with Rename, Duplicate, Add a step after this, Unlink from and Delete" />
+</Frame>
+
+## Test it, then run it
+
+- **Test** runs it, but steps that ask first only show what they would do. No email is sent and no file is saved.
+- **Run** does it for real, and asks you before those steps.
+
+<Note>
+A test still uses AI, so it uses credits or your own key. A step that uses a website really opens it during a test, but doesn't press buttons such as Send or Buy.
+</Note>
+
+You can also start a workflow from a chat. Write "run my invoice workflow" and Dume asks you before it starts.
+
+## Pick the AI model
+
+Each AI step uses your default model unless you choose another one in its settings. Dume's models and [your own API keys](/account-settings/ai-providers) both work. A light model is usually enough to sort or pick out details; use a stronger one for long texts and difficult decisions.
+
+## Find your workflows again
+
+<Frame caption="Your workflows, with how each one starts and how the last run went">
+  <img src="/images/workflows/list.png" alt="The list of workflows with name, start and last run" />
+</Frame>
+
+The **Workflows** page lists them all. The switch lets a workflow start by itself, the arrow runs it, and the **…** menu has **Rename**, **Duplicate**, **Export…** and **Delete…**.
+
+## Share or back up a workflow
+
+Open the menu next to a workflow and choose **Export…** to save it as a file. On another computer, choose **New workflow → Import a file…**.
+
+The file holds the steps only. Your keys, sign-ins, past runs, permissions and folder locations aren't in it, so you choose those again after importing. Texts you wrote into the steps are included, so read through them before you pass the file on.

@@ -8,7 +8,9 @@ keywords: ['Dume Office', 'native document editor', 'AI Word editor', 'AI Excel 
 
 Dume Office is a set of seven native editors built into Cowork desktop: **Docs**, **Sheets**, **Slides**, **PDF**, **Markdown**, **HTML**, and **Whiteboard**. They work on real files on your machine, such as `.docx`, `.xlsx`, `.pptx`, and `.pdf`, and each one has Dume's AI copilot working inside it.
 
-{/* TODO: screenshot — Dume Office app grid in Cowork desktop */}
+<Frame caption="The seven apps at the top of the dashboard">
+  <img src="/images/office/apps.png" alt="Buttons for Dume PDF, Slides, Docs, Sheets, Markdown, HTML and Whiteboard" />
+</Frame>
 
 <Warning>
 Dume Office runs locally and needs local file access, so it's only in [Cowork desktop](/product/dume-cowork) for macOS and Windows, not the web app. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
@@ -20,9 +22,17 @@ Every Dume Office app has the same Dume agent built in, not a separate assistant
 
 The copilot uses the same models as your chats, including [your own API keys](/account-settings/ai-providers) if you've connected any.
 
+## Add and change pictures
+
+In every editor, you can ask the copilot to make a picture and put it where you want, or to change one that's already in the file: "make the background of this picture white". Changing pictures needs your own OpenAI or Google key. See [Create and edit pictures](/features/image_gen).
+
 ## Ask about a selection
 
 You don't have to describe where a change goes. Select some text, a range of cells, or something on a slide, choose **Ask AI**, and type what you want. Dume is told to work on just that part, so check the result if the rest of the file matters.
+
+<Frame caption="A selected heading in Dume Slides, with the AI buttons above it">
+  <img src="/images/office/slides-select.png" alt="A slide with its heading selected and buttons for Dume AI, AI Beautify, AI Fact Check and AI Image" />
+</Frame>
 
 In Docs, Slides, and HTML you can choose **Add to queue** instead of sending right away. Queue up several changes, then send them together.
 
