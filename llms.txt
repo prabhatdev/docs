@@ -8,6 +8,27 @@ Dume.ai is an AI executive assistant you talk to like a person. It reads your in
 - [Connect Tools](/getting-started/connect-your-first-tool) - Link your first integration
 - [Chat Interface](/getting-started/chat-interface) - Learn to communicate with your AI assistant
 
+## Dume Pilot (Cowork desktop on Mac)
+- [Dume Pilot](/pilot/overview) - Voice assistant that sees your screen and uses your Mac for you; runs on your own OpenAI API key
+- [Set Up Dume Pilot](/pilot/setup) - Add an OpenAI key, choose screen sharing or voice only, allow macOS permissions
+- [Use Dume Pilot](/pilot/using-pilot) - Start, stop, interrupt, type, and ask Pilot to point things out
+- [Privacy and Control](/pilot/privacy-and-control) - What Pilot can see and touch, per-app approval, how to stop it
+- [Dume Pilot Settings](/pilot/settings) - Shortcut, voice, cursor speed, always-allowed apps
+- [Dume Pilot Troubleshooting](/pilot/troubleshooting) - Fixes for common problems
+- [Control Your Mac](/do-work-with-it/control-your-mac) - Operating Mac apps by voice or from a normal session
+- [Use Your Own API Keys](/account-settings/ai-providers) - Connect OpenAI, Anthropic, Google or a custom endpoint; billed by the provider, not in Dume credits
+
+## Dume Office and files (Cowork desktop)
+- [Dume Office](/office/overview) - Seven native editors with Dume's AI copilot built in
+- [Docs](/office/docs), [Sheets](/office/sheets), [Slides](/office/slides), [PDF](/office/pdf) - Real .docx, .xlsx, .pptx, and .pdf files
+- [Markdown](/office/markdown) - Linked plain-text notes
+- [HTML](/office/html) - Web pages, edited visually or in code
+- [Whiteboard](/office/whiteboard) - Flowcharts, mind maps, and org charts
+- [Workspace](/core-workspace/workspace) - Search inside files on your computer and ask questions across starred files
+
+## Models
+- [Choosing a model](/features/multiple_llm) - Dume's models, favorites, and credit use
+
 ## Integrations
 - [Gmail](/integrations/gmail) - Email summarization, triage, search, and drafting
 - [Google Calendar](/integrations/calendar) - Scheduling and meeting management
@@ -33,6 +54,8 @@ Dume.ai is an AI executive assistant you talk to like a person. It reads your in
 - **Routines**: schedule a recurring instruction and Dume runs it on its own, locally or in the cloud
 - **Natural language interface**: no commands to memorize, just ask
 - **WhatsApp and phone**: message or call Dume directly, no app required
+- **Dume Pilot**: on a Mac, talk to Dume and it sees your screen and uses your apps for you, on your own OpenAI key
+- **Your own API keys**: in Cowork desktop, connect your own provider accounts and be billed by them
 - **Cross-platform**: web app and Cowork desktop app share the same experience
 
 ## Common Use Cases

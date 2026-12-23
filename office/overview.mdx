@@ -1,38 +1,50 @@
 ---
 title: "Dume Office"
 sidebarTitle: "Overview"
-description: "Native Word, Excel, PowerPoint, and PDF editors built into Cowork desktop, with Dume's AI copilot working inside every file."
+description: "Seven editors built into Cowork desktop for documents, spreadsheets, slides, PDFs, notes, web pages, and diagrams, with Dume's AI copilot in every file."
 icon: "grid-2"
-keywords: ['Dume Office', 'native document editor', 'AI Word editor', 'AI Excel editor', 'AI PowerPoint editor', 'AI PDF editor', 'Cowork desktop']
+keywords: ['Dume Office', 'native document editor', 'AI Word editor', 'AI Excel editor', 'AI PowerPoint editor', 'AI PDF editor', 'whiteboard', 'markdown editor', 'HTML editor', 'Cowork desktop']
 ---
 
-<Note>
-Dume Office is in **beta**. It's available today on macOS and Windows, but expect rough edges while it's being finished.
-</Note>
-
-Dume Office is a set of four native editors built into Cowork desktop: **Docs**, **Sheets**, **Slides**, and **PDF**. They open and save real `.docx`, `.xlsx`, `.pptx`, and `.pdf` files on your machine, not a proprietary format, and each one has Dume's AI copilot working inside it.
+Dume Office is a set of seven native editors built into Cowork desktop: **Docs**, **Sheets**, **Slides**, **PDF**, **Markdown**, **HTML**, and **Whiteboard**. They work on real files on your machine, such as `.docx`, `.xlsx`, `.pptx`, and `.pdf`, and each one has Dume's AI copilot working inside it.
 
 {/* TODO: screenshot — Dume Office app grid in Cowork desktop */}
 
 <Warning>
-Dume Office runs locally and needs local file access, so it's only in [Cowork desktop](/product/dume-cowork), not the web app. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
+Dume Office runs locally and needs local file access, so it's only in [Cowork desktop](/product/dume-cowork) for macOS and Windows, not the web app. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
 </Warning>
 
 ## The AI copilot works inside the file
 
 Every Dume Office app has the same Dume agent built in, not a separate assistant. Ask it to do anything you'd otherwise do by hand: write a first draft, rewrite or reformat a selection, restructure a whole document, clean up a spreadsheet, redesign a slide, or answer a question about a PDF you have open. It reads and edits the file directly, so you stay in the app instead of copying generated text in from a chat window.
 
+The copilot uses the same models as your chats, including [your own API keys](/account-settings/ai-providers) if you've connected any.
+
+## Ask about a selection
+
+You don't have to describe where a change goes. Select some text, a range of cells, or something on a slide, choose **Ask AI**, and type what you want. Dume is told to work on just that part, so check the result if the rest of the file matters.
+
+In Docs, Slides, and HTML you can choose **Add to queue** instead of sending right away. Queue up several changes, then send them together.
+
+## Hide something from the AI
+
+In Docs, Sheets, Slides, Markdown, and HTML, you can keep a phone number, a name, or a price out of the copilot's view. Select it, right-click, and choose **Hide the selection from AI** (in HTML, select the text in **Source** view). The words stay in your file; the AI sees a placeholder you name.
+
+<Warning>
+This covers the copilot inside that editor only. A Dume chat that opens the file itself can still read the hidden words.
+</Warning>
+
 ## Three ways to open a file
 
 <Steps>
   <Step title="Ask in chat">
-    Describe what you want in any Dume session, e.g. "Create a slide deck about our Q3 launch," and Dume opens the matching editor with a first draft ready to review.
+    Describe what you want in any Dume session, e.g. "Create a slide deck about our Q3 launch," and Dume opens the matching editor with a first draft ready to review. The **Create** box on the [Workspace page](/core-workspace/workspace) does the same.
   </Step>
-  <Step title="Start from Dume Office directly">
-    Open Dume Office in Cowork and use **New File** to start a blank Doc, Sheet, Slide deck, or PDF without going through chat first.
+  <Step title="Start with a blank file">
+    Open **Workspace** in the sidebar, click **New**, and pick the type of file you want.
   </Step>
   <Step title="Open an existing file">
-    Open a local `.docx`, `.xlsx`, `.pptx`, or `.pdf` from Cowork and it launches in the matching native editor, already editable.
+    On the Workspace page, click **Open file** and pick the editor, or choose one of your recent files. You can also [search inside your files](/core-workspace/workspace#search-inside-your-files) to find the right one.
   </Step>
 </Steps>
 
@@ -44,20 +56,29 @@ Dume Office edits files on your machine, it doesn't edit a Google Doc or Sheet l
 Use the Google Docs/Sheets integrations when you want Dume to edit a file that lives in Drive and stays there. Use Dume Office when you want a real native file on disk, or you're working with a format those integrations don't cover (PowerPoint, PDF).
 </Tip>
 
-## The four apps
+## The seven apps
 
 <CardGroup cols={2}>
   <Card title="Dume Docs" icon="file-word" href="/office/docs">
     A native `.docx` word processor with the AI copilot built in.
   </Card>
   <Card title="Dume Sheets" icon="file-excel" href="/office/sheets">
-    A native `.xlsx` spreadsheet editor with the AI copilot built in.
+    A native `.xlsx` spreadsheet editor that also opens older Excel, CSV, and OpenDocument files.
   </Card>
   <Card title="Dume Slides" icon="file-powerpoint" href="/office/slides">
     A native `.pptx` presentation editor with the AI copilot built in.
   </Card>
   <Card title="Dume PDF" icon="file-pdf" href="/office/pdf">
     Open, read, and edit `.pdf` files with the AI copilot built in.
+  </Card>
+  <Card title="Dume Markdown" icon="markdown" href="/office/markdown">
+    Plain-text notes you can link together, with tables, diagrams, and math.
+  </Card>
+  <Card title="Dume HTML" icon="code" href="/office/html">
+    Web pages you edit by clicking on them, in code, or by asking.
+  </Card>
+  <Card title="Dume Whiteboard" icon="pen-ruler" href="/office/whiteboard">
+    Flowcharts, mind maps, and org charts, drawn by you or by Dume.
   </Card>
 </CardGroup>
 
@@ -70,7 +91,7 @@ Use the Google Docs/Sheets integrations when you want Dume to edit a file that l
   <Accordion title="Is Dume Office available on the web app?">
     No. It needs local file access, which is a Cowork desktop feature. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
   </Accordion>
-  <Accordion title="Is it stable enough for real work?">
-    It's in beta. It's usable day to day, but expect occasional rough edges while it's actively being finished. If something breaks, [file it in the community](https://discord.gg/8qVb5tC4) or check [Troubleshooting](/account-settings/troubleshooting).
+  <Accordion title="What if something doesn't work?">
+    Start with [Troubleshooting](/account-settings/troubleshooting). If that doesn't solve it, [report it in the community](https://discord.gg/8qVb5tC4).
   </Accordion>
 </AccordionGroup>

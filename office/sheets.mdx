@@ -6,7 +6,7 @@ icon: "file-excel"
 keywords: ['Dume Sheets', 'AI spreadsheet editor', 'xlsx editor', 'Cowork desktop']
 ---
 
-<Note>Part of [Dume Office](/office/overview), currently in **beta**.</Note>
+<Note>Part of [Dume Office](/office/overview), in Cowork desktop for macOS and Windows.</Note>
 
 Dume Sheets is a native `.xlsx` spreadsheet editor in Cowork desktop. It opens and saves real Excel files on your machine, and Dume's AI copilot is built into the editor itself.
 
@@ -15,14 +15,14 @@ Dume Sheets is a native `.xlsx` spreadsheet editor in Cowork desktop. It opens a
 ## Opening a sheet
 
 - **Ask in chat**: "Build a spreadsheet to track Q4 hiring" opens Dume Sheets with a starting structure.
-- **New File** inside Dume Office for a blank spreadsheet.
-- **Open an existing `.xlsx`** from Cowork; it launches in Dume Sheets already editable.
+- **New → Sheets** on the [Workspace page](/core-workspace/workspace) for a blank spreadsheet.
+- **Open an existing `.xlsx`** with **Open file** on the Workspace page; it launches in Dume Sheets already editable.
 
 See [Dume Office](/office/overview) for all three entry points in detail.
 
 ## What the copilot can do
 
-Because the copilot has the spreadsheet open, it can do anything you'd otherwise do by hand: build out a new sheet from a description, clean up messy data, add or fix formulas, restructure columns, or explain what a sheet is doing before you rely on it. Point it at a specific tab or range rather than the whole workbook for a tighter result.
+Because the copilot has the spreadsheet open, it can do anything you'd otherwise do by hand: build out a new sheet from a description, clean up messy data, add or fix formulas, restructure columns, or explain what a sheet is doing before you rely on it. Point it at a specific tab or range rather than the whole workbook for a tighter result, or select the cells and choose [Ask AI](/office/overview#ask-about-a-selection).
 
 ```
 Build a spreadsheet to track Q4 hiring: Role, Owner, Status, Start date
@@ -31,6 +31,18 @@ Add a formula in D that totals column C
 Explain what this sheet is calculating
 Restructure this so each region has its own tab
 ```
+
+## File types
+
+| File | What happens |
+|---|---|
+| `.xlsx`, `.xlsm` | Opens and saves as is. |
+| `.csv` | Opens and edits, and saves back to the same file. CSV can't keep formatting or formulas, so save as `.xlsx` if you add any. |
+| `.xls` (older Excel), `.tsv`, `.ods` (OpenDocument) | Opens as a converted copy that saves as `.xlsx`. Your original isn't changed. |
+
+Some things don't carry over when a file is converted. For `.ods`, for example, borders and charts are left out. Check the copy before you rely on it.
+
+A new spreadsheet isn't written to your computer until you save it, and you choose where it goes.
 
 ## Google Sheets vs. Dume Sheets
 

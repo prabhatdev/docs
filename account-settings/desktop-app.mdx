@@ -6,17 +6,24 @@ icon: "desktop"
 keywords: ['Cowork desktop settings', 'auto-update', 'Dume desktop app', 'system tray']
 ---
 
-The Cowork desktop app has a **Desktop App** tab under Settings that doesn't exist in the web app, covering everything that only makes sense when Dume is running as a native app on your machine.
+The Cowork desktop app has a **Cowork** tab under Settings that doesn't exist in the web app, covering everything that only makes sense when Dume is running as a native app on your machine.
 
-{/* TODO: Phase 3 screenshot — Settings, Desktop App tab (requires Cowork desktop) */}
+{/* TODO: Phase 3 screenshot — Settings, Cowork tab (requires Cowork desktop) */}
 
 ## What lives here
 
 - **Updates** — Cowork checks for updates automatically and can install them in the background; this is where you'd check your current version or trigger a manual check.
 - **System tray** — Cowork runs in your system tray so it can keep routines and background sessions going without a window open. Close the window and Dume keeps running; quit from the tray icon to actually exit.
 - **Sleep prevention** — a toggle to keep your machine from sleeping while Dume is actively working on something, useful for a long-running local routine or task you don't want interrupted.
-- **System permissions** — macOS and Windows both gate microphone access (for voice mode and dictation) and other OS-level permissions behind explicit consent; this is where Cowork surfaces those prompts and lets you jump to system preferences if you denied one by accident.
+- **System permissions** — macOS and Windows both gate microphone access (for voice mode and dictation) and other OS-level permissions behind explicit consent; this is where Cowork surfaces those prompts and lets you jump to system preferences if you denied one by accident. On a Mac, [Dume Pilot](/pilot/overview) has its own permissions (Microphone, Screen Recording and Accessibility) and its own guide for them; see [Set up Dume Pilot](/pilot/setup).
 - **Chrome profile access** — if you use the [agent-browser skill](/skills/bundled-skills) for browser automation, Cowork can optionally reuse your existing Chrome profile and its logged-in sessions instead of starting from a blank browser. This requires your explicit consent and is off by default.
+
+## Other desktop-only settings tabs
+
+Two more Settings tabs only appear in Cowork desktop:
+
+- **AI providers** — connect your own OpenAI, Anthropic, Google or other provider keys, so requests are billed by the provider instead of using Dume credits. See [Use your own API keys](/account-settings/ai-providers).
+- **Dume Pilot** — on a Mac, the shortcut, voice, cursor speed, always-allowed apps, and whether Dume starts at login so the Pilot shortcut always works. On Windows the tab only says Pilot is available on macOS for now. See [Dume Pilot settings](/pilot/settings).
 
 ## Why some of this doesn't exist on web
 
