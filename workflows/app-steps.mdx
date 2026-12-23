@@ -61,15 +61,26 @@ The AI uses a website the way you would: it looks around, clicks and fills in fo
 |---|---|
 | **What should it do there?** | The task, and what you want to know at the end. |
 | **Website** | Where it starts. It doesn't open other addresses itself, though it can follow links. Leave it empty to let it look around the web. |
+| **Use my Chrome** | Off, the step uses a browser of its own. On, it works in your Chrome. See [below](#use-your-own-chrome). |
 | **Ask me before every click and entry** | Turn it on where a wrong click matters. |
 | **What should the AI give back?** | **One answer** or **Several details**, as in [Ask AI](/workflows/ai-steps#one-answer-or-several-details). |
 | **Stop and ask me after this many tries** (under **Advanced options**) | 25 unless you change it, 50 at most. Each try uses AI once. |
 
-- **Signing in:** the run waits while you sign in yourself. The step uses a browser of its own and stays signed in for next time. If you've allowed [Use my Chrome logins](/do-work-with-it/control-the-browser#using-your-existing-logins), it uses your Chrome logins instead.
+- **Signing in:** the run waits while you sign in yourself. The step's own browser stays signed in for next time. With **Use my Chrome**, you're usually signed in already.
 - **Before it sends or buys:** it asks you before buttons such as Send, Buy or Delete, though it may not recognize every one.
 - **In a test:** it really opens the website, but only shows those buttons instead of pressing them.
 
 **Later steps can use** the **Answer**, or each detail by its name.
+
+### Use your own Chrome
+
+Turn on **Use my Chrome** to have the step work where you're already signed in. You need [Dume for Chrome](/chrome/setup), and Chrome has to be open when the workflow runs. If it isn't, the run waits for you.
+
+- **Website** is required. The step works only on that website, and does nothing on others that a link leads to.
+- **Buttons it may press without asking:** write one on each line, exactly as on the website, such as "Save" or "Log note". Before every other button that sends, saves or changes something, the run waits for you.
+- It never presses the last button of a payment, and always asks on banking, health and government sites.
+
+What the step reads in your Chrome goes to the AI model you chose for it.
 
 ## Use a Mac app
 

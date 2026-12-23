@@ -56,11 +56,15 @@
     },
     {
       "source": "/use-cases/dume-for-chrome",
-      "destination": "/product/chrome-extension"
+      "destination": "/chrome/overview"
     },
     {
       "source": "/use-cases/chrome-extension",
-      "destination": "/product/chrome-extension"
+      "destination": "/chrome/overview"
+    },
+    {
+      "source": "/product/chrome-extension",
+      "destination": "/chrome/overview"
     },
     {
       "source": "/use-cases/dume-cowork",
@@ -245,6 +249,16 @@
         ]
       },
       {
+        "group": "Dume for Chrome",
+        "pages": [
+          "chrome/overview",
+          "chrome/setup",
+          "chrome/using-dume-for-chrome",
+          "chrome/privacy-and-control",
+          "chrome/troubleshooting"
+        ]
+      },
+      {
         "group": "Dume Pilot",
         "pages": [
           "pilot/overview",
@@ -364,12 +378,6 @@
           "product/dume-cowork",
           "product/web-app",
           "product/web-vs-cowork"
-        ]
-      },
-      {
-        "group": "Product",
-        "pages": [
-          "product/chrome-extension"
         ]
       }
     ]

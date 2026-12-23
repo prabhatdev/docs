@@ -1,0 +1,94 @@
+---
+title: "Dume for Chrome Privacy and Control"
+sidebarTitle: "Privacy & Control"
+description: "See which tabs Dume can use in Chrome, where the pages it reads go, every question it asks before acting, and how to pause it or undo a permission."
+"og:title": "Dume for Chrome Privacy: What It Sees and When It Asks"
+icon: "shield-halved"
+keywords: ['Chrome extension privacy', 'allowed sites', 'approve actions', 'pause Dume', 'AI browser safety']
+---
+
+[Dume for Chrome](/chrome/overview) works with your signed-in accounts, so it asks before it does anything with consequences. This page lists what it can see, when it asks, and how to stop it.
+
+## What Dume can see
+
+- **Tabs:** only those in the **Dume** tab group. These are tabs it opened, and tabs you gave it.
+- **Pages:** only on websites you've allowed, and only for a task, a routine or a workflow you set up.
+- **Titles of your open tabs:** only if you say yes when it asks, for example to sort them.
+
+Text and pictures of the pages it reads go through the desktop app to the AI model you chose, as in any chat. There is no tracking in the extension.
+
+## When Dume asks
+
+The questions appear as windows of the desktop app, not on the web page, so a website can't answer them for you.
+
+| Before Dume… | You can choose |
+|---|---|
+| uses a website for the first time | **Allow Until Dume Quits**, **Always Allow** or **Don't Allow** |
+| uses a site that looks like it's about money, health or account details | **Allow Until Dume Quits** or **Don't Allow**. It can't be allowed for good |
+| presses something that sends, posts, submits, saves, deletes or shares | **Allow Once** or **Don't Allow**. You see what will be sent |
+| changes a document on a site that saves right away, such as Google Docs or Notion | **Allow Once**, **Allow in This Document for This Chat** or **Don't Allow** |
+| attaches a file | **Attach** or **Don't Attach** |
+| looks at your open tabs | **Allow for This Chat** or **Don't Allow** |
+| passes on what it read, see [below](#keep-what-dume-reads-from-going-elsewhere) | **Allow Once**, **Allow for This Chat** or **Don't Allow** |
+
+If you say no to a website, Dume doesn't ask about it again for ten minutes.
+
+### Stop the same question coming back
+
+For simple buttons in your own records, such as **Save** or **Log note**, there's a third choice: **Don't Ask Again for This Button**. It counts for that button on that website only. Dume never offers it for buttons that send or delete something, or on banking, health, government and social media sites.
+
+There's no switch that allows everything.
+
+## What Dume never does
+
+- It doesn't type passwords, codes or card details.
+- It doesn't press the last button of a payment, such as **Pay now** or **Place order**. It gets everything ready and leaves that to you.
+
+## Keep what Dume reads from going elsewhere
+
+A web page can contain hidden text that tries to give an AI orders. That's why Dume keeps track of which websites a chat has read. It then asks before the same chat writes on another website, opens an address there, searches the web, uses a connected app, or runs a command that could pass something on. You see exactly what would be sent.
+
+<Tip>
+If you get many of these questions, start a new chat for the next task. A new chat hasn't read anything yet.
+</Tip>
+
+## Sites that restrict automated use
+
+Some websites restrict accounts that are used automatically, such as LinkedIn, Facebook, Instagram, X and Reddit. Dume works slowly there, and asks you whether to go on after 60 steps in an hour or 250 in a day. On other websites it asks after 400 steps in an hour.
+
+<Warning>
+Dume can't promise that a website accepts this kind of use. Check the website's rules, and keep the number of actions small on accounts that matter to you.
+</Warning>
+
+## Pause or stop Dume
+
+- **Stop one answer:** press the square button in the panel, or stop the chat in the desktop app.
+- **Pause everything in Chrome:** press the pause button at the top of the panel. Dume can't do anything in Chrome until you press **Resume**.
+- **Take a tab away:** drag it out of the Dume group.
+
+<Frame caption="Paused, until you press Resume">
+  <img src="/images/chrome/paused.png" width="400" alt="A notice saying Paused, Dume can't do anything in Chrome until you resume, with a Resume button" />
+</Frame>
+
+## Check what Dume did and change permissions
+
+Open **Settings → Dume for Chrome** in the desktop app.
+
+<Frame caption="Everything you've allowed, and what Dume did">
+  <img src="/images/chrome/settings.png" width="600" alt="The Dume for Chrome settings with allowed sites, buttons Dume doesn't ask about, notes about sites and a list of what Dume did" />
+</Frame>
+
+| Section | What you can do |
+|---|---|
+| **Allowed sites** | **Remove** a site. Dume asks again next time |
+| **Buttons Dume doesn't ask about** | **Ask again** brings the question back |
+| **What Dume remembers about sites** | **Remove** a note |
+| **What Dume did** | See the last 30 days, open the chat it happened in, or **Clear** the list |
+
+The list of what Dume did stays on your computer. It says which page was opened or which button was pressed, not what was read or typed.
+
+To disconnect Dume from Chrome completely, turn off or remove the extension at `chrome://extensions`.
+
+<Warning>
+AI makes mistakes. Read what a question shows you before you allow it, above all for messages, orders and anything you can't undo.
+</Warning>

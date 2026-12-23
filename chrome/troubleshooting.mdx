@@ -1,0 +1,77 @@
+---
+title: "Dume for Chrome Troubleshooting"
+sidebarTitle: "Troubleshooting"
+description: "Fix common Dume for Chrome problems: it doesn't connect, was turned off after an update, uses the wrong browser or profile, or stops in the middle."
+"og:title": "Fix Dume for Chrome: Not Connected or Not Working"
+icon: "wrench"
+keywords: ['Dume for Chrome not working', 'not connected', 'Chrome extension turned off', 'wrong Chrome profile', 'Dume paused']
+---
+
+Find your [Dume for Chrome](/chrome/overview) problem below and follow the fix. Most of them come down to the connection between Chrome and the desktop app.
+
+## It doesn't connect
+
+<AccordionGroup>
+  <Accordion title="The panel says &quot;Get the Dume app&quot; or &quot;Dume isn't running&quot;">
+    The extension needs [Cowork desktop](/product/dume-cowork) on the same computer. Install it, or press **Open Dume**, and sign in. The panel connects by itself within half a minute.
+
+    <Frame caption="What the panel shows without the desktop app">
+      <img src="/images/chrome/get-app.png" width="330" alt="The panel with the buttons Download Dume and Open Dume" />
+    </Frame>
+  </Accordion>
+  <Accordion title="Dume is open, but it still says &quot;Not connected&quot;">
+    Check these in order:
+
+    1. Cowork desktop is version 4.5 or later. See **Settings → Cowork**.
+    2. The extension is version 2.0 or later, and turned on. See `chrome://extensions`. The earlier versions can't connect.
+    3. You're using Google Chrome 125 or later. Other browsers aren't supported.
+    4. If you installed Chrome after Dume, quit Dume completely from its tray or menu bar icon and open it again. Then restart Chrome.
+  </Accordion>
+  <Accordion title="Chrome turned the extension off after an update">
+    Version 2.0 needs new permissions, and Chrome keeps it off until you accept them. Open `chrome://extensions` and turn Dume on. See [If you had the earlier extension](/chrome/setup#if-you-had-the-earlier-extension).
+  </Accordion>
+</AccordionGroup>
+
+## Dume doesn't do what I asked
+
+<AccordionGroup>
+  <Accordion title="Dume used its own browser instead of my Chrome">
+    Check that **Settings → Dume for Chrome** says **Connected to Chrome**. If it does, add "in my Chrome" to your request. For plain research on public pages, Dume uses its own browser on purpose. See [Which browser Dume uses](/chrome/overview#which-browser-dume-uses).
+  </Accordion>
+  <Accordion title="Dume works in the wrong Chrome profile">
+    Open **Settings → Dume for Chrome**. Press **Show this Chrome window** to see which profile is which, then **Use this one** on the right one. If the profile isn't listed, add the extension in it.
+  </Accordion>
+  <Accordion title="Typing @ doesn't show my tabs">
+    The list appears only while Chrome is connected. Type **@** at the start of a word, not in the middle of one. Tabs that show no website, such as Chrome's own settings, can't be used.
+  </Accordion>
+  <Accordion title="Dume says I didn't allow a website, but I want to now">
+    After a no, Dume leaves the website alone for ten minutes. Try again after that, or quit and reopen Dume.
+  </Accordion>
+  <Accordion title="Dume can't read a page">
+    Chrome doesn't let extensions work on some pages, such as its own settings and the Chrome Web Store. If a normal page doesn't work, reload it, wait until it has loaded, and ask again.
+  </Accordion>
+</AccordionGroup>
+
+## Dume stops or waits
+
+<AccordionGroup>
+  <Accordion title="It says &quot;Dume has a question&quot;">
+    Dume is waiting for your answer in the desktop app. Press **Answer in Dume**.
+  </Accordion>
+  <Accordion title="It says &quot;Paused&quot;">
+    You pressed pause, or closed Chrome's bar about debugging. Press **Resume** in the panel.
+  </Accordion>
+  <Accordion title="It says I'm using the tab">
+    Dume waits while you click or type in a tab it works in. Press **Continue** when you're done.
+  </Accordion>
+  <Accordion title="Dume is slow on LinkedIn and similar sites">
+    That's on purpose, to protect your account. See [Sites that restrict automated use](/chrome/privacy-and-control#sites-that-restrict-automated-use).
+  </Accordion>
+  <Accordion title="Dume says it doesn't know whether something happened">
+    If the connection drops in the middle of a step, Dume can't tell whether it went through. Look at the page before you ask it to try again.
+  </Accordion>
+</AccordionGroup>
+
+## If you're still stuck
+
+See [Dume troubleshooting](/account-settings/troubleshooting), or write to [care@dume.ai](mailto:care@dume.ai).
