@@ -19,6 +19,7 @@ You can't change this after you create a routine. To switch, delete the routine 
 | Where it runs | Your computer | Dume's servers |
 | Where it's available | Cowork desktop only | Web app and Cowork desktop |
 | If Dume isn't open | Catches up the next time the app opens | Runs on time |
+| Can use [your Chrome](#use-your-chrome-in-a-local-routine) | Yes | No |
 | Best for | Tasks that need a file or app on your computer | Anything that should keep running unattended, like a daily briefing |
 
 Your Routines list can show both kinds side by side.
@@ -32,6 +33,21 @@ Your Routines list can show both kinds side by side.
 A local routine uses your computer's own scheduler: launchd on macOS, or Task Scheduler on Windows. This means it survives sleep and restarts. If the desktop app isn't running when a local routine is due, the routine catches up the next time the app opens.
 
 You need [Cowork desktop](/product/dume-cowork) for local routines.
+
+## Use your Chrome in a local routine
+
+A local routine can work on websites where you're signed in, through [Dume for Chrome](/chrome/overview). Chrome has to be open when it runs. Cloud routines can't do this.
+
+When you create or edit a local routine, fill in these fields under **In your Chrome**:
+
+<Frame caption="A routine that may save and log notes in HubSpot without asking">
+  <img src="/images/chrome/routine.png" width="500" alt="The fields In your Chrome with app.hubspot.com as the website and Save and Log note as the buttons" />
+</Frame>
+
+- **Websites it may use:** the routine uses these without asking. Separate them with commas.
+- **Buttons it may press there without asking:** write them exactly as on the website.
+
+For anything else that sends, saves or changes something, the routine asks you and waits up to 30 minutes. It never presses the last button of a payment, and always asks on banking, health and government sites.
 
 ## How cloud routines run
 

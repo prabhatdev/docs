@@ -18,10 +18,17 @@
 - [Create and Edit Pictures](https://docs.dume.ai/features/image_gen): Make new pictures or change existing ones in a chat, a document or a workflow. Learn which key you need and how to describe what you want.
 
 ## Do Work With It
-- [Let Dume Use a Browser](https://docs.dume.ai/do-work-with-it/control-the-browser): Let Dume open websites, click, fill in forms and collect information for you in Cowork desktop, with or without your own Chrome logins.
+- [Let Dume Use a Browser](https://docs.dume.ai/do-work-with-it/control-the-browser): Let Dume open websites, click, fill in forms and collect information for you in Cowork desktop, in its own browser or in your Chrome.
 - [Let Dume Use Your Mac Apps](https://docs.dume.ai/do-work-with-it/control-your-mac): Ask Dume to do things in your Mac apps, from a normal chat or by voice with Dume Pilot. See what you need, how approval works and what is off limits.
 - [Ask About Past Chats](https://docs.dume.ai/do-work-with-it/cross-session-memory): Ask Dume what you decided or discussed in an earlier chat. It finds the conversation by its topic or title, reads it and answers from it.
 - [What Uses Credits](https://docs.dume.ai/do-work-with-it/what-uses-credits): See what costs Dume credits (messages, routines, AI steps), what doesn't, such as your own API keys, and simple ways to make your credits last.
+
+## Dume for Chrome
+- [Dume for Chrome: Let Dume Work in Your Browser](https://docs.dume.ai/chrome/overview): Dume for Chrome lets Dume work on websites where you're already signed in. Sum up pages, sort tabs, fill in forms and shop while you watch.
+- [Set Up Dume for Chrome](https://docs.dume.ai/chrome/setup): Add the Dume extension to Chrome and connect it to the desktop app in three steps. Includes updating from the earlier version and Chrome profiles.
+- [Use Dume for Chrome](https://docs.dume.ai/chrome/using-dume-for-chrome): Ask about a page, sort your tabs, hand over tasks, get help writing, and move data between websites and spreadsheets with Dume for Chrome.
+- [Dume for Chrome Privacy and Control](https://docs.dume.ai/chrome/privacy-and-control): See which tabs Dume can use in Chrome, where the pages it reads go, every question it asks before acting, and how to pause it or undo a permission.
+- [Dume for Chrome Troubleshooting](https://docs.dume.ai/chrome/troubleshooting): Fix common Dume for Chrome problems: it doesn't connect, was turned off after an update, uses the wrong browser or profile, or stops in the middle.
 
 ## Dume Pilot
 - [Dume Pilot: Control Your Mac by Voice](https://docs.dume.ai/pilot/overview): Talk to your Mac and Dume Pilot opens apps, clicks and types while you watch. See what it can do, what you need and what it costs.
@@ -89,14 +96,11 @@
 - [Profile and Security](https://docs.dume.ai/account-settings/profile-and-security): Update your Dume profile, change your password, see where you're logged in, and log out a device you don't recognize. All in Settings.
 - [Plans, Prices, and Billing](https://docs.dume.ai/account-settings/billing-and-plans): Compare Dume's Free, Go, Pro and Max plans by price, monthly credits, calling minutes and models, and see what happens when credits run out.
 - [Credit Cost Guide](https://docs.dume.ai/account-settings/credit-cost-guide): See roughly how many credits common Dume tasks cost, from a quick question to a full morning briefing, and why some models cost far more.
-- [Desktop App Settings](https://docs.dume.ai/account-settings/desktop-app): What each setting in the Cowork tab does: your workspace folder, notifications, keeping your computer awake, Chrome logins and updates.
+- [Desktop App Settings](https://docs.dume.ai/account-settings/desktop-app): What each setting in the Cowork tab does: your workspace folder, notifications, keeping your computer awake, the browser and updates.
 - [Use Your Own API Keys](https://docs.dume.ai/account-settings/ai-providers): Connect your own OpenAI, Anthropic, Google or other AI account (BYOK), or models on your own computer, and pay the provider instead of Dume credits.
-- [Dume Troubleshooting](https://docs.dume.ai/account-settings/troubleshooting): Something in Dume isn't working? Find the right fix for integrations, WhatsApp, phone calls, Dume Pilot, workflows, API keys and file search.
+- [Dume Troubleshooting](https://docs.dume.ai/account-settings/troubleshooting): Something in Dume isn't working? Find the right fix for integrations, WhatsApp, phone calls, Chrome, Dume Pilot, workflows, API keys and file search.
 
 ## Web app vs. Cowork desktop
 - [Dume Cowork Desktop App](https://docs.dume.ai/product/dume-cowork): Dume Cowork is the desktop app for Mac and Windows. It works with files on your computer, controls a browser, edits documents and runs jobs for you.
 - [Use Dume in Your Browser](https://docs.dume.ai/product/web-app): Use Dume in any browser with nothing to install. Sign in at app.dume.ai, connect your tools, attach files and send your first message.
 - [Web App vs. Cowork Desktop](https://docs.dume.ai/product/web-vs-cowork): Compare the Dume web app and the Cowork desktop app side by side, and see which one you need for local files, workflows, attachments and more.
-
-## Product
-- [Dume for Chrome](https://docs.dume.ai/product/chrome-extension): Install the Dume Chrome extension to summarize web pages, ask questions about them, draft replies, group tabs and research across several sites.
