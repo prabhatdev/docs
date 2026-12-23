@@ -7,110 +7,89 @@ icon: "notion"
 keywords: ['Notion','integration','pages','databases','search','comments']
 ---
 
-## Overview
-Connect Notion to quickly search content, create/update pages, manage databases, move/duplicate pages, and work with comments, users, and teams via chat.
+Connect Notion and you can ask Dume to search, create, update and move pages from chat. Dume can also manage databases, work with comments, and look up users and teams.
 
 <Note>
-Notion connects through Notion's own official server, so the exact list of actions below reflects what Notion currently exposes, not something Dume controls directly. It's accurate as of this writing and may expand as Notion adds capabilities.
+Notion decides which actions are available, not Dume. Dume connects through Notion's own official server, using MCP (Model Context Protocol), an open standard that lets AI apps talk to other tools. The list on this page is accurate as of this writing and may grow as Notion adds more.
 </Note>
 
-## 1. Connect (OAuth)
+## Connect Notion
+
 <Steps>
-  <Step title="Open Integrations">Settings → Integrations → Notion.</Step>
-  <Step title="Authenticate">Click Connect Notion and approve workspace access.</Step>
-  <Step title="Select Scope">Choose pages/databases to expose.</Step>
-  <Step title="Test">Ask: "Search Notion for OKR draft."</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Allow access to your workspace">Click **Connect Integration** on the Notion card and approve access to your workspace.</Step>
+  <Step title="Choose what Dume can access">Select the pages and databases to share with Dume.</Step>
+  <Step title="Check that it works">Ask Dume: "Search Notion for OKR draft."</Step>
 </Steps>
 
-<Tip>Revoke anytime in Notion → Settings → Connections.</Tip>
+## What Dume can do in Notion
 
-## 2. Supported actions
-- Search workspace content
-- Fetch page or database details
-- Create pages
-- Update page properties or content
-- Move pages to another parent
+**Pages**
+
+- Search your workspace
+- Get the details of a page
+- Create a page
+- Update a page's content or properties (its fields, such as status)
+- Move a page under another page
 - Duplicate a page
-- Create a database
-- Update database schema or properties
-- Add a comment
-- List comments on a page or block
-- Get teams and users
-- Get the current connected user's profile
 
-## 3. Quick commands
+**Databases**
+
+- Get the details of a database
+- Create a database
+- Update a database's properties or structure (its schema)
+
+**Comments and people**
+
+- Add a comment
+- List the comments on a page or block
+- List teams and users
+- Get your own Notion profile
+
+## Example requests
+
+Type requests like these in chat, in your own words.
+
+<Tabs>
+<Tab title="Search and read">
 ```
 Search Notion for product roadmap
-Fetch page 'Q4 Strategy'
-Create a page: Weekly Standup Notes under Team Hub
-Update page 'Launch Plan' set status = In Review
-Move page 'Design Specs' under /Archive
-Duplicate page 'Pricing Model'
-Create database: Customer Feedback (Properties: Source, Sentiment, Priority)
-Update database 'Project Tracker' add property Risk Level
-Add comment to page 'Roadmap' -> "Clarify timeline for phase 2"
-List comments on 'Launch Plan'
-List Notion users
-Get my Notion profile
-```
-
-## 4. Common patterns
-<Tabs>
-<Tab title="Search & retrieve">
-```
 Search pages about retention metrics
-Fetch database 'Feature Requests'
+Fetch page 'Q4 Strategy'
 Describe page 'Marketing Brief'
 ```
 </Tab>
-<Tab title="Page ops">
+<Tab title="Pages">
 ```
-Create page: Sprint 18 Retro under Engineering
+Create a page: Weekly Standup Notes under Team Hub
+Update page 'Launch Plan' set status = In Review
 Update page Sprint 18 Retro add summary
 Move page Sprint 17 Retro to Archive
-Duplicate page Template: Meeting Notes
+Duplicate page 'Pricing Model'
 ```
 </Tab>
-<Tab title="Database ops">
+<Tab title="Databases">
 ```
-Create database: Competitive Analysis (Properties: Competitor, Score, Notes)
-Update database Competitive Analysis add property Risk
-Fetch database Project Tracker
+Create database: Customer Feedback (Properties: Source, Sentiment, Priority)
+Update database 'Project Tracker' add property Risk Level
+Fetch database 'Feature Requests'
 ```
 </Tab>
-<Tab title="Comments & collaboration">
+<Tab title="Comments and people">
 ```
-Add comment to page Strategy -> "Need exec summary"
-Get comments on page Strategy
+Add comment to page 'Roadmap' -> "Clarify timeline for phase 2"
+List comments on 'Launch Plan'
 List teams
-List users
+List Notion users
+Get my Notion profile
 ```
 </Tab>
 </Tabs>
 
-## 5. Best practices
-| Goal | Tip |
-| ---- | ---- |
-| Faster search | Use clear titles + add tags property |
-| Clean structure | Archive or move obsolete pages regularly |
-| Reliable updates | Reference exact page name + property |
-| Scalable databases | Keep property names short & consistent |
+### Start a review page from your objectives
 
-## 6. Troubleshooting
-| Issue | Fix |
-| ----- | --- |
-| Page not found | Use exact title or fetch by link |
-| Permission denied | Reconnect and expand selected pages/databases |
-| Missing property | Update database schema first |
-| Search empty | Add more specific keywords or tags |
+Send these one after another in the same conversation:
 
-## 7. Security
-- OAuth tokens only, no passwords stored
-- You choose pages/databases exposed
-- Revoke access anytime
-- Write actions can require confirmation
-
-## 8. Sample flow
 ```
 Search Notion for quarterly objectives
 Fetch page 'Q1 Objectives'
@@ -118,4 +97,34 @@ Create page 'Q1 Review' under Strategy
 Add comment "Add metrics section"
 ```
 
-<Note>Need advanced automation? Ask Dume to combine Notion with Calendar or Drive in the same conversation, or set it up as a [routine](/routines/overview).</Note>
+## Tips for better results
+
+| Goal | Tip |
+| ---- | ---- |
+| Find pages faster | Use clear titles and add a tags property. |
+| Keep your workspace tidy | Archive or move old pages regularly. |
+| Update the right thing | Give the exact page name and property. |
+| Keep growing databases manageable | Keep property names short and consistent. |
+
+## If Notion doesn't work
+
+| Issue | Fix |
+| ----- | --- |
+| Page not found | Use the exact title, or give Dume the page's link. |
+| Permission denied | Reconnect and select more pages or databases. |
+| Missing property | Add the property to the database first. |
+| Search finds nothing | Add more specific keywords or tags. |
+
+## Security and access
+
+- **Your password stays private.** You sign in on Notion's own page (this is called OAuth). Notion gives Dume a limited key, called a token, so Dume never stores your password.
+- **You choose what to share.** Dume can use the pages and databases you select.
+- **Confirming changes:** Dume can ask you to confirm before it changes something.
+- **You can remove access at any time.** In Notion, go to Settings → Connections.
+
+## Related pages
+
+- [Google Calendar](/integrations/google-calendar) and [Google Drive](/integrations/google-drive): ask Dume to combine them with Notion in the same conversation.
+- [Routines](/routines/overview): have Dume run a Notion request on a schedule.
+- [MCP servers](/integrations/mcp/overview): connect other tools that aren't on the Integrations page.
+- [All integrations](/integrations/overview): see every app you can connect.

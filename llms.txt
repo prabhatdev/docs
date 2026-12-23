@@ -1,79 +1,102 @@
 # Dume.ai Documentation
 
-Dume.ai is an AI executive assistant you talk to like a person. It reads your inbox, calendar, and docs, drafts replies, files tickets, and runs recurring routines on a schedule — from the web app, the Cowork desktop app, or WhatsApp.
+> Dume is an AI assistant that works in your email, calendar, documents and apps. You ask in plain words, and it reads, writes, researches and runs repeated jobs. It works in the browser (web app), in the Cowork desktop app for Mac and Windows, on WhatsApp and by phone.
 
-## Getting Started
-- [Introduction](/index) - Overview of Dume.ai and quick start guide
-- [Personalization](/getting-started/personalisation) - Customize your AI assistant
-- [Connect Tools](/getting-started/connect-your-first-tool) - Link your first integration
-- [Chat Interface](/getting-started/chat-interface) - Learn to communicate with your AI assistant
+## Get Started
+- [Dume: Your AI Executive Assistant](https://docs.dume.ai/): Dume is an AI assistant that works in your email, calendar, documents and apps. Use it on the web, on your computer, on WhatsApp or by phone.
+- [Get Started With Dume](https://docs.dume.ai/getting-started/getting-started): Create a Dume account, connect Gmail and Google Calendar, and send your first request. A three-step guide with example prompts you can copy.
+- [Personalize Dume](https://docs.dume.ai/getting-started/personalisation): Tell Dume your role, timezone, language and preferred style so its answers fit you. Set it once in Settings and it applies everywhere you use Dume.
+- [Connect Your First Tool](https://docs.dume.ai/getting-started/connect-your-first-tool): Connect Gmail, Google Calendar, Slack, GitHub and other tools to Dume step by step, see what access you give, and check that the connection works.
+- [Chat With Dume](https://docs.dume.ai/getting-started/chat-interface): Learn how to ask Dume for things in plain words, use your connected tools from a chat, search the web, and write prompts that get useful answers.
 
-## Dume Pilot (Cowork desktop on Mac)
-- [Dume Pilot](/pilot/overview) - Voice assistant that sees your screen and uses your Mac for you; runs on your own OpenAI API key
-- [Set Up Dume Pilot](/pilot/setup) - Add an OpenAI key, choose screen sharing or voice only, allow macOS permissions
-- [Use Dume Pilot](/pilot/using-pilot) - Start, stop, interrupt, type, and ask Pilot to point things out
-- [Privacy and Control](/pilot/privacy-and-control) - What Pilot can see and touch, per-app approval, how to stop it
-- [Dume Pilot Settings](/pilot/settings) - Shortcut, voice, cursor speed, always-allowed apps
-- [Dume Pilot Troubleshooting](/pilot/troubleshooting) - Fixes for common problems
-- [Control Your Mac](/do-work-with-it/control-your-mac) - Operating Mac apps by voice or from a normal session
-- [Use Your Own API Keys](/account-settings/ai-providers) - Connect OpenAI, Anthropic, Google or a custom endpoint; billed by the provider, not in Dume credits
+## Core Workspace
+- [Chat Sessions and Tabs](https://docs.dume.ai/core-workspace/sessions): Keep several Dume chats open in tabs, let tasks run in the background, follow each step in the Progress panel, and open the files Dume makes.
+- [Workspace: Create, Find, and Ask Your Files](https://docs.dume.ai/core-workspace/workspace): Search inside PDF, Word, Excel and other files on your computer, ask questions across several documents, and create new files in Dume Workspace.
+- [Voice Mode](https://docs.dume.ai/core-workspace/voice-mode): Have a live spoken conversation with Dume instead of typing. See how to start and end voice mode, and how it differs from dictation and phone calls.
+- [Find, Rename, or Delete Past Chats](https://docs.dume.ai/core-workspace/history): Every Dume chat is saved. Find an old conversation with Search chats or All chats, open it where you left off, rename it, or delete it for good.
+- [Choose an AI Model](https://docs.dume.ai/features/multiple_llm): See which AI models Dume offers, which one is free, how to switch models in a chat, set a default, and how your choice changes what a message costs.
+- [Create and Edit Pictures](https://docs.dume.ai/features/image_gen): Make new pictures or change existing ones in a chat, a document or a workflow. Learn which key you need and how to describe what you want.
 
-## Dume Office and files (Cowork desktop)
-- [Dume Office](/office/overview) - Seven native editors with Dume's AI copilot built in
-- [Docs](/office/docs), [Sheets](/office/sheets), [Slides](/office/slides), [PDF](/office/pdf) - Real .docx, .xlsx, .pptx, and .pdf files
-- [Markdown](/office/markdown) - Linked plain-text notes
-- [HTML](/office/html) - Web pages, edited visually or in code
-- [Whiteboard](/office/whiteboard) - Flowcharts, mind maps, and org charts
-- [Workspace](/core-workspace/workspace) - Search inside files on your computer and ask questions across starred files
+## Do Work With It
+- [Let Dume Use a Browser](https://docs.dume.ai/do-work-with-it/control-the-browser): Let Dume open websites, click, fill in forms and collect information for you in Cowork desktop, with or without your own Chrome logins.
+- [Let Dume Use Your Mac Apps](https://docs.dume.ai/do-work-with-it/control-your-mac): Ask Dume to do things in your Mac apps, from a normal chat or by voice with Dume Pilot. See what you need, how approval works and what is off limits.
+- [Ask About Past Chats](https://docs.dume.ai/do-work-with-it/cross-session-memory): Ask Dume what you decided or discussed in an earlier chat. It finds the conversation by its topic or title, reads it and answers from it.
+- [What Uses Credits](https://docs.dume.ai/do-work-with-it/what-uses-credits): See what costs Dume credits (messages, routines, AI steps), what doesn't, such as your own API keys, and simple ways to make your credits last.
 
-## Workflows (Cowork desktop 4.4 and later)
-- [Workflows](/workflows/overview) - Build a repeated job from steps; saved only on the user's computer
-- [Build a Workflow](/workflows/build-a-workflow) - Describe it to Dume or drag and connect steps, then test it
-- [All Steps at a Glance](/workflows/steps) - Which step to use for what
-- [Start and AI Steps](/workflows/ai-steps) - Start, Ask AI, Give AI a task
-- [File and Spreadsheet Steps](/workflows/file-steps) - List, read, save and move files; read and add rows
-- [Web and Image Steps](/workflows/web-and-image-steps) - Search the web, read a page, create or edit an image
-- [App, Website and Mac Steps](/workflows/app-steps) - Connected apps, Dume documents, websites, Mac apps
-- [Steps That Steer the Workflow](/workflows/flow-steps) - Decide, repeat, wait for approval, wait, run another workflow, show the result
-- [Advanced Steps](/workflows/advanced-steps) - Prepare values, code, web request, sticky note
-- [Start Automatically](/workflows/start-automatically) - Set times, new files, new app items, shortcut, another workflow
-- [Runs and Approvals](/workflows/runs-and-approvals) - Approving steps, retrying failed runs, privacy
-- [Templates](/workflows/templates) - Company research, SEO audit, competitor finder, invoice intake, LinkedIn post, inbox triage
-- [Workflow Troubleshooting](/workflows/troubleshooting) - Fixes for common problems
+## Dume Pilot
+- [Dume Pilot: Control Your Mac by Voice](https://docs.dume.ai/pilot/overview): Talk to your Mac and Dume Pilot opens apps, clicks and types while you watch. See what it can do, what you need and what it costs.
+- [Set Up Dume Pilot](https://docs.dume.ai/pilot/setup): Set up Dume Pilot in a few minutes: add your OpenAI key, choose what to share, and allow Microphone, Screen Recording and Accessibility on your Mac.
+- [Use Dume Pilot](https://docs.dume.ai/pilot/using-pilot): Start a Dume Pilot conversation, tell it what to do on your Mac, change your mind halfway, type instead of talking, and stop it at any time.
+- [Dume Pilot Privacy and Control](https://docs.dume.ai/pilot/privacy-and-control): See what Dume Pilot shares with OpenAI, how you approve each app, which parts of your Mac it can never touch, and the fastest ways to stop it.
+- [Dume Pilot Settings](https://docs.dume.ai/pilot/settings): Change Dume Pilot's keyboard shortcut, voice, screen sharing, cursor speed and always-allowed apps. A plain explanation of every setting.
+- [Dume Pilot Troubleshooting](https://docs.dume.ai/pilot/troubleshooting): Fix common Dume Pilot problems: it won't start, can't hear you, can't see your screen, doesn't click or type, or a Mac permission seems missing.
 
-## Models and pictures
-- [Choosing a model](/features/multiple_llm) - Dume's models, favorites, and credit use
-- [Create and Edit Pictures](/features/image_gen) - In chats, Dume Office and workflows, with the user's own OpenAI or Google key
+## Dume Office
+- [Dume Office](https://docs.dume.ai/office/overview): Dume Office is seven editors with an AI copilot built in. Open and edit real Word, Excel, PowerPoint, PDF, Markdown, HTML and whiteboard files.
+- [Dume Docs](https://docs.dume.ai/office/docs): Write, rewrite and format Word (.docx) files with an AI copilot beside your document. Dume Docs saves real Word files on your own computer.
+- [Dume Sheets](https://docs.dume.ai/office/sheets): Build and analyze Excel (.xlsx) spreadsheets with an AI copilot: ask questions, add formulas and charts, and clean up data in plain words.
+- [Dume Slides](https://docs.dume.ai/office/slides): Create and edit PowerPoint (.pptx) presentations with an AI copilot. Describe the deck you need, then change slides by hand or by asking.
+- [Dume PDF](https://docs.dume.ai/office/pdf): Read, edit, fill in, mark up and sign PDF files with an AI copilot. Summarize long documents, ask questions, and make scans searchable on a Mac.
+- [Dume Markdown](https://docs.dume.ai/office/markdown): Write notes in ordinary Markdown (.md) files without learning Markdown. Link notes together, add tables and diagrams, and let the AI copilot help.
+- [Dume HTML](https://docs.dume.ai/office/html): Edit web pages by clicking on them, in code, or by telling the AI copilot what you want. Dume HTML works with real .html files on your computer.
+- [Dume Whiteboard](https://docs.dume.ai/office/whiteboard): Describe a flowchart, mind map or org chart and Dume draws it with shapes you can move. Add sticky notes and sketches, or draw it all by hand.
+
+## Workflows
+- [Workflows](https://docs.dume.ai/workflows/overview): Build a job once from simple steps, watch each step run, and let Dume repeat it for you. No code needed. Workflows run in Cowork desktop.
+- [Build a Workflow](https://docs.dume.ai/workflows/build-a-workflow): Create a workflow by describing it in your own words or by adding and connecting steps yourself. Then test it and use one step's result in another.
+- [All Workflow Steps](https://docs.dume.ai/workflows/steps): Find the right workflow step for the job. One list of every step in Dume, what each one does, and a link to a full explanation with pictures.
+- [Start and AI Steps](https://docs.dume.ai/workflows/ai-steps): Set what your workflow asks for when it starts, get a quick answer with Ask AI, or hand over a bigger job with Give AI a task. With examples.
+- [File and Spreadsheet Steps](https://docs.dume.ai/workflows/file-steps): Read, save, move and list files in a workflow, and read or add rows in an Excel spreadsheet. Every setting explained, with screenshots.
+- [Web and Image Steps](https://docs.dume.ai/workflows/web-and-image-steps): Search the web, read a web page, and create or edit an image as part of a workflow. See each setting and what later steps can use.
+- [App, Website and Mac Steps](https://docs.dume.ai/workflows/app-steps): Use your connected apps, Dume documents, websites and Mac apps in a workflow. See how to set up each step and when Dume asks for your OK.
+- [Steps That Decide, Repeat, and Wait](https://docs.dume.ai/workflows/flow-steps): Make a workflow choose between two paths, repeat for each item in a list, wait for your approval or a set time, and show you the result.
+- [Advanced Steps](https://docs.dume.ai/workflows/advanced-steps): Go further with Dume workflows: prepare values, run your own code, call another service with a web request, and leave yourself notes.
+- [Start a Workflow Automatically](https://docs.dume.ai/workflows/start-automatically): Let a workflow start at set times, when a new file or app item arrives, or with a keyboard shortcut. Includes what happens if your computer is off.
+- [Runs and Approvals](https://docs.dume.ai/workflows/runs-and-approvals): See what each workflow run did, approve or decline a waiting step, retry a run that failed, and learn what is kept on your computer.
+- [Workflow Templates](https://docs.dume.ai/workflows/templates): Start from a ready-made Dume workflow, such as company research, an SEO audit, a competitor finder or invoice intake, and make it your own.
+- [Workflow Troubleshooting](https://docs.dume.ai/workflows/troubleshooting): Your workflow didn't start, stopped halfway or gave the wrong result? Find the cause and the fix for the most common Dume workflow problems.
+
+## Routines
+- [Routines](https://docs.dume.ai/routines/overview): Give Dume an instruction and a schedule, such as a briefing every weekday at 8am, and it does the job by itself. Learn to create and manage routines.
+- [Local vs. Cloud Routines](https://docs.dume.ai/routines/local-vs-cloud): Local routines run on your computer and cloud routines run on Dume's servers. Compare the two and choose the right one before you create a routine.
+- [Routine Schedules and Templates](https://docs.dume.ai/routines/scheduling-and-templates): Choose when a Dume routine runs, from every few minutes to once a month, or start from one of seven templates such as Morning Briefing.
+
+## Skills
+- [Skills](https://docs.dume.ai/skills/overview): Skills are the things Dume knows how to do, such as sending email or researching the web. See how they work and how to turn them on or off.
+- [Skills Included With Dume](https://docs.dume.ai/skills/bundled-skills): See every skill that comes with Dume, what each one does, and which ones need the Cowork desktop app for Mac or Windows.
+- [Create Your Own Skill](https://docs.dume.ai/skills/custom-skills): Teach Dume a new skill in three ways: describe it and let AI write it, import a SKILL.md file, or import one from a public GitHub link.
 
 ## Integrations
-- [Gmail](/integrations/gmail) - Email summarization, triage, search, and drafting
-- [Google Calendar](/integrations/google-calendar) - Scheduling and meeting management
-- [Google Docs](/integrations/google_docs) - Document creation and editing
-- [Google Sheets](/integrations/google_sheets) - Spreadsheet management
-- [Google Drive](/integrations/google-drive) - File search and storage
-- [GitHub](/integrations/github) - Repository management and PR reviews
-- [Slack](/integrations/slack) - Tool access for messages and channels
-- [Notion](/integrations/notion) - Knowledge base management
-- [Microsoft 365](/integrations/microsoft_365) - Outlook and Office document access
-- [MCP Servers](/integrations/mcp/overview) - Connect any custom MCP server by URL
+- [Integrations](https://docs.dume.ai/integrations/overview): See every app you can connect to Dume, including Gmail, Google Calendar, Slack, Notion, GitHub and Microsoft 365, and how connecting works.
+- [Connect Gmail to Dume](https://docs.dume.ai/integrations/gmail): Connect Gmail and ask Dume to summarize, search, write, send and organize your email. Setup steps, example requests, fixes and security.
+- [Connect More Than One Account](https://docs.dume.ai/features/multiple_accounts): Connect a second Gmail or other account to Dume, tell it which one to use in a chat, and keep your work and personal information apart.
+- [Connect Google Calendar to Dume](https://docs.dume.ai/integrations/google-calendar): Connect Google Calendar and ask Dume to show, create, move and delete events in plain words. Setup steps, example requests and fixes.
+- [Connect Google Docs to Dume](https://docs.dume.ai/integrations/google_docs): Connect Google Docs and ask Dume to find, describe, create, update and download documents. Setup steps, example requests and fixes.
+- [Connect Google Sheets to Dume](https://docs.dume.ai/integrations/google_sheets): Connect Google Sheets and ask Dume to find, describe, create and update spreadsheets in plain words. Setup steps, example requests and fixes.
+- [Connect Google Drive to Dume](https://docs.dume.ai/integrations/google-drive): Connect Google Drive and ask Dume to find files, read what's in them, create folders and move or delete files. Setup steps and examples.
+- [Connect GitHub to Dume](https://docs.dume.ai/integrations/github): Connect GitHub and ask Dume about repositories, issues, pull requests and workflows in plain words. Setup, example requests, limits and fixes.
+- [Connect Slack to Dume](https://docs.dume.ai/integrations/slack): Connect Slack so Dume can post messages to your channels and look up channels and people. See what it can't do yet, plus setup steps and fixes.
+- [Connect Notion to Dume](https://docs.dume.ai/integrations/notion): Connect Notion and ask Dume to search, create, update and move pages and databases. Setup steps, example requests, fixes and security.
+- [Connect Microsoft 365 to Dume](https://docs.dume.ai/integrations/microsoft_365): Connect Microsoft 365 and ask Dume about your calendar, Teams chats, OneDrive files, Excel, tasks and SharePoint. Setup steps and examples.
+- [MCP Servers](https://docs.dume.ai/integrations/mcp/overview): MCP is an open standard for connecting AI to other tools. See when to use an MCP server with Dume, what it can do and how you stay in control.
+- [Add an MCP Server](https://docs.dume.ai/integrations/mcp/setup): Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in five steps.
 
-## Key Features
-- **Real integrations**: Gmail, Google Calendar, Docs, Sheets, Drive, GitHub, Slack, Notion, Microsoft 365, plus any custom MCP server
-- **Routines**: schedule a recurring instruction and Dume runs it on its own, locally or in the cloud
-- **Workflows**: in Cowork desktop, build a repeated job from steps, with approvals and automatic starts
-- **Natural language interface**: no commands to memorize, just ask
-- **WhatsApp and phone**: message or call Dume directly, no app required
-- **Dume Pilot**: on a Mac, talk to Dume and it sees your screen and uses your apps for you, on your own OpenAI key
-- **Your own API keys**: in Cowork desktop, connect your own provider accounts and be billed by them
-- **Cross-platform**: web app and Cowork desktop app share the same experience
+## Channels
+- [Use Dume on WhatsApp](https://docs.dume.ai/interfaces/whatsapp): Link your WhatsApp account to Dume and message your assistant from your phone. Setup with a QR code, what you can ask, and answers to common questions.
+- [Phone Calls With Dume](https://docs.dume.ai/interfaces/phone): Call Dume from any phone, or let Dume call you when a task is done. See the number, supported countries, credit costs and how to set it up.
 
-## Common Use Cases
-- Email management and drafting
-- Calendar scheduling and meeting coordination
-- Document creation and editing
-- Project management and task tracking
-- Data analysis and visualization
-- Research and information gathering
-- Recurring reports and daily briefings
+## Account & Settings
+- [Profile and Security](https://docs.dume.ai/account-settings/profile-and-security): Update your Dume profile, change your password, see where you're logged in, and log out a device you don't recognize. All in Settings.
+- [Plans, Prices, and Billing](https://docs.dume.ai/account-settings/billing-and-plans): Compare Dume's Free, Go, Pro and Max plans by price, monthly credits, calling minutes and models, and see what happens when credits run out.
+- [Credit Cost Guide](https://docs.dume.ai/account-settings/credit-cost-guide): See roughly how many credits common Dume tasks cost, from a quick question to a full morning briefing, and why some models cost far more.
+- [Desktop App Settings](https://docs.dume.ai/account-settings/desktop-app): What each setting in the Cowork tab does: your workspace folder, notifications, keeping your computer awake, Chrome logins and updates.
+- [Use Your Own API Keys](https://docs.dume.ai/account-settings/ai-providers): Connect your own OpenAI, Anthropic, Google or other AI account (BYOK), or models on your own computer, and pay the provider instead of Dume credits.
+- [Dume Troubleshooting](https://docs.dume.ai/account-settings/troubleshooting): Something in Dume isn't working? Find the right fix for integrations, WhatsApp, phone calls, Dume Pilot, workflows, API keys and file search.
 
-For comprehensive documentation and tutorials, visit https://docs.dume.ai
+## Web app vs. Cowork desktop
+- [Dume Cowork Desktop App](https://docs.dume.ai/product/dume-cowork): Dume Cowork is the desktop app for Mac and Windows. It works with files on your computer, controls a browser, edits documents and runs jobs for you.
+- [Use Dume in Your Browser](https://docs.dume.ai/product/web-app): Use Dume in any browser with nothing to install. Sign in at app.dume.ai, connect your tools, attach files and send your first message.
+- [Web App vs. Cowork Desktop](https://docs.dume.ai/product/web-vs-cowork): Compare the Dume web app and the Cowork desktop app side by side, and see which one you need for local files, workflows, attachments and more.
+
+## Product
+- [Dume for Chrome](https://docs.dume.ai/product/chrome-extension): Install the Dume Chrome extension to summarize web pages, ask questions about them, draft replies, group tabs and research across several sites.

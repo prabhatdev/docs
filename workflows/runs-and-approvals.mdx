@@ -7,13 +7,13 @@ icon: "circle-check"
 keywords: ['workflow runs', 'approve workflow step', 'retry workflow', 'workflow history', 'workflow privacy', 'workflow safety']
 ---
 
-Each time a workflow runs, you can follow it step by step. Click **Runs** in the workflow to see the current run and earlier ones.
+A run is one time that a Dume [workflow](/workflows/overview) does its job. You can follow each run step by step, approve what it wants to do, and fix a step that failed. Click **Runs** in the workflow to see the current run and earlier ones.
 
 <Frame caption="This run is waiting for you. You can correct the text before it goes on">
   <img src="/images/workflows/approval.png" alt="A run waiting for approval, with a reply to check and the list of finished steps" />
 </Frame>
 
-## When it asks you
+## Approve a step or stop the run
 
 Steps that send, save, change or delete something show you exactly what they're about to do and wait:
 
@@ -43,14 +43,20 @@ For an app action that only looks something up, you can turn off **Ask me before
 
 Click a step in the run to see what it got and what it gave back. Pictures appear in the result: click one to see it large, open it, or show it in its folder.
 
-## When a step fails
+## If a step fails
+
+The run says which step failed and why. You can then choose:
 
 - **Try again** continues from the step that failed. Finished steps aren't repeated, so nothing is sent twice.
-- **Fix with Dume** looks at what went wrong and suggests a change to the workflow. You see it before it's made.
+- **Fix with Dume** looks at what went wrong and suggests a change to the workflow. You see the change before it's made.
 
-Sometimes Dume can't tell whether a step went through, for example if the internet dropped while an email was being sent. Then it asks you to check, and you say whether it happened, instead of risking doing it twice.
+For common causes, see [Workflow troubleshooting](/workflows/troubleshooting).
 
-## What stays on your computer
+Sometimes Dume can't tell whether a step went through, for example if the internet dropped while an email was being sent. Then it asks you to check and say whether it happened, so it doesn't risk doing it twice.
+
+## What is saved, and where your data goes
+
+Workflows and runs stay on your computer. What a step reads or sends can go to an AI provider or app:
 
 - Your workflows and their runs are saved only on this computer. They don't sync to the web app or another computer.
 - Finished runs are deleted after 30 days. Files a run saved stay where they are.
@@ -59,5 +65,5 @@ Sometimes Dume can't tell whether a step went through, for example if the intern
 - What an AI step reads goes to the provider of the model you chose, as in a chat. What an app step sends goes to that app.
 
 <Warning>
-AI can make mistakes and may be misled by text in an email, file or web page. Keep approvals on for anything you couldn't take back.
+AI can make mistakes and may be misled by text in an email, file or web page. Keep approvals on for anything you couldn't undo.
 </Warning>

@@ -7,7 +7,7 @@ icon: "wand-magic-sparkles"
 keywords: ['Dume Pilot', 'voice control Mac', 'computer use', 'desktop control', 'BYOK', 'OpenAI API key']
 ---
 
-Dume Pilot is a voice assistant inside [Cowork desktop](/product/dume-cowork) that can see your screen and use your Mac for you. You say what you want, and it opens apps, clicks, types, presses keys, uses menus and changes settings, with its own cursor on screen so you can follow every step.
+Dume Pilot is a voice assistant that can see your screen and use your Mac for you. It's part of [Cowork desktop](/product/dume-cowork). You say what you want, and it opens apps, clicks, types, presses keys, uses menus and changes settings. It has its own cursor on screen, so you can follow every step.
 
 <Frame caption="Pilot at work: the orb turns orange and the pill says what it is doing">
   <img src="/images/pilot/orb-working.png" width="440" alt="An orange orb above a small pill that says Opening Calendar, with a stop button" />
@@ -17,7 +17,7 @@ Dume Pilot is a voice assistant inside [Cowork desktop](/product/dume-cowork) th
 Dume Pilot is in Cowork desktop 4.3 and later, on Macs with Apple Silicon. It isn't available on Windows or in the web app yet.
 </Info>
 
-## What you can ask for
+## What you can ask Pilot to do
 
 ```
 Open TextEdit and write a packing list for a weekend trip
@@ -27,19 +27,25 @@ Show me where to change the wallpaper
 Find last month's invoice in my Documents and tell me the total
 ```
 
-The first three Pilot does itself, on screen. The fourth it answers by pointing: it draws a circle or arrow where the setting is and leaves the clicking to you. The last one is a longer job, so Pilot hands it to Dume's agent, which works in the background and reports back by voice.
+Pilot handles these in three ways:
+
+- **It does it on screen.** Pilot does the first three itself.
+- **It shows you where.** For the fourth, it draws a circle or arrow where the setting is and leaves the clicking to you.
+- **It hands over a longer job.** The last one goes to Dume's agent, which works in the background. Pilot tells you the result by voice.
 
 ## What you need
 
 | | |
 |---|---|
 | A Mac with Apple Silicon | Running Cowork desktop 4.3 or later |
-| Your own OpenAI API key | Added under **Settings → AI providers**. See [Use your own API keys](/account-settings/ai-providers) |
+| Your own OpenAI API key (a code that lets Dume use your OpenAI account) | Added under **Settings → AI providers**. See [Use your own API keys](/account-settings/ai-providers) |
 | Three macOS permissions | Microphone, Screen Recording and Accessibility. Pilot walks you through them |
 
-## What it costs
+## What Dume Pilot costs
 
-Pilot runs on your own OpenAI key, not on Dume credits. OpenAI bills that key directly, by the minute, while a conversation is running. OpenAI sets the rates, so check its pricing and your usage in your OpenAI account. Nothing is sent before you start a conversation or after you stop it.
+Pilot runs on your own OpenAI key, not on Dume credits. OpenAI bills that key directly, by the minute, while a conversation is running. OpenAI sets the rates, so check its pricing and your usage in your OpenAI account.
+
+Nothing is sent before you start a conversation or after you stop it.
 
 Jobs that Pilot hands to Dume's agent are ordinary Dume sessions, so they cost what any session costs. See [What uses credits](/do-work-with-it/what-uses-credits).
 
@@ -47,7 +53,7 @@ Jobs that Pilot hands to Dume's agent are ordinary Dume sessions, so they cost w
 A conversation can keep costing money for as long as it is open. Stop Pilot when you're done.
 </Tip>
 
-## Start here
+## Get started with Pilot
 
 <CardGroup cols={2}>
 <Card title="Set up Pilot" icon="list-check" href="/pilot/setup">
@@ -63,3 +69,5 @@ A conversation can keep costing money for as long as it is open. Stop Pilot when
   Voice, shortcut, cursor speed, always-allowed apps and more.
 </Card>
 </CardGroup>
+
+If something goes wrong, see [Dume Pilot troubleshooting](/pilot/troubleshooting).

@@ -9,19 +9,21 @@ keywords: ['Dume Whiteboard', 'AI diagram', 'flowchart', 'mind map', 'org chart'
 
 <Note>Part of [Dume Office](/office/overview), in Cowork desktop for macOS and Windows.</Note>
 
-Dume Whiteboard is a canvas for diagrams, sticky notes, and sketches in Cowork desktop. Draw by hand, or describe what you need and Dume draws a first version made of real shapes you can move and edit. Boards are saved on your computer as `.whiteboard` files.
+Dume Whiteboard is a canvas in Cowork desktop for flowcharts, mind maps, org charts, sticky notes, and sketches. Draw by hand, or describe what you need to the AI copilot, the panel beside your board. Dume then draws a first version made of real shapes you can move and edit.
+
+Boards are saved on your computer as `.whiteboard` files.
 
 <Frame caption="A flowchart Dume drew from one sentence">
   <img src="/images/office/whiteboard.png" alt="A refund flowchart on the whiteboard, with the request in the copilot on the right" />
 </Frame>
 
-## Opening a board
+## Open or create a board
 
-- **Describe it**: on the [Workspace page](/core-workspace/workspace), choose **Create**, set the file type to **Whiteboard**, and type what you want drawn.
-- **Start blank**: **New → Whiteboard** on the Workspace page.
-- **Open a file**: **Open file → Whiteboard** opens a `.whiteboard` file or a Visio drawing (`.vsdx`, `.vsdm`).
+- **Describe it:** On the [Workspace page](/core-workspace/workspace), choose **Create**, set the file type to **Whiteboard**, and type what you want drawn.
+- **Start blank:** On the Workspace page, choose **New → Whiteboard**.
+- **Open a file:** **Open file → Whiteboard** opens a `.whiteboard` file or a Visio drawing (`.vsdx`, `.vsdm`).
 
-## What the copilot can do
+## What you can ask the copilot
 
 Open the AI panel in the editor and ask:
 
@@ -32,11 +34,11 @@ Group these sticky notes by theme
 Summarize this board and suggest next steps
 ```
 
-Select sticky notes or shapes first if your request is only about those.
+If your request is only about some sticky notes or shapes, select them first.
 
 The copilot can also make a picture and add it, or change one that's already there. See [Create and edit pictures](/features/image_gen).
 
-## Drawing by hand
+## Draw by hand
 
 Press a letter to switch tools:
 
@@ -59,7 +61,7 @@ Press a letter to switch tools:
 - **Re-layout diagram** tidies the shapes you select, top to bottom or left to right.
 - **Presentation** hides the tools so you can show the board to other people.
 
-## Bringing in existing diagrams
+## Import from Visio, Mermaid, draw.io or Excalidraw
 
 | From | How |
 |---|---|
@@ -68,15 +70,20 @@ Press a letter to switch tools:
 
 Some Visio content gets simplified, such as unusual shapes or rotation. Whiteboard tells you what it changed when the drawing opens. Older `.vsd` files need to be saved as `.vsdx` in Visio first.
 
-From Mermaid, Whiteboard reads flowcharts, sequence diagrams, and mind maps.
+From Mermaid (diagrams written as text), Whiteboard reads flowcharts, sequence diagrams, and mind maps.
 
-## Saving and exporting
+## Save or export a board
 
 Use **Export board** to save as PNG, SVG, PDF, or Visio (`.vsdx`). Tick **Selected objects only** to export part of a board.
 
 Once a board has been saved, **Auto save** can save it again every 30 seconds and whenever you switch away from the window.
 
-## Limits
+## Board size and picture limits
 
 - A board holds up to 5,000 objects.
 - Pictures can be PNG, JPEG, GIF, or WebP, up to 8 MB each.
+
+## Related
+
+- [Dume Slides](/office/slides) for PowerPoint presentations
+- [Dume Markdown](/office/markdown) for notes with diagrams

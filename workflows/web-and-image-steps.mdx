@@ -7,9 +7,11 @@ icon: "globe"
 keywords: ['web search step', 'read web page', 'create image', 'edit image', 'AI images', 'workflow nodes']
 ---
 
+These steps let a Dume workflow search the web, read a web page, and create or edit an image. Use them when a job needs current information or a picture. For other steps, see [all workflow steps](/workflows/steps).
+
 ## Search the web
 
-Finds current pages about something, with the parts that fit your search. No key or setup needed.
+Finds current web pages about a topic, with the parts that fit your search. It needs no key or setup.
 
 <Frame caption="Searches for news about the company whose website was read before">
   <img src="/images/workflows/steps/web-search.png" alt="Search the web with a search text and the number of pages" />
@@ -20,15 +22,18 @@ Finds current pages about something, with the parts that fit your search. No key
 | **Search for** | What you'd type into a search engine. Short works best. |
 | **How many pages** | Up to 20. It takes 8 if you leave it empty. |
 
-**Later steps can use** **Result**, all pages as one text, and **Results**, a list of pages for a repeat, each with title, address and content.
+**Later steps can use:**
+
+- **Result:** all pages as one text.
+- **Results:** a list of pages for [Repeat for each item](/workflows/flow-steps#repeat-for-each-item), each with title, address and content.
 
 <Tip>
-Follow it with **Ask AI**: "Answer only from these pages and put the address next to each fact."
+Follow it with [Ask AI](/workflows/ai-steps#ask-ai): "Answer only from these pages and put the address next to each fact."
 </Tip>
 
 ## Read a web page
 
-Gets the text of one public page.
+Gets the text of one public web page, so later steps can work with it.
 
 <Frame caption="Reads the address you enter at the start">
   <img src="/images/workflows/steps/read-page.png" alt="Read a web page with an address from the Start step" />
@@ -38,14 +43,14 @@ Enter the full **Address**, starting with `https://`. If a page is very long, ra
 
 **Later steps can use** the page's text as **Result**, its **Title** and its address.
 
-It can't sign in or click. For that, use [Use a website](/workflows/app-steps#use-a-website).
+This step can't sign in or click. For that, use [Use a website](/workflows/app-steps#use-a-website).
 
 ## Create an image
 
 Makes a picture from a description and saves it as a new file.
 
 <Info>
-Image steps need your own OpenAI or Google key. The provider charges for each picture. See [Create and edit pictures](/features/image_gen).
+Image steps need your own OpenAI or Google key (a code from the provider that lets Dume use your account there). The provider charges for each picture. See [Create and edit pictures](/features/image_gen).
 </Info>
 
 <Frame caption="A wide picture for a post, saved in the Pictures folder">

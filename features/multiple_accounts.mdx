@@ -7,39 +7,33 @@ icon: "users"
 keywords: ['multiple accounts', 'multi-account', 'account management', 'Gmail multiple accounts', 'integration accounts']
 ---
 
+Some Dume integrations let you connect more than one account. For example, you can connect your work Gmail and your personal Gmail separately, then tell Dume which one to use in a chat.
+
 <Frame caption="Two Gmail accounts connected to one Dume account">
   <img src="/images/integrations/accounts.png" alt="The Gmail panel listing two accounts with an Add Account button" />
 </Frame>
 
-Some integrations support connecting more than one account. Gmail is the clearest case: connect your work and personal inboxes separately, and ask Dume to work with either one by name.
-
-<CardGroup cols={2}>
-<Card title="Unified access" icon="layer-group">
-  Manage every connected account from one place, no switching apps.
-</Card>
-<Card title="Separation with control" icon="users-gear">
-  Keep work and personal data apart while still working from one chat.
-</Card>
-<Card title="Cross-account queries" icon="bolt">
-  Ask Dume to search or act across every connected account at once.
-</Card>
-</CardGroup>
-
-## How it works
+## Connect a second account
 
 <Steps>
   <Step title="Connect your main account">
-    Connect the integration normally from [Integrations](/integrations/overview).
+    Connect it from [Integrations](/integrations/overview) as usual.
   </Step>
   <Step title="Add another account">
-    Click the settings icon on the same card, then **Add Account**, and sign in with the second one.
+    Click the settings icon on the same card, then **Add Account**. Sign in with the second account.
   </Step>
   <Step title="Say which one you mean">
-    "Show emails from my work account" or "Send from my personal Gmail" tells Dume which one to use. If it isn't clear, use the email address.
+    In a chat, say "my work account" or "my personal Gmail". If it isn't clear, use the email address.
   </Step>
 </Steps>
 
-## Example commands
+<Info>
+How many accounts you can connect per integration depends on your plan. See [Billing & plans](/account-settings/billing-and-plans).
+</Info>
+
+## Choose which account Dume uses
+
+Name the account in your request. You can also ask Dume to search or act across every connected account at once.
 
 ```
 Show emails from my work account
@@ -47,10 +41,8 @@ Send from my personal Gmail
 Search all Gmail accounts for "invoice"
 ```
 
-<Info>
-How many accounts you can connect per integration depends on your plan. See [Billing & plans](/account-settings/billing-and-plans).
-</Info>
+You manage all your accounts in one place and work with them from one chat. Your work and personal data stay apart. See [Gmail](/integrations/gmail) for more you can ask.
 
-## Security
+## Disconnect one account
 
-Each connected account keeps its own authentication token and permissions, so disconnecting one doesn't affect the others.
+Disconnecting one account doesn't affect the others. Each connected account keeps its own permissions and its own authentication token (the key that lets Dume access it).

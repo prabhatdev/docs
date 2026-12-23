@@ -7,35 +7,39 @@ icon: "list-check"
 keywords: ['Dume Pilot setup', 'OpenAI API key', 'macOS permissions', 'Screen Recording', 'Accessibility', 'Microphone']
 ---
 
-Setting up Pilot takes a few minutes and you only do it once. You need Cowork desktop 4.3 or later on a Mac with Apple Silicon.
+Set up [Dume Pilot](/pilot/overview) once, in a few minutes, and you can control your Mac by voice. You need Cowork desktop 4.3 or later on a Mac with Apple Silicon.
+
+## Set up Pilot on your Mac
 
 <Steps>
   <Step title="Add your OpenAI API key">
-    Open **Settings → AI providers**, choose **OpenAI**, and paste your key. Dume tests the key when you save it. See [Use your own API keys](/account-settings/ai-providers) for the details.
+    An API key is a code that lets Dume use your OpenAI account. Open **Settings → AI providers**, choose **OpenAI**, and paste your key. Dume tests the key when you save it. See [Use your own API keys](/account-settings/ai-providers) for the details.
 
     Pilot only works with an OpenAI key. Keys for other providers work for chat, but not for Pilot.
   </Step>
   <Step title="Start Pilot for the first time">
-    Click the round Pilot button at the bottom of the sidebar, next to your name, or press **Control-Option-Space** anywhere on your Mac. The first time, a short welcome opens instead of a conversation.
+    Click the round Pilot button at the bottom of the sidebar, next to your name. Or press **Control-Option-Space** anywhere on your Mac. The first time, a short welcome opens instead of a conversation.
 
     <Frame caption="The first step of the welcome">
       <img src="/images/pilot/welcome.png" width="576" alt="The Welcome to Dume Pilot window with Not now and Continue buttons" />
     </Frame>
   </Step>
   <Step title="Choose what a conversation shares">
-    The welcome explains that your voice goes to OpenAI through your key while a conversation is running, and asks you to pick one:
+    The welcome explains that your voice goes to OpenAI through your key while a conversation is running. It then asks you to pick one:
 
-    - **Share my screen** — Pilot sees what you see as live video, so it can act on it and answer questions about it.
-    - **Voice only** — no live video. Pilot works from the list of buttons and fields in an app you've allowed, plus a picture of its window if Dume Pilot has Screen Recording.
+    - **Share my screen:** Pilot sees what you see as live video, so it can act on it and answer questions about it.
+    - **Voice only:** There is no live video. Pilot works from the list of buttons and fields in an app you've allowed. It also uses a picture of the app's window if Dume Pilot has Screen Recording.
 
-    You have to choose before you can continue, and you can change it later in [Settings](/pilot/settings).
+    You have to choose before you can continue. You can change it later in [Settings](/pilot/settings).
 
     <Frame caption="Choosing what a conversation shares">
       <img src="/images/pilot/share.png" width="576" alt="Two choices: Share my screen and Voice only" />
     </Frame>
   </Step>
   <Step title="Allow the macOS permissions">
-    macOS asks you to allow each permission yourself. The welcome lists them with their status, and **Open the permission guide** opens a small panel, titled "Set up Dume Pilot", with an **Allow…** button for each permission that takes you to the right page in System Settings.
+    macOS asks you to allow each permission yourself. The welcome lists them with their status.
+
+    Click **Open the permission guide** to open a small panel titled "Set up Dume Pilot". It has an **Allow…** button for each permission, which takes you to the right page in System Settings.
 
     <Frame caption="The permissions step of the welcome">
       <img src="/images/pilot/permissions.png" width="576" alt="Microphone and Screen Recording marked Allowed, Accessibility marked Needed" />
@@ -62,10 +66,15 @@ Setting up Pilot takes a few minutes and you only do it once. You need Cowork de
   </Step>
 </Steps>
 
-## Coming back to the welcome
+## Open the practice requests again
 
 Open **Settings → Dume Pilot → Things to try** to see the practice requests again. If you've already finished the welcome, it opens straight on them and keeps the sharing choice you made.
 
-## If a permission doesn't stick
+## If Pilot says a permission is still needed
 
-If Dume Pilot is switched on in System Settings but Pilot still says a permission is needed, switch it off and on again in that list, then quit and reopen Dume. See [Troubleshooting](/pilot/troubleshooting) for more.
+If Dume Pilot is already switched on in System Settings, switch it off and on again in that list. Then quit and reopen Dume. See [Dume Pilot troubleshooting](/pilot/troubleshooting) for more.
+
+## Next steps
+
+- [Use Pilot](/pilot/using-pilot): start a conversation, give instructions, and stop it.
+- [Privacy and control](/pilot/privacy-and-control): see what Pilot shares and what it can't touch.

@@ -7,9 +7,11 @@ icon: "wand-magic-sparkles"
 keywords: ['start step', 'Ask AI', 'AI agent step', 'workflow input', 'extract details', 'AI model', 'workflow nodes']
 ---
 
+Use these three steps to begin a Dume workflow and to let AI work in it. **Start** asks for what the workflow needs, **Ask AI** gives a quick answer, and **Give AI a task** handles a bigger job. For other steps, see [all workflow steps](/workflows/steps).
+
 ## Start
 
-Every workflow begins with this step. It says when the workflow starts, and what it asks you for each time.
+Every workflow begins with the **Start** step. It says when the workflow starts, and what it asks you for each time.
 
 **Use it for** whatever is different in each run: a customer's message, a file, a date.
 
@@ -38,7 +40,7 @@ Choose the kind of answer that fits:
 
 ## Ask AI
 
-The AI reads what you give it and writes an answer. This is the step you'll use most.
+In the **Ask AI** step, the AI reads what you give it and writes an answer. This is the step you'll use most.
 
 **Use it to** summarize, write, translate, sort, or pick out details from a text.
 
@@ -48,12 +50,12 @@ The AI reads what you give it and writes an answer. This is the step you'll use 
 
 | Setting | What to put there |
 |---|---|
-| **What should the AI do?** | Your request, in plain words. Insert the text it should work on. |
+| **What should the AI do?** | Your request, in plain words. [Insert the text](/workflows/build-a-workflow#use-the-result-of-an-earlier-step) it should work on. |
 | **What should the AI give back?** | **One answer** for a text, or **Several details** for separate values. |
 | **AI model** (under **Advanced options**) | Leave **Your default model**, or choose another one for this step. |
 
 <Warning>
-The AI knows only what you write or insert in this step. It doesn't see your files, your emails or the other steps. If the answer is off, first check that you inserted the text.
+The AI knows only what you write or insert in this step. It doesn't see your files, your emails or the other steps. If the answer is wrong, first check that you inserted the text. To get the text out of a file, add [Read a file](/workflows/file-steps#read-a-file) before this step.
 </Warning>
 
 ### One answer or several details
@@ -76,7 +78,7 @@ Say what to do when something is missing: "If there's no due date, write *missin
 
 ## Give AI a task
 
-You name a goal, and the AI works out the steps itself. It can use only the app actions you add.
+In the **Give AI a task** step, you name a goal and the AI works out how to reach it. It can use only the app actions you add.
 
 **Use it when** the way to the goal is different each time, such as looking into a problem or researching a company. If you can describe the steps in advance, separate steps are faster, cheaper and more predictable.
 
@@ -86,12 +88,12 @@ You name a goal, and the AI works out the steps itself. It can use only the app 
 
 | Setting | What to put there |
 |---|---|
-| **What should it get done?** | The goal, and how you'd recognize a good result. |
-| **What it may use** | Click **Add an app action** for each one it needs, up to 12. |
+| **What should it get done?** | The goal, and what a good result looks like. |
+| **What it may use** | Click **Add an app action** for each action it needs, up to 12. |
 | **Ask me each time before it does this** | Keep it on for anything that sends, saves or deletes. |
 | **What should the AI give back?** | As in **Ask AI**. |
 | **Stop and ask me after this many tries** (under **Advanced options**) | 15 unless you change it, 50 at most. Each try uses AI once. |
 
-When it asks to do something, you can **Approve** it, or choose **Decline, go on without it**, and the AI looks for another way.
+When it asks to do something, you can **Approve** it or choose **Decline, go on without it**. If you decline, the AI looks for another way. See [Runs and approvals](/workflows/runs-and-approvals).
 
 **Later steps can use** the **Answer**, or each detail by its name.

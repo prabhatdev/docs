@@ -7,47 +7,56 @@ icon: "slack"
 keywords: ['Slack', 'messaging', 'channels', 'OAuth', 'team communication']
 ---
 
-## Overview
-Connect Slack so Dume can post messages to a channel on your behalf and look up channels and workspace members.
+Connect Slack and you can ask Dume to post messages to a channel for you. Dume can also look up your channels and the people in your workspace.
 
 <Warning>
-This integration is newer than the others and still expanding. Reading and summarizing existing message history isn't part of it yet, only posting and directory lookups. If a request needs Dume to read past Slack messages, it may not work today.
+Dume can't read or summarize past Slack messages yet. It can only post messages and look up channels and people. This integration is newer than the others and still expanding.
 </Warning>
 
-## 1. Connect (OAuth)
+## Connect Slack
+
 <Steps>
-  <Step title="Open Integrations">Go to **Integrations**.</Step>
-  <Step title="Authenticate">Click **Connect Integration** on the Slack card and authorize your workspace.</Step>
-  <Step title="Test">Ask: "What Slack channels am I in?"</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Allow access to your workspace">Click **Connect Integration** on the Slack card and authorize your workspace.</Step>
+  <Step title="Check that it works">Ask Dume: "What Slack channels am I in?"</Step>
 </Steps>
 
-<Tip>Revoke anytime from Slack's own **Apps and integrations** settings, or disconnect from Dume's Integrations page.</Tip>
+## What Dume can do in Slack
 
-## 2. What it can do today
-- List channels you're a member of
-- Look up workspace members
+- List the channels you're a member of
+- Look up members of your workspace
 - Post a message to a channel
 
-## 3. Quick commands
+<Note>
+You can't message Dume from inside Slack. To reach Dume from outside the app, use [WhatsApp](/interfaces/whatsapp) or [phone](/interfaces/phone) instead.
+</Note>
+
+## Example requests
+
+Type requests like these in chat, in your own words.
+
 ```
 What Slack channels am I in?
 Post to #marketing: Launch is live
-Who's in the #eng-standup channel?
+Who's in my Slack workspace?
 ```
 
-## 4. Troubleshooting
+## If Slack doesn't work
+
 | Issue | Fix |
 | ----- | --- |
-| Channel not found | Confirm you're a member of the channel and use its exact name |
-| Permission error | Reconnect and approve the requested workspace scopes |
-| Message didn't post | Check that Dume has posting permission in that channel |
+| Channel not found | Check that you're a member of the channel, and use its exact name. |
+| Permission error | Reconnect and approve the workspace permissions Dume asks for. |
+| Message didn't post | Check that Dume has permission to post in that channel. |
 
-## 5. Security
-- OAuth tokens only, no passwords stored
-- Scoped to the workspace you authorize
-- Revocable anytime
-- Posting a message asks for confirmation first
+## Security and access
 
-<Note>
-Slack is a data integration, not a messaging channel. To reach Dume from outside the app, use [WhatsApp](/interfaces/whatsapp) or [phone](/interfaces/phone) instead.
-</Note>
+- **Your password stays private.** You sign in on Slack's own page (this is called OAuth). Slack gives Dume a limited key, called a token, so Dume never stores your password.
+- **Access is limited.** It covers only the workspace you authorize.
+- **Dume asks before it posts.** You confirm each message first.
+- **You can remove access at any time.** Use Slack's own **Apps and integrations** settings, or disconnect Slack on Dume's **Integrations** page.
+
+## Related pages
+
+- [Connect your first tool](/getting-started/connect-your-first-tool): see each step in detail.
+- [All integrations](/integrations/overview): see every app you can connect.

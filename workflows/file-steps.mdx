@@ -7,9 +7,13 @@ icon: "folder-open"
 keywords: ['read file', 'save file', 'list files', 'move file', 'add rows', 'Excel automation', 'CSV', 'spreadsheet workflow']
 ---
 
-These steps work with files on your computer. The first time a workflow needs a folder, Dume asks whether it may use it. Click the folder button next to a field to pick a file or folder instead of typing where it is.
+These steps let a Dume workflow list, read, save and move files on your computer, and read or add rows in Excel and CSV files. For other steps, see [all workflow steps](/workflows/steps).
+
+The first time a workflow needs a folder, Dume asks whether it may use it. To pick a file or folder instead of typing where it is, click the folder button next to a field.
 
 ## Files on this computer
+
+Use these four steps for documents and other files in your folders.
 
 ### List files in a folder
 
@@ -33,15 +37,15 @@ Finds the files in a folder, newest first. It runs right away, because it only l
 
 ### Read a file
 
-Gets the text out of a file so an AI step can work with it.
+Gets the text out of a file so an AI step, such as [Ask AI](/workflows/ai-steps#ask-ai), can work with it.
 
 <Frame caption="Reads the file you chose at the start">
   <img src="/images/workflows/steps/read-file.png" alt="Read a file with the report from the Start step" />
 </Frame>
 
-It reads PDF, Word, Excel, PowerPoint, CSV, Markdown, web pages and plain text, up to 30 MB. It can't read scans or photos. Inside a repeat, insert **This item › Path** to read the current file.
+It reads PDF, Word, Excel, PowerPoint, CSV, Markdown, web pages and plain text, up to 30 MB. It can't read scans or photos. For a scan, [recognize the text in Dume PDF](/office/pdf#scanned-documents) first. Inside a repeat, insert **This item › Path** to read the current file.
 
-**Later steps can use** **Text of the file**, its **Name** and its **Path**.
+**Later steps can use** **Text of the file**, its **Name** and its **Path** (where the file is on your computer).
 
 ### Save as a new file
 
@@ -60,7 +64,7 @@ Creates a document, spreadsheet, presentation, PDF or text file. It asks you fir
 
 It never replaces a file. If the name is taken, Dume adds a number.
 
-**Later steps can use** the new file's **Path** and **Name**, for example to attach it to an email or open it.
+**Later steps can use** the new file's **Path** and **Name**, for example to attach it to an email with [a connected app](/workflows/app-steps#your-connected-apps) or open it.
 
 ### Move a file
 
@@ -76,7 +80,7 @@ Choose the **File** and the folder under **To folder**. Dume creates the folder 
 
 ## Spreadsheets
 
-These work with Excel (`.xlsx`) and CSV files. The first row has to hold the column headings.
+These steps work with Excel (`.xlsx`) files and CSV files (tables saved as plain text). The first row has to hold the column headings.
 
 ### Read the rows of a spreadsheet
 
@@ -88,7 +92,7 @@ Reads a sheet so you can work through it row by row.
 
 Choose the file. Enter a **Sheet** name if it isn't the first one.
 
-**Later steps can use** **Rows**, the list for a repeat, and **Count**. Inside the repeat, each column is there under its heading, such as **This item › Email**.
+**Later steps can use** **Rows**, the list for a repeat, and **Count**. Inside the repeat, you find each column under its heading, such as **This item › Email**.
 
 ### Add rows to a spreadsheet
 

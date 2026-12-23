@@ -6,9 +6,13 @@ description: "See every app you can connect to Dume, including Gmail, Google Cal
 icon: "plug"
 ---
 
-Dume connects to your other tools over OAuth. You approve the connection on the tool's own login page, Dume never sees your password, and you can revoke access at any time.
+Integrations connect Dume to the apps you already use, such as Gmail, Google Calendar and Slack. Once an app is connected, you can ask Dume to work with it from chat.
 
-## Available integrations
+You approve each connection on the app's own login page (this sign-in method is called OAuth). Dume never sees your password, and you can remove its access at any time.
+
+## Apps you can connect
+
+These are the apps on the **Integrations** page in the sidebar, under **Tools**. To connect one, click **Connect Integration** on its card. For a full walkthrough, see [connect your first tool](/getting-started/connect-your-first-tool).
 
 <Frame caption="The Integrations page">
   <img src="/images/integrations/grid.png" alt="The Integrations page with a card for each app and Connect Integration buttons" />
@@ -31,7 +35,7 @@ Dume connects to your other tools over OAuth. You approve the connection on the 
     Find and organize files.
   </Card>
   <Card title="GitHub" icon="github" href="/integrations/github">
-    Read and act on repos, issues, and pull requests.
+    Read and act on repos (code projects), issues, and pull requests.
   </Card>
   <Card title="Slack" icon="slack" href="/integrations/slack">
     Post messages and see your channels.
@@ -44,16 +48,18 @@ Dume connects to your other tools over OAuth. You approve the connection on the 
   </Card>
 </CardGroup>
 
-Need something that isn't listed? Connect it yourself through [MCP Servers](/integrations/mcp/overview) instead of waiting on a native integration.
+## Connect an app that isn't listed
 
-## Multiple accounts
+You can connect other tools yourself through [MCP servers](/integrations/mcp/overview). MCP is an open standard that lets Dume talk to outside tools. You don't have to wait for Dume to add the app.
+
+## Use more than one account
+
+You can connect more than one account to the same integration and keep them separate. For example, you can have your work and personal Gmail side by side. See [how to use multiple accounts](/features/multiple_accounts).
 
 <Frame caption="Two accounts on one integration">
   <img src="/images/integrations/accounts.png" alt="The Gmail panel listing two accounts with an Add Account button" />
 </Frame>
 
-Connect more than one account to the same integration, work and personal Gmail side by side, for instance, and keep them separate. See [Multiple accounts](/features/multiple_accounts).
-
 <Info>
-Free plans have a limit on how many integrations and connected accounts you can have at once. Upgrading raises the limit; see [Billing & plans](/account-settings/billing-and-plans).
+Free plans have a limit on how many integrations and connected accounts you can have at once. Upgrading raises the limit. See [Billing & plans](/account-settings/billing-and-plans).
 </Info>

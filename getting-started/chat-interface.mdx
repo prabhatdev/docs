@@ -6,57 +6,42 @@ description: "Learn how to ask Dume for things in plain words, use your connecte
 keywords: ['chat interface', 'AI conversation', 'connected tools', 'natural language', 'AI assistant', 'productivity']
 ---
 
-## What makes Dume different
+Chat with Dume by typing what you want in plain words, the way you'd ask a person. Dume can use your connected tools, search the web, and create or change things for you.
 
-<CardGroup cols={2}>
-<Card title="Context-aware" icon="brain">
-  Dume remembers your profile and previous sessions instead of starting cold every time. See [Cross-session memory](/do-work-with-it/cross-session-memory).
-</Card>
+Before you start, [personalize Dume](/getting-started/personalisation) and [connect a tool](/getting-started/connect-your-first-tool). Dume then knows who you are and can get current information from your tools.
 
-<Card title="Tool access" icon="plug">
-  Acts on your connected tools directly. No copy-pasting between apps.
-</Card>
+## Find your way around the chat
 
-<Card title="Plain language" icon="comments">
-  Ask for what you want the way you'd ask a person, not a command syntax.
-</Card>
-
-<Card title="Live data" icon="bolt">
-  Pulls current information from your connected tools, not a cached snapshot.
-</Card>
-</CardGroup>
-
-Once you've [personalized Dume](/getting-started/personalisation) and [connected a tool](/getting-started/connect-your-first-tool), the dashboard is where you'll spend most of your time.
-
-## The dashboard
+You chat with Dume on the dashboard.
 
 <Frame caption="The dashboard with a chat open">
   <img src="/images/chat/session.png" alt="A chat with the sidebar on the left, the conversation in the middle and the Progress panel on the right" />
 </Frame>
 
-You can have several conversations open as tabs at once. A tab keeps working in the background while you look at another one, so you can check back later and it'll already be done.
+You can keep several conversations open as tabs. A tab keeps working in the background while you look at another one. See [Chat sessions and tabs](/core-workspace/sessions).
 
 <AccordionGroup>
 <Accordion title="Conversation area">
-  Your messages appear on the right, Dume's on the left. While Dume is working on something multi-step, a live to-do list shows what it's doing and what's left.
+  Your messages appear on the right, and Dume's on the left. When a task has several steps, a live to-do list shows what Dume is doing and what's left.
 </Accordion>
 
 <Accordion title="Message box">
-  - **Shift + Enter** for a new line, **Enter** to send
-  - The **+** button lets you attach files (web app only), use a skill, or reach connected tools
-  - The **mic** icon dictates your message. A separate **voice mode** button opens a live spoken conversation; see [Voice mode](/core-workspace/voice-mode)
+  - Press **Enter** to send, or **Shift + Enter** for a new line.
+  - The **+** button lets you attach files (web app only), use a skill, or reach connected tools.
+  - The **mic** icon types what you say.
+  - The separate **voice mode** button opens a live spoken conversation. See [Voice mode](/core-workspace/voice-mode).
 </Accordion>
 
 <Accordion title="History">
-  Every session is saved in the sidebar. Use the menu on a chat to rename or delete it, or **Search chats** to find an older one; see [History](/core-workspace/history).
+  Every session is saved in the sidebar. Use the menu on a chat to rename or delete it, or **Search chats** to find an older one. See [Find, rename or delete past chats](/core-workspace/history).
 </Accordion>
 </AccordionGroup>
 
-## Talking to your connected tools
+## Use your connected tools in a chat
 
 <Steps>
-  <Step title="Start with plain language">
-    Dume figures out which connected tool to use from what you ask. You don't have to name it.
+  <Step title="Ask in plain language">
+    Dume works out which connected tool to use from what you ask. You don't have to name it.
 
     ```
     What's on my calendar today?
@@ -65,17 +50,15 @@ You can have several conversations open as tabs at once. A tab keeps working in 
     ```
   </Step>
 
-  <Step title="Review what comes back">
-    Responses pull real data from the tool involved: a calendar event, an email thread, a GitHub PR. Not a paraphrase.
+  <Step title="Check the answer">
+    Dume shows real data from the tool, such as a calendar event, an email thread or a GitHub pull request.
 
     <Check>
-    If a tool doesn't have the data yet (nothing scheduled, no matching emails), Dume says so rather than inventing something.
+    If a tool has no matching data (nothing scheduled, no matching emails), Dume says so rather than inventing something.
     </Check>
   </Step>
 
-  <Step title="Take action, not just look">
-    Ask Dume to create or change things, not just report on them.
-
+  <Step title="Ask Dume to create or change something">
     ```
     Schedule a 30-minute call with Sarah tomorrow at 2pm
     Create a GitHub issue for the bug we just discussed
@@ -83,11 +66,11 @@ You can have several conversations open as tabs at once. A tab keeps working in 
     ```
 
     <Warning>
-    Anything that modifies data, like sending, creating, or deleting, asks for confirmation first. Review before you approve.
+    Dume asks you to confirm before anything that modifies data, like sending, creating, or deleting. Review it before you approve.
     </Warning>
   </Step>
 
-  <Step title="Chain multiple tools in one request">
+  <Step title="Use several tools in one request">
     ```
     Check today's calendar events, then email the attendees of any meeting after 4pm to say I'll be 10 minutes late.
 
@@ -98,18 +81,20 @@ You can have several conversations open as tabs at once. A tab keeps working in 
 
 ## Search the web
 
-Ask about something current, or paste a link, and Dume looks it up and shows the pages it used. There's nothing to set up.
+Ask about something current, or paste a link. Dume looks it up and shows the pages it used. There's nothing to set up.
 
 ```
 What changed in the EU's rules on AI this month? Give me the sources
 Summarize this article: https://example.com/article
 ```
 
+## Turn a chat into a workflow
+
 In Cowork desktop, if a chat turns into something you'll do again, choose **Turn into workflow** in the chat's menu. See [Workflows](/workflows/overview).
 
-## Staying in context
+## Ask follow-up questions
 
-Dume keeps track of what you just asked, so follow-ups don't need to repeat context:
+Dume keeps track of what you just asked, so you don't need to repeat it:
 
 ```
 You: Show me my calendar for tomorrow
@@ -122,7 +107,9 @@ You: Add John to that one
 Dume: Added john@company.com to Design Review at 3:00 PM.
 ```
 
-## Writing a better prompt
+Dume also remembers your profile and previous sessions, so a new chat doesn't start from nothing. See [Cross-session memory](/do-work-with-it/cross-session-memory).
+
+## Write a better prompt
 
 <Tabs>
 <Tab title="Be specific">
@@ -130,7 +117,7 @@ Dume: Added john@company.com to Design Review at 3:00 PM.
 
   Instead of "Find files," try "Find slide decks about the Q3 launch from last month."
 </Tab>
-<Tab title="Reference what came before">
+<Tab title="Refer to earlier messages">
   ```
   You: Show me the budget spreadsheet
   Dume: [displays it]
@@ -148,26 +135,26 @@ Dume: Added john@company.com to Design Review at 3:00 PM.
 
 ## When Dume asks you something back
 
-Dume will ask for clarification rather than guess, especially before anything irreversible:
+Dume asks for clarification rather than guessing, especially before anything that can't be undone:
 
-- **Multiple matches**: "Which John do you mean, John Smith or John Doe?"
-- **Ambiguous timing**: "This Thursday or next Thursday?"
-- **Confirming a destructive action**: "This will delete 15 files. Proceed?"
+- **Multiple matches:** "Which John do you mean, John Smith or John Doe?"
+- **Unclear timing:** "This Thursday or next Thursday?"
+- **Confirming a deletion or similar action:** "This will delete 15 files. Proceed?"
 
-Answer with the specific detail it's asking for, and it'll continue where it left off.
+Answer with the detail it asks for, and Dume continues where it left off.
 
-## Troubleshooting
+## Fix problems in a chat
 
 <AccordionGroup>
 <Accordion title="A connected tool isn't responding">
-  Rephrase and try again, then check the integration's status on the [Integrations](/integrations/overview) page. It may need to be reconnected.
+  Rephrase and try again. Then check the tool's status on the **Integrations** page, because it may need to be reconnected. See [Integrations](/integrations/overview).
 </Accordion>
 
 <Accordion title="Dume misunderstood the request">
-  Be more specific about what you want, or name the tool explicitly: "In Slack, find messages about the outage."
+  Be more specific about what you want, or name the tool: "In Slack, find messages about the outage."
 </Accordion>
 
 <Accordion title="An action didn't go through">
-  Check that the integration has write access, not just read. Some connections default to read-only until you grant more.
+  Check that the integration has write access (permission to change things), not just read access. Some connections are read-only until you grant more.
 </Accordion>
 </AccordionGroup>

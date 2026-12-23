@@ -7,7 +7,7 @@ icon: "sliders"
 keywords: ['prepare values', 'code step', 'JavaScript', 'API request', 'cURL', 'HTTP request', 'webhook', 'sticky note', 'workflow nodes']
 ---
 
-Most workflows don't need these steps. You can ask **Ask Dume** to add and set one up for you.
+These steps let a Dume workflow reuse a text, calculate with code, call another online service, or hold a note. Most workflows don't need them. You can tell **Ask Dume** to add one and set it up for you. For other steps, see [all workflow steps](/workflows/steps).
 
 ## Prepare values
 
@@ -25,7 +25,7 @@ Click **Add value**, give it a name, and write the text. Insert results with **+
 
 ## Code
 
-Calculates or rearranges something exactly. AI is good with words but can make mistakes when it adds up numbers. Code doesn't.
+Calculates or rearranges something exactly. AI is good with words but can make mistakes when it adds up numbers. Code doesn't. For work with words, use [Ask AI](/workflows/ai-steps#ask-ai).
 
 **You don't have to write it yourself.** Click **Write with AI** and say what you need: "Add up the amounts and give me the total and the highest one." Dume writes the code and fills in the rest.
 
@@ -35,7 +35,7 @@ Calculates or rearranges something exactly. AI is good with words but can make m
 
 | Setting | What to put there |
 |---|---|
-| **Code (JavaScript)** | The calculation. It ends with `return`. |
+| **Code (JavaScript)** | The calculation, written in the programming language JavaScript. It ends with `return`. |
 | **What the code gets** | The results it works with, each with a name. In the code, "Order total" is `input.Order_total`. |
 | **What it gives back** | **One result**, or **Several details** with the same names as in the code. |
 
@@ -49,7 +49,9 @@ Try it with a test and compare the result with one you worked out yourself.
 
 ## Web request
 
-Talks to an online service that Dume has no connection for. You need the service's instructions, usually called "API documentation". If you haven't used an API before, ask someone who has, or check whether there's an [integration](/integrations/overview) or [MCP server](/integrations/mcp/overview).
+Talks to an online service that Dume has no connection for. You need the service's instructions, usually called "API documentation". An API is the way one program talks to another. If you haven't used one before, ask someone who has.
+
+First check whether there's an [integration](/integrations/overview) or [MCP server](/integrations/mcp/overview) (an add-on connection) for the service. If there is, use the [connected app step](/workflows/app-steps#your-connected-apps) instead.
 
 <Frame caption="Looks up an order by the number you enter at the start">
   <img src="/images/workflows/steps/web-request.png" alt="Web request that gets an order from an address" />
@@ -57,13 +59,13 @@ Talks to an online service that Dume has no connection for. You need the service
 
 <Steps>
   <Step title="Paste an example">
-    Many services show a cURL command in their documentation. Click **Paste a cURL command**, paste it, and Dume fills in the fields.
+    Many services show a cURL command, a ready-made example request, in their documentation. Click **Paste a cURL command**, paste it, and Dume fills in the fields.
   </Step>
   <Step title="Check the method">
-    **GET** looks something up and runs right away. **POST**, **PUT** and **PATCH** send or change something and ask you first. **DELETE** always asks, also in automatic runs.
+    **GET** looks something up and runs right away. **POST**, **PUT** and **PATCH** send or change something and ask you first. **DELETE** always asks, also in [automatic runs](/workflows/start-automatically).
   </Step>
   <Step title="Put your values in">
-    Insert results into the **Address**, under **Values in the address**, or in the **Content**. The website itself has to be written out.
+    Insert results into the **Address**, under **Values in the address**, or in the **Content**. Write out the website itself instead of inserting it.
   </Step>
   <Step title="Add your key">
     Click **Add key** under **Keys and passwords**. It's stored encrypted on your computer and sent only to this website. It's never part of the workflow or an exported file.
@@ -71,14 +73,14 @@ Talks to an online service that Dume has no connection for. You need the service
 </Steps>
 
 <Warning>
-Put a key only under **Keys and passwords**, never in the address, headers or content. What you write there is saved in the workflow and in an exported file.
+Put a key only under **Keys and passwords**, never in the address, headers (extra details sent with the request) or content. What you write there is saved in the workflow and in an exported file.
 </Warning>
 
 **Later steps can use** the answer as **Result**, or single parts of it.
 
 ## Sticky note
 
-A comment on the canvas. It isn't connected to anything and does nothing when the workflow runs.
+A comment on the canvas, the area where you arrange the steps. It isn't connected to anything and does nothing when the workflow runs.
 
 <Frame caption="A reminder for whoever uses this workflow next">
   <img src="/images/workflows/steps/sticky-note.png" alt="A sticky note next to the steps" />

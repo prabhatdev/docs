@@ -7,7 +7,7 @@ icon: "key"
 keywords: ['BYOK', 'bring your own key', 'API key', 'AI providers', 'custom endpoint', 'OpenAI', 'Anthropic', 'Google', 'GitHub Copilot', 'OpenRouter', 'Ollama', 'LM Studio', 'local models', 'Dume credits']
 ---
 
-Already pay for an AI provider? Connect that account to [Cowork desktop](/product/dume-cowork) and use its models in Dume. This is often called "bring your own key", or BYOK. It works on every Dume plan, including Free.
+You can connect your own OpenAI, Anthropic, Google, or other AI account to [Cowork desktop](/product/dume-cowork) and use its models in Dume. You usually do this with an API key, a private code from the provider. This is often called "bring your own key", or BYOK. It works on every Dume plan, including Free.
 
 - Your provider bills you for these models. They don't use [Dume credits](/account-settings/billing-and-plans).
 - Requests go straight from your computer to the provider.
@@ -19,7 +19,7 @@ Already pay for an AI provider? Connect that account to [Cowork desktop](/produc
   <img src="/images/settings/ai-providers.png" alt="The AI providers tab with one connected provider marked Working and a list of providers with Add key buttons" />
 </Frame>
 
-## Add a key
+## Add an API key
 
 <Steps>
   <Step title="Get an API key from your provider">
@@ -29,7 +29,7 @@ Already pay for an AI provider? Connect that account to [Cowork desktop](/produc
     In Dume, go to **Settings → AI providers**.
   </Step>
   <Step title="Choose your provider">
-    Find it under **Add a provider** and click **Add key** (a few providers show **Sign in** instead; see below). OpenAI, Anthropic, Google (listed as **Gemini API key**), OpenRouter, Mistral, Groq, DeepSeek, Azure, and Amazon Bedrock are there, along with many more.
+    Find it under **Add a provider** and click **Add key**. A few providers show **Sign in** instead (see below). OpenAI, Anthropic, Google (listed as **Gemini API key**), OpenRouter, Mistral, Groq, DeepSeek, Azure, and Amazon Bedrock are there, along with many more.
   </Step>
   <Step title="Paste the key and save">
     Dume sends one short test request to check that the key works. If the provider rejects it, the key isn't saved.
@@ -79,12 +79,12 @@ Dume can use models running in Ollama, LM Studio, vLLM, or any other server that
 </Steps>
 
 <Warning>
-Pick a model that supports tool calling. Without it, a model can chat but can't work with your files, browser, or connected tools.
+Pick a model that supports tool calling (the ability to use other tools). Without it, a model can chat but can't work with your files, browser, or connected tools.
 </Warning>
 
 ## What you pay
 
-The model picker shows your provider's price per million tokens where it's known. During a chat, the **Context** panel shows the estimated cost so far. It's an estimate from the provider's published prices, so treat your provider's own bill as the final number.
+Your provider bills you, not Dume. The model picker shows your provider's price per million tokens (small pieces of text) where it's known. During a chat, the **Context** panel shows the estimated cost so far. It's an estimate from the provider's published prices, so treat your provider's own bill as the final number.
 
 Pictures are billed by your provider too, at a price per picture. See [Create and edit pictures](/features/image_gen).
 
@@ -99,13 +99,13 @@ If the page says using your own API keys is turned off, your saved keys are kept
 - **Routines** use Dume's models only.
 - **The web app** doesn't have this setting. Your keys stay on the computer where you added them, so add them again on a second computer.
 
-## Your key's safety
+## How Dume keeps your key safe
 
 - Your key is stored encrypted on your computer and only sent to that provider.
 - Logging out of Dume removes your keys and sign-ins from it. Have them ready for when you log back in.
 - To stop using one sooner, click the trash icon (**Remove**) next to it in **Settings → AI providers**. To cancel the key itself, delete it on the provider's website.
 
-## If something isn't working
+## If your key or model doesn't work
 
 <AccordionGroup>
   <Accordion title="The key was rejected">

@@ -7,26 +7,37 @@ icon: "server"
 keywords: ['local routines', 'cloud routines', 'Dume Cowork', 'scheduling']
 ---
 
-Your Routines list can hold both kinds side by side, tagged **Local** or **Remote** (cloud), so you can tell them apart at a glance.
+Local [routines](/routines/overview) run on your computer, and cloud routines run on Dume's servers. Choose cloud for most routines. Choose local when the task needs something only your computer has, like a file on disk or an installed app.
+
+You can't change this after you create a routine. To switch, delete the routine and create it again.
+
+## Compare local and cloud routines
+
+| | Local | Cloud |
+|---|---|---|
+| Tag in your list | **Local** | **Remote** |
+| Where it runs | Your computer | Dume's servers |
+| Where it's available | Cowork desktop only | Web app and Cowork desktop |
+| If Dume isn't open | Catches up the next time the app opens | Runs on time |
+| Best for | Tasks that need a file or app on your computer | Anything that should keep running unattended, like a daily briefing |
+
+Your Routines list can show both kinds side by side.
 
 <Frame caption="The tag next to each name shows where a routine runs">
   <img src="/images/routines/list.png" alt="A list of routines, each tagged Remote" />
 </Frame>
 
-## Local routines
+## How local routines run
 
-Available only in the Cowork desktop app. A local routine runs on your machine, using the operating system's own scheduler (launchd on macOS, Task Scheduler on Windows), so it survives sleep and restarts without Dume having to track it separately. If your desktop app isn't running when a local routine is due, it catches up the next time it opens.
+A local routine uses your computer's own scheduler: launchd on macOS, or Task Scheduler on Windows. This means it survives sleep and restarts. If the desktop app isn't running when a local routine is due, the routine catches up the next time the app opens.
 
-## Cloud routines
+You need [Cowork desktop](/product/dume-cowork) for local routines.
 
-Available from both the web app and Cowork. A cloud routine runs on Dume's servers on a real cron schedule, so it fires on time whether or not you have anything open. This is the type you'll use for anything you want to keep running unattended, like a daily briefing.
+## How cloud routines run
 
-## Which to use
+A cloud routine runs on time on Dume's servers, even when you have nothing open. It follows a cron schedule, a standard way to write repeating times. See [how to set a schedule](/routines/scheduling-and-templates).
 
-Default to a cloud routine. Reach for a local routine specifically when the task needs something only your machine has, like a particular file on disk or an app installed locally. This choice is locked in at creation; switching later means deleting the routine and creating it again, so it's worth getting right upfront.
+## If a routine is delayed or stuck
 
-## Limits worth knowing
-
-- Cloud routines cap how many of your routines can run at the same time; if you have several due at once, extras queue and start as soon as a slot frees up rather than failing outright.
-- If a routine gets stuck mid-run (a crash, a lost connection), it's automatically released after a short timeout so it isn't stuck "running" forever and can fire again on its next scheduled time.
-
+- **Several cloud routines are due at once:** only a limited number of your routines can run at the same time. The others wait and start as soon as there's room. They don't fail.
+- **A routine gets stuck while running:** this can happen after a crash or a lost connection. Dume releases it automatically after a short timeout, so it can run again at its next scheduled time.

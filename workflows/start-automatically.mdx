@@ -7,13 +7,15 @@ icon: "calendar-check"
 keywords: ['schedule workflow', 'workflow trigger', 'watch folder', 'new email automation', 'keyboard shortcut', 'automatic start']
 ---
 
-A new workflow runs only when you press **Run**. To let it start by itself, open it and click **Start automatically**.
+A Dume workflow can start by itself at set times, when a new file or app item arrives, or when you press a keyboard shortcut. A new workflow runs only when you press **Run**. To change that, open it in Cowork desktop and click **Start automatically**.
 
 <Frame caption="Choosing what starts the workflow">
   <img src="/images/workflows/turn-on.png" alt="The Turn on this workflow window with five ways to start" style={{ maxWidth: "520px" }} />
 </Frame>
 
 ## What can start it
+
+Five things can start a workflow:
 
 | Start | How it works |
 |---|---|
@@ -23,9 +25,11 @@ A new workflow runs only when you press **Run**. To let it start by itself, open
 | **Keys I press** | A shortcut that works in every app while Dume is open: two of ⌘, Ctrl, Alt and Shift, plus a letter or number. |
 | **Another workflow** | Lets your other workflows run this one without asking about the steps you allow here. |
 
-Files and items that are already there when you turn it on don't count. New files and items start at most 100 runs a day; the rest wait for the next day.
+Files and items that are already there when you turn it on don't count. New files and items start at most 100 runs a day. The rest wait for the next day.
 
-## Turn it on
+## Turn on automatic start
+
+Open the workflow, click **Start automatically**, and follow these steps:
 
 <Steps>
   <Step title="Choose what starts it">
@@ -35,10 +39,10 @@ Files and items that are already there when you turn it on don't count. New file
     If the workflow asks for something at the start, enter it under **Used for every run**.
   </Step>
   <Step title="Decide what it may do without asking">
-    Under **What it may do without asking**, allow the steps that can go ahead on their own. The others wait for your approval each time. Deleting something or moving money always asks.
+    Under **What it may do without asking**, allow the steps that can go ahead on their own. The others [wait for your approval](/workflows/runs-and-approvals) each time. Deleting something or moving money always asks.
   </Step>
   <Step title="Set a limit for AI">
-    A run stops and asks you when it has used AI this often. The limit is 100 unless you change it.
+    Enter how many times a run may use AI before it stops and asks you. The limit is 100 unless you change it.
   </Step>
   <Step title="Click Turn on">
     The Workflows page now shows when it runs next.
@@ -51,15 +55,19 @@ Allowed steps run with new content every time, and you don't see it first. Run t
 
 ## Your computer has to be on
 
-Workflows run on your computer, not in the cloud. It has to be on and awake, and you have to be signed in to Dume. Closing the window is fine, because Dume keeps running in the background.
+Workflows run on your computer, not in the cloud. The computer has to be on and awake, and you have to be signed in to Dume. Closing the window is fine, because Dume keeps running in the background.
 
-- **Set times:** if the computer was off, the workflow runs once when it's back, or waits for the next time. You choose. If you quit Dume, it asks your computer to open it again when a run is due.
+- **Set times:** if the computer was off, the workflow runs once when it's back, or waits for the next time. You choose which. If you quit Dume, it asks your computer to open Dume again when a run is due.
 - **New files and app items:** Dume catches up when it's open again. For apps, it can only catch up with what the app's list still shows.
 
 If something has to run while your computer is off, use a [cloud routine](/routines/local-vs-cloud).
 
-## Changing a workflow that's on
+## Change a workflow that's turned on
 
-Your changes don't affect automatic runs right away. They keep using the version you turned on until you click **Turn on the new version**. That way a half-finished change never runs by itself.
+After you change a workflow, click **Turn on the new version**. Until then, automatic runs keep using the version you turned on before. That way a half-finished change never runs by itself.
 
-To stop it, open **Start automatically** and click **Turn off**.
+## Turn off automatic start
+
+To stop a workflow from starting by itself, open **Start automatically** and click **Turn off**.
+
+If a workflow didn't start when you expected, see [Workflow troubleshooting](/workflows/troubleshooting).

@@ -7,20 +7,28 @@ icon: "calendar-clock"
 keywords: ['routine scheduling', 'cron', 'routine templates', 'Dume']
 ---
 
-## Setting a schedule
+You can run a Dume [routine](/routines/overview) once or on a repeating schedule, such as every hour, every weekday, or once a month. Set the schedule yourself, or start from one of seven ready-made templates.
 
-The options depend on whether the routine is [local or cloud](/routines/local-vs-cloud):
+## Set a schedule
 
-- **Local routines** run once at a specific date and time, or repeat every N minutes, hours, or days, with a time-of-day picker for anything daily or longer.
-- **Cloud routines** use standard 5-field cron expressions (minute, hour, day-of-month, month, day-of-week), with presets for Hourly, Daily, Weekdays, Weekly, and Monthly so you're not writing cron syntax by hand. Pick Custom if none of the presets fit. Schedules run in your account's timezone, not UTC, so "9am" means 9am for you.
+Your options depend on whether the routine is [local or cloud](/routines/local-vs-cloud).
+
+**Local routines** can run:
+
+- once, at a specific date and time
+- again and again, every N minutes, hours, or days. For anything daily or longer, you also choose the time of day.
+
+**Cloud routines** have presets for Hourly, Daily, Weekdays, Weekly, and Monthly. If none of them fit, choose Custom and write a cron expression. This is a standard code for repeating times, with 5 fields: minute, hour, day-of-month, month, and day-of-week.
+
+Cloud schedules use your account's timezone, not UTC, so "9am" means 9am for you.
 
 <Note>
-Cron granularity is per-minute. There's no way to schedule something to run more than once a minute.
+A routine can't run more than once a minute.
 </Note>
 
-## Starting from a template
+## Start from a template
 
-Click **Templates** on the Routines page for seven ready-made routines, grouped by category:
+Click **Templates** on the Routines page and choose one of the seven routines. Dume fills in the name, instruction, and schedule, and you can change them before you save.
 
 | Template | Category | Default schedule | What it does |
 |---|---|---|---|
@@ -36,4 +44,6 @@ Click **Templates** on the Routines page for seven ready-made routines, grouped 
   <img src="/images/routines/templates.png" width="480" alt="The Templates window with category buttons and a list of ready-made routines" />
 </Frame>
 
-Picking a template pre-fills the name, instruction, and schedule so you can adjust before saving, rather than writing it from a blank form. Templates that place phone calls or send WhatsApp messages need [phone calling](/interfaces/phone) or [WhatsApp](/interfaces/whatsapp) linked first; if they aren't, the template falls back to email where that makes sense (Feature Tips does this automatically).
+## Templates that call or message you
+
+Templates that call you need [phone calling](/interfaces/phone) set up first. Templates that send WhatsApp messages need [WhatsApp](/interfaces/whatsapp) linked. If they aren't linked, the template uses email instead where that makes sense. Feature Tips does this automatically.

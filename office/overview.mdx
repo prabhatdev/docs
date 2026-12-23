@@ -7,29 +7,72 @@ icon: "grid-2"
 keywords: ['Dume Office', 'native document editor', 'AI Word editor', 'AI Excel editor', 'AI PowerPoint editor', 'AI PDF editor', 'whiteboard', 'markdown editor', 'HTML editor', 'Cowork desktop']
 ---
 
-Dume Office is a set of seven native editors built into Cowork desktop: **Docs**, **Sheets**, **Slides**, **PDF**, **Markdown**, **HTML**, and **Whiteboard**. They work on real files on your machine, such as `.docx`, `.xlsx`, `.pptx`, and `.pdf`, and each one has Dume's AI copilot working inside it.
+Dume Office is a set of seven editors in Cowork desktop, each with an AI copilot built in. You can open and edit real Word, Excel, PowerPoint, PDF, Markdown, HTML and whiteboard files on your own computer.
+
+The copilot is the AI panel beside your file. You tell it what you want, and it reads and edits the file for you.
 
 <Frame caption="The seven apps at the top of the dashboard">
   <img src="/images/office/apps.png" alt="Buttons for Dume PDF, Slides, Docs, Sheets, Markdown, HTML and Whiteboard" />
 </Frame>
 
 <Warning>
-Dume Office runs locally and needs local file access, so it's only in [Cowork desktop](/product/dume-cowork) for macOS and Windows, not the web app. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
+Dume Office needs access to files on your computer. It only works in [Cowork desktop](/product/dume-cowork) for macOS and Windows, not in the web app. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
 </Warning>
 
-## The AI copilot works inside the file
+## Choose an editor
 
-Every Dume Office app has the same Dume agent built in, not a separate assistant. Ask it to do anything you'd otherwise do by hand: write a first draft, rewrite or reformat a selection, restructure a whole document, clean up a spreadsheet, redesign a slide, or answer a question about a PDF you have open. It reads and edits the file directly, so you stay in the app instead of copying generated text in from a chat window.
+<CardGroup cols={2}>
+  <Card title="Dume Docs" icon="file-word" href="/office/docs">
+    Write and edit Word documents (`.docx`).
+  </Card>
+  <Card title="Dume Sheets" icon="file-excel" href="/office/sheets">
+    Edit Excel spreadsheets (`.xlsx`). It also opens older Excel, CSV, and OpenDocument files.
+  </Card>
+  <Card title="Dume Slides" icon="file-powerpoint" href="/office/slides">
+    Create and edit PowerPoint presentations (`.pptx`).
+  </Card>
+  <Card title="Dume PDF" icon="file-pdf" href="/office/pdf">
+    Open, read, and edit PDF files (`.pdf`).
+  </Card>
+  <Card title="Dume Markdown" icon="markdown" href="/office/markdown">
+    Write plain-text notes you can link together, with tables, diagrams, and math.
+  </Card>
+  <Card title="Dume HTML" icon="code" href="/office/html">
+    Edit web pages by clicking on them, in code, or by asking.
+  </Card>
+  <Card title="Dume Whiteboard" icon="pen-ruler" href="/office/whiteboard">
+    Make flowcharts, mind maps, and org charts. Draw them yourself or let Dume draw them.
+  </Card>
+</CardGroup>
 
-The copilot uses the same models as your chats, including [your own API keys](/account-settings/ai-providers) if you've connected any.
+## Open or create a file
 
-## Add and change pictures
+There are three ways to start:
 
-In every editor, you can ask the copilot to make a picture and put it where you want, or to change one that's already in the file: "make the background of this picture white". Changing pictures needs your own OpenAI or Google key. See [Create and edit pictures](/features/image_gen).
+- **Ask in chat:** Describe what you want in any Dume session, e.g. "Create a slide deck about our Q3 launch." Dume opens the matching editor with a first draft ready to review. The **Create** box on the [Workspace page](/core-workspace/workspace) does the same.
+- **Start with a blank file:** Open **Workspace** in the sidebar, click **New**, and pick the type of file you want.
+- **Open an existing file:** On the Workspace page, click **Open file** and pick the editor, or choose one of your recent files. To find the right one, you can [search inside your files](/core-workspace/workspace#search-inside-your-files).
+
+## What you can ask the copilot
+
+You can ask the copilot to do most of what you'd otherwise do by hand. For example, it can:
+
+- write a first draft
+- rewrite or reformat a selection
+- restructure a whole document
+- clean up a spreadsheet
+- redesign a slide
+- answer a question about a PDF you have open
+
+It's the same Dume agent in every editor, not a separate assistant. It edits the file directly, so you don't have to copy text in from a chat window.
+
+The copilot uses the same models as your chats. That includes [your own API keys](/account-settings/ai-providers) if you've connected any. An API key is a code that lets Dume use your account with an AI provider.
 
 ## Ask about a selection
 
-You don't have to describe where a change goes. Select some text, a range of cells, or something on a slide, choose **Ask AI**, and type what you want. Dume is told to work on just that part, so check the result if the rest of the file matters.
+You don't have to describe where a change goes. Select some text, a range of cells, or something on a slide. Then choose **Ask AI** and type what you want.
+
+Dume is told to work on just that part. Check the result if the rest of the file matters.
 
 <Frame caption="A selected heading in Dume Slides, with the AI buttons above it">
   <img src="/images/office/slides-select.png" alt="A slide with its heading selected and buttons for Dume AI, AI Beautify, AI Fact Check and AI Image" />
@@ -37,72 +80,45 @@ You don't have to describe where a change goes. Select some text, a range of cel
 
 In Docs, Slides, and HTML you can choose **Add to queue** instead of sending right away. Queue up several changes, then send them together.
 
-## Hide something from the AI
+## Add and change pictures
 
-In Docs, Sheets, Slides, Markdown, and HTML, you can keep a phone number, a name, or a price out of the copilot's view. Select it, right-click, and choose **Hide the selection from AI** (in HTML, select the text in **Source** view). The words stay in your file; the AI sees a placeholder you name.
+In every editor, you can ask the copilot to make a picture and put it where you want. It can also change a picture that's already in the file, e.g. "make the background of this picture white".
+
+Changing pictures needs your own OpenAI or Google key. See [Create and edit pictures](/features/image_gen).
+
+## Hide text from the AI
+
+You can keep a phone number, a name, or a price out of the copilot's view. This works in Docs, Sheets, Slides, Markdown, and HTML.
+
+Select it, right-click, and choose **Hide the selection from AI**. In HTML, select the text in **Source** view. The words stay in your file, and the AI sees a placeholder you name.
 
 <Warning>
 This covers the copilot inside that editor only. A Dume chat that opens the file itself can still read the hidden words.
 </Warning>
 
-## Three ways to open a file
+## Working with Google Drive files
+
+Dume Office edits files on your computer. It doesn't edit a Google Doc or Sheet live in Google Drive. To edit a Drive file in Dume Office:
 
 <Steps>
-  <Step title="Ask in chat">
-    Describe what you want in any Dume session, e.g. "Create a slide deck about our Q3 launch," and Dume opens the matching editor with a first draft ready to review. The **Create** box on the [Workspace page](/core-workspace/workspace) does the same.
+  <Step title="Download the file">
+    Download it from Google Drive to your computer.
   </Step>
-  <Step title="Start with a blank file">
-    Open **Workspace** in the sidebar, click **New**, and pick the type of file you want.
+  <Step title="Edit it in Dume Office">
+    Open it and make your changes with the AI copilot.
   </Step>
-  <Step title="Open an existing file">
-    On the Workspace page, click **Open file** and pick the editor, or choose one of your recent files. You can also [search inside your files](/core-workspace/workspace#search-inside-your-files) to find the right one.
+  <Step title="Put it back in Drive">
+    When you're done, push the updated file back to Drive.
   </Step>
 </Steps>
 
-## Working with Google Drive files
+If you'd rather edit the file in Drive and keep it there, use an integration (a connection between Dume and another app):
 
-Dume Office edits files on your machine, it doesn't edit a Google Doc or Sheet live the way the [Google Docs](/integrations/google_docs) and [Google Sheets](/integrations/google_sheets) integrations do. To edit a Drive file in Dume Office: download it, edit it locally with the AI copilot, then push the updated file back to Drive when you're done.
+| Use | When |
+|---|---|
+| [Google Docs](/integrations/google_docs) or [Google Sheets](/integrations/google_sheets) integration | You want Dume to edit a file that lives in Drive and never leaves it |
+| Dume Office | You want a real file on your computer, or a format those integrations don't cover (PowerPoint, PDF) |
 
-<Tip>
-Use the Google Docs/Sheets integrations when you want Dume to edit a file that lives in Drive and stays there. Use Dume Office when you want a real native file on disk, or you're working with a format those integrations don't cover (PowerPoint, PDF).
-</Tip>
+## If something doesn't work
 
-## The seven apps
-
-<CardGroup cols={2}>
-  <Card title="Dume Docs" icon="file-word" href="/office/docs">
-    A native `.docx` word processor with the AI copilot built in.
-  </Card>
-  <Card title="Dume Sheets" icon="file-excel" href="/office/sheets">
-    A native `.xlsx` spreadsheet editor that also opens older Excel, CSV, and OpenDocument files.
-  </Card>
-  <Card title="Dume Slides" icon="file-powerpoint" href="/office/slides">
-    A native `.pptx` presentation editor with the AI copilot built in.
-  </Card>
-  <Card title="Dume PDF" icon="file-pdf" href="/office/pdf">
-    Open, read, and edit `.pdf` files with the AI copilot built in.
-  </Card>
-  <Card title="Dume Markdown" icon="markdown" href="/office/markdown">
-    Plain-text notes you can link together, with tables, diagrams, and math.
-  </Card>
-  <Card title="Dume HTML" icon="code" href="/office/html">
-    Web pages you edit by clicking on them, in code, or by asking.
-  </Card>
-  <Card title="Dume Whiteboard" icon="pen-ruler" href="/office/whiteboard">
-    Flowcharts, mind maps, and org charts, drawn by you or by Dume.
-  </Card>
-</CardGroup>
-
-## FAQ
-
-<AccordionGroup>
-  <Accordion title="How is this different from the Google Docs / Sheets integrations?">
-    The integrations edit a file that lives in Google Drive, over the API, and it never leaves Drive. Dume Office edits a real file on your machine. You can move a file between the two by downloading it from Drive into Dume Office, or pushing a local file back up to Drive.
-  </Accordion>
-  <Accordion title="Is Dume Office available on the web app?">
-    No. It needs local file access, which is a Cowork desktop feature. See [Web app vs. Cowork desktop](/product/web-vs-cowork).
-  </Accordion>
-  <Accordion title="What if something doesn't work?">
-    Start with [Troubleshooting](/account-settings/troubleshooting). If that doesn't solve it, [report it in the community](https://discord.gg/8qVb5tC4).
-  </Accordion>
-</AccordionGroup>
+Start with [Troubleshooting](/account-settings/troubleshooting). If that doesn't solve it, [report it in the community](https://discord.gg/8qVb5tC4).

@@ -6,13 +6,11 @@ description: "Connect Gmail, Google Calendar, Slack, GitHub and other tools to D
 keywords: ['integration', 'OAuth', 'tool connection', 'getting started', 'authentication', 'setup', 'Gmail', 'Google Calendar']
 ---
 
-## Why connect tools?
-
-Without a connected tool, Dume can only work with what you type into the chat. Connect Gmail or Calendar and it can read your actual inbox and schedule, not just talk about them in the abstract.
+Connect a tool such as Gmail, Google Calendar, Slack or GitHub so Dume can work with your real emails, events and files. Without a connected tool, Dume can only work with what you type into the chat.
 
 <Tip>Start with the tool you use most, usually email or calendar.</Tip>
 
-## Available integrations
+## Tools you can connect
 
 <CardGroup cols={3}>
 <Card title="Email & docs" icon="envelope">
@@ -32,9 +30,9 @@ Without a connected tool, Dume can only work with what you type into the chat. C
 </Card>
 </CardGroup>
 
-Need something that isn't listed? Connect it yourself through [MCP Servers](/integrations/mcp/overview) instead of waiting on a native integration.
+If your tool isn't listed, you can connect it yourself through [MCP servers](/integrations/mcp/overview). MCP is a standard way to link AI assistants to other tools.
 
-## Step-by-step
+## Connect a tool
 
 <Steps>
   <Step title="Open Integrations">
@@ -47,51 +45,57 @@ Need something that isn't listed? Connect it yourself through [MCP Servers](/int
     Each card shows what the integration can access before you connect it.
   </Step>
 
-  <Step title="Choose an integration and connect">
+  <Step title="Choose a tool and connect">
     Click **Connect Integration** on the tool you want.
 
     <Warning>
-    Dume never asks for your password directly. Connecting always redirects you to the tool's own login page.
+    Dume never asks for your password directly. Connecting always sends you to the tool's own login page.
     </Warning>
 
-    Most integrations (Gmail, Google Calendar, Docs, Sheets, Drive, GitHub, Slack) open an OAuth window right away. Notion and Microsoft 365 connect from your [Dume dashboard settings](https://app.dume.ai/integrations) instead of a popup. Same process, different entry point.
+    Where the login opens depends on the tool:
+
+    - **Gmail, Google Calendar, Docs, Sheets, Drive, GitHub, Slack:** a sign-in window opens right away (this kind of sign-in is called OAuth).
+    - **Notion and Microsoft 365:** you connect from your [Dume dashboard settings](https://app.dume.ai/integrations) instead of a popup. The process is the same.
   </Step>
 
-  <Step title="Authorize on the provider's site">
-    Log in to the service if you aren't already, review what Dume is asking to access, and approve it.
+  <Step title="Approve access on the tool's site">
+    Log in to the tool if you aren't already. Check what Dume is asking to access, and approve it.
 
     **What you'll typically see requested:**
     - Read access to your data (email, calendar events, files)
-    - Write access, if the integration supports creating or updating things
+    - Write access, if the integration can create or update things
   </Step>
 
-  <Step title="Confirm the connection">
-    You're returned to Dume, and the integration card now shows as connected.
+  <Step title="Check that it works">
+    You return to Dume, and the card now shows as connected.
 
     <Frame caption="Connected cards show your account instead of the Connect button">
       <img src="/images/integrations/connected.png" alt="Connected Gmail and Google Calendar cards with account initials and a settings icon" />
     </Frame>
 
-    Test it right away: ask Dume something that requires the tool, like "What's on my calendar today?"
+    To test it, ask Dume something that needs the tool, like "What's on my calendar today?"
   </Step>
 </Steps>
 
 <Info>
-Free plans have a limit on how many integrations and connected accounts you can have at once. If a card shows as locked, that's the limit. See [Billing & plans](/account-settings/billing-and-plans).
+Free plans limit how many integrations and connected accounts you can have at once. If a card shows as locked, you've reached that limit. See [Billing & plans](/account-settings/billing-and-plans).
 </Info>
 
-## Managing a connection
+## Disconnect a tool
 
-Go to **Settings → Connectors** (for WhatsApp and phone) or the **Integrations** page (for everything else) to disconnect a tool. Revoking access on the provider's side, through Google, GitHub, or Slack's own "connected apps" settings, also cuts off Dume's access immediately.
+- **WhatsApp and phone:** go to **Settings → Connectors**.
+- **Everything else:** go to the **Integrations** page.
+
+You can also remove Dume's access from the tool itself, in the "connected apps" settings of Google, GitHub or Slack. This cuts off Dume's access immediately.
 
 ## Next steps
 
 <CardGroup cols={2}>
 <Card title="Connect more tools" icon="plus" href="/integrations/overview">
-  See the full list of integrations and what each one unlocks.
+  See the full list of integrations and what you can do with each one.
 </Card>
 
 <Card title="Set up a routine" icon="clock" href="/routines/overview">
-  Turn a task you'd repeat manually into something Dume runs on a schedule.
+  Have Dume run a task you repeat by hand on a schedule.
 </Card>
 </CardGroup>

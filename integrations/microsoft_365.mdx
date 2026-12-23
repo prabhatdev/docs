@@ -7,91 +7,85 @@ icon: "windows"
 keywords: ['Microsoft 365', 'OneDrive', 'SharePoint', 'Teams', 'OAuth', 'automation']
 ---
 
-## Overview
-Connect Microsoft 365 to access files, calendar, chats, tasks, notes, Excel data, contacts, Teams, and SharePoint content through natural language. Email actions aren't covered on this page.
+Connect Microsoft 365 and you can ask Dume, in plain words, about your calendar, files, Teams chats and tasks. Dume can also work with OneNote, Excel, contacts and SharePoint. This page doesn't cover email actions.
 
 <Note>
-Microsoft 365 connects through a Dume-hosted server that talks to Microsoft Graph, so the action categories below reflect what that server currently exposes and may expand over time rather than being a fixed, permanent list.
+The list of actions on this page may grow over time. Dume reaches Microsoft 365 through a server that Dume runs. That server uses Microsoft Graph, Microsoft's official way for apps to reach your Microsoft 365 data. The list shows what the server offers now.
 </Note>
 
-## 1. Connect Microsoft 365 (OAuth)
+## Connect Microsoft 365
+
+You start on the **Integrations** page and finish on your Dume dashboard in the browser.
+
 <Steps>
-  <Step title="Open Integrations">Click **Connect Integration** on the Microsoft 365 card.</Step>
-  <Step title="Continue on your Dume dashboard">Microsoft 365 connects from your [Dume dashboard settings](https://app.dume.ai/integrations) rather than a popup in the app itself.</Step>
-  <Step title="Select account">Choose your work or school account.</Step>
-  <Step title="Grant access">Allow the requested permissions (files, calendar, Teams, tasks, and so on).</Step>
-  <Step title="Confirm">Status shows Connected. Test: "List my upcoming meetings."</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**. Then click **Connect Integration** on the Microsoft 365 card.</Step>
+  <Step title="Continue on your Dume dashboard">Microsoft 365 connects from your [Dume dashboard settings](https://app.dume.ai/integrations), not from a popup in the app.</Step>
+  <Step title="Select your account">Choose your work or school account.</Step>
+  <Step title="Allow access">Allow the permissions Dume asks for, such as files, calendar, Teams and tasks.</Step>
+  <Step title="Check that it works">The status shows Connected. Ask Dume: "List my upcoming meetings."</Step>
 </Steps>
 
-<Tip>You can revoke access anytime in Azure/My Account → Privacy & security → Apps with access.</Tip>
+## What Dume can do in Microsoft 365
 
-## 2. Supported action categories
-
-| Category | What you can do |
-| -------- | ---------------- |
-| User & Teams | Get your profile, list joined Teams, view team details and members, list users |
-| Teams / Chat | List and read chats, send and reply to chat messages |
-| Channels | List channels, read channel messages, send a channel message |
-| Calendar | List calendars and events, view, create, update, and delete events |
-| Files (Drive/OneDrive) | List drives and folders, upload and download files, delete a file |
-| SharePoint sites & lists | Search sites, browse site drives and lists, read list items |
-| OneNote | List notebooks and sections, list pages, create a page, read page content |
-| Tasks (To Do) | List task lists and tasks, create, update, and delete a task |
+| Area | What you can do |
+| ---- | ---------------- |
+| Profile and Teams | Get your profile, list the teams you've joined, see a team's details and members, list users |
+| Teams chats | List and read chats, send and reply to chat messages |
+| Teams channels | List channels, read channel messages, send a channel message |
+| Calendar | List calendars and events. View, create, update and delete events |
+| Files (OneDrive) | List drives and folders, upload and download files, delete a file |
+| SharePoint sites and lists | Search sites, browse a site's drives and lists, read list items |
+| OneNote | List notebooks and sections, list pages, create a page, read a page |
+| Tasks (To Do) | List task lists and tasks. Create, update and delete a task |
 | Planner | View plans and tasks, create and update a Planner task |
-| Excel | Read a range, format it, sort it, create a chart |
-| Contacts | List, create, update, and delete Outlook contacts |
-| Search | Search across connected Microsoft 365 content |
+| Excel | Read a range of cells, format it, sort it, create a chart |
+| Contacts | List, create, update and delete Outlook contacts |
+| Search | Search across your connected Microsoft 365 content |
 
-## 3. Quick commands
-```
-Show my meetings for tomorrow
-List files in my OneDrive root
-Upload this file to my Project folder
-Search SharePoint for "Q4 roadmap"
-List my Teams chats
-Send a Teams message to marketing: Status updated
-Create a Planner task: Finalize launch assets due Friday
-Show my To Do tasks due this week
-Get the Design notebook sections in OneNote
-Format the Excel range A1:D10 bold
-Create a bar chart for sales worksheet range A1:B13
-List Outlook contacts named Sarah
-Create contact: Jane Doe, jane@company.com, Product Manager
-```
+## Example requests
 
-## 4. Common patterns
+Type requests like these in chat, in your own words.
+
 <Tabs>
 <Tab title="Calendar">
 ```
+Show my meetings for tomorrow
 What's on my calendar this afternoon?
 Create a 30m sync with Alex tomorrow at 10 AM
 Move the 2 PM meeting to 3 PM
 ```
 </Tab>
-<Tab title="Files & SharePoint">
+<Tab title="Files and SharePoint">
 ```
+List files in my OneDrive root
 List files in /Reports
+Upload this file to my Project folder
 Download the latest budget file
+Search SharePoint for "Q4 roadmap"
 Search SharePoint sites for "policy"
 ```
 </Tab>
-<Tab title="Teams & chat">
+<Tab title="Teams">
 ```
-Show recent messages in Marketing Team channel
-Send a channel message: Launch is green
+List my Teams chats
 Summarize today's chat messages
+Show recent messages in Marketing Team channel
+Send a Teams message to marketing: Status updated
+Send a channel message: Launch is green
 ```
 </Tab>
-<Tab title="Tasks & Planner">
+<Tab title="Tasks and Planner">
 ```
+Show my To Do tasks due this week
 List my Planner tasks due this week
-Create Planner task: Prepare release notes, due Friday
+Create a Planner task: Finalize launch assets due Friday
 Update task: mark 'Prepare release notes' completed
 ```
 </Tab>
-<Tab title="OneNote & notes">
+<Tab title="OneNote">
 ```
 List notebooks
+Get the Design notebook sections in OneNote
 List pages in Strategy section
 Create a OneNote page: Meeting notes for Q4 planning
 ```
@@ -99,23 +93,39 @@ Create a OneNote page: Meeting notes for Q4 planning
 <Tab title="Excel">
 ```
 Get range A1:D20 in Sales worksheet
+Format the Excel range A1:D10 bold
 Sort range A2:D50 by column C descending
+Create a bar chart for sales worksheet range A1:B13
 Create a line chart for range A1:B13 in Metrics worksheet
+```
+</Tab>
+<Tab title="Contacts">
+```
+List Outlook contacts named Sarah
+Create contact: Jane Doe, jane@company.com, Product Manager
 ```
 </Tab>
 </Tabs>
 
-## 5. Troubleshooting
+## If Microsoft 365 doesn't work
+
 | Issue | Fix |
 | ----- | --- |
-| OAuth fails | Retry, and confirm you're using the correct account with pop-ups allowed |
-| Empty results | Confirm the resource exists, then try a simpler list command |
-| Permission denied | Reconnect and accept the scopes; an admin may need to approve |
-| File not found | Provide the full path or ID, or list the folder's files first |
-| Excel range error | Verify the worksheet name and cell range syntax |
+| Sign-in (OAuth) fails | Try again with the correct account, and allow pop-ups in your browser. |
+| Empty results | Check that the item exists. Then try a simpler request, such as listing your files. |
+| Permission denied | Reconnect and accept the permissions. An admin at your organization may need to approve them. |
+| File not found | Give the full path or ID, or ask Dume to list the folder's files first. |
+| Excel range error | Check the worksheet name and how you wrote the cell range. |
 
-## 6. Security
-- Token-based OAuth, no password storage
-- Granular Microsoft Graph scopes
-- Revocable anytime in account security settings
-- Actions that create, update, or delete may prompt for confirmation
+## Security and access
+
+- **Your password stays private.** You sign in on Microsoft's own page (this is called OAuth). Microsoft gives Dume a limited key, called a token, so Dume never stores your password.
+- **Access is limited.** Microsoft Graph has separate permissions for each kind of data.
+- **Confirming changes:** Dume may ask you to confirm before it creates, updates or deletes something.
+- **You can remove access at any time.** In Azure/My Account, go to Privacy & security → Apps with access.
+
+## Related pages
+
+- [Google Calendar](/integrations/google-calendar) and [Google Drive](/integrations/google-drive): connect Google apps instead.
+- [Routines](/routines/overview): have Dume run a request on a schedule.
+- [All integrations](/integrations/overview): see every app you can connect.

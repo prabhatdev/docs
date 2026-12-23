@@ -7,40 +7,44 @@ icon: "gear"
 keywords: ['mcp setup', 'server configuration', 'custom integrations', 'model context protocol']
 ---
 
+To add an MCP server to Dume, paste its address (URL) on the **MCP servers** page and click **Add Server**. MCP is an open standard that lets Dume use outside tools that aren't built-in [integrations](/integrations/overview). To learn when you need it, see the [MCP overview](/integrations/mcp/overview).
+
+<Note>
+You need the address of a server you already have. It can be one you host yourself, one from your team, or one from a public MCP directory. Dume doesn't have its own list of servers.
+</Note>
+
+## Add a server
+
 <Steps>
-  <Step title="Open MCP Servers">
+  <Step title="Open MCP servers">
     Go to **MCP servers** in the sidebar, under **Tools**.
 
     <Frame caption="The MCP servers page before anything is connected">
       <img src="/images/integrations/mcp-empty.png" alt="The MCP servers page with an empty list" />
     </Frame>
   </Step>
-  <Step title="Enter the server URL">
-    Paste the server's URL into **Connect New Server** (for example, `http://localhost:8080` or `https://mcp.example.com`) and click **Add Server**.
+  <Step title="Enter the server address">
+    Paste the server's URL into **Connect New Server** and click **Add Server**. The URL looks like `http://localhost:8080` or `https://mcp.example.com`.
 
     <Frame caption="The address filled in, ready to add">
       <img src="/images/integrations/mcp-form.png" alt="The Connect New Server box with a server address and the Add Server button" />
     </Frame>
   </Step>
-  <Step title="Authorize if the server requires it">
-    If the server needs authentication, Dume starts an OAuth flow for it automatically. Servers that don't require auth connect right away.
+  <Step title="Sign in if the server asks for it">
+    If the server needs you to sign in, Dume starts the sign-in (called OAuth) automatically. Servers that don't need a sign-in connect right away.
   </Step>
-  <Step title="Confirm it's connected">
-    The server shows as **Connected** in your list. If something's wrong, it shows as **Needs Auth**, **Error**, or **Disconnected** instead, with the reason.
+  <Step title="Check that it's connected">
+    The server shows as **Connected** in your list. If something's wrong, it shows **Needs Auth** (you still have to sign in), **Error** or **Disconnected**, with the reason.
 
     <Frame caption="A connected server">
       <img src="/images/integrations/mcp-connected.png" alt="A server named acme marked Connected" />
     </Frame>
   </Step>
   <Step title="Use it in chat">
-    Once connected, Dume can call the server's tools automatically when a request needs them, alongside your native integrations.
+    Ask for what you need [in chat](/getting-started/chat-interface). Dume can use the server's tools automatically when a request needs them, together with your built-in integrations.
   </Step>
 </Steps>
 
-<Note>
-There's no server catalog inside Dume. You provide the URL for a server you already have, whether that's self-hosted, from your team, or from a public MCP directory you found elsewhere.
-</Note>
+## Turn off or remove a server
 
-## Managing a connection
-
-Disable, re-authenticate, or remove a server from the same **MCP Servers** page at any time.
+Go back to the **MCP Servers** page. You can disable a server, sign in to it again, or remove it at any time.
