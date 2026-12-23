@@ -1,0 +1,86 @@
+---
+title: "Advanced Steps"
+sidebarTitle: "Advanced"
+description: "Prepare values, Code, Web request and Sticky note: for jobs the other workflow steps don't cover."
+icon: "sliders"
+keywords: ['prepare values', 'code step', 'JavaScript', 'API request', 'cURL', 'HTTP request', 'webhook', 'sticky note', 'workflow nodes']
+---
+
+Most workflows don't need these steps. You can ask **Ask Dume** to add and set one up for you.
+
+## Prepare values
+
+Gives a text, or a combination of results, a name so you can use it in several steps. It uses no AI.
+
+**Use it when** you'd otherwise write the same thing twice, such as a title that goes in an email and a file name.
+
+<Frame caption="Prepares a title and a greeting once, for use in later steps">
+  <img src="/images/workflows/steps/prepare-values.png" alt="Prepare values with a title and a greeting" />
+</Frame>
+
+Click **Add value**, give it a name, and write the text. Insert results with **+**.
+
+**Later steps can use** each value by its name.
+
+## Code
+
+Calculates or rearranges something exactly. AI is good with words but can make mistakes when it adds up numbers. Code doesn't.
+
+**You don't have to write it yourself.** Click **Write with AI** and say what you need: "Add up the amounts and give me the total and the highest one." Dume writes the code and fills in the rest.
+
+<Frame caption="Adds up a list of amounts and gives back the total and the highest one">
+  <img src="/images/workflows/steps/code.png" alt="Code step with JavaScript, one input and two results" />
+</Frame>
+
+| Setting | What to put there |
+|---|---|
+| **Code (JavaScript)** | The calculation. It ends with `return`. |
+| **What the code gets** | The results it works with, each with a name. In the code, "Order total" is `input.Order_total`. |
+| **What it gives back** | **One result**, or **Several details** with the same names as in the code. |
+
+The code can't reach your files, the internet or other apps, and stops after 10 seconds.
+
+**Later steps can use** the **Result**, or each detail by its name.
+
+<Tip>
+Try it with a test and compare the result with one you worked out yourself.
+</Tip>
+
+## Web request
+
+Talks to an online service that Dume has no connection for. You need the service's instructions, usually called "API documentation". If you haven't used an API before, ask someone who has, or check whether there's an [integration](/integrations/overview) or [MCP server](/integrations/mcp/overview).
+
+<Frame caption="Looks up an order by the number you enter at the start">
+  <img src="/images/workflows/steps/web-request.png" alt="Web request that gets an order from an address" />
+</Frame>
+
+<Steps>
+  <Step title="Paste an example">
+    Many services show a cURL command in their documentation. Click **Paste a cURL command**, paste it, and Dume fills in the fields.
+  </Step>
+  <Step title="Check the method">
+    **GET** looks something up and runs right away. **POST**, **PUT** and **PATCH** send or change something and ask you first. **DELETE** always asks, also in automatic runs.
+  </Step>
+  <Step title="Put your values in">
+    Insert results into the **Address**, under **Values in the address**, or in the **Content**. The website itself has to be written out.
+  </Step>
+  <Step title="Add your key">
+    Click **Add key** under **Keys and passwords**. It's stored encrypted on your computer and sent only to this website. It's never part of the workflow or an exported file.
+  </Step>
+</Steps>
+
+<Warning>
+Put a key only under **Keys and passwords**, never in the address, headers or content. What you write there is saved in the workflow and in an exported file.
+</Warning>
+
+**Later steps can use** the answer as **Result**, or single parts of it.
+
+## Sticky note
+
+A comment on the canvas. It isn't connected to anything and does nothing when the workflow runs.
+
+<Frame caption="A reminder for whoever uses this workflow next">
+  <img src="/images/workflows/steps/sticky-note.png" alt="A sticky note next to the steps" />
+</Frame>
+
+Add one with the note button at the lower left, or right-click the background. Notes are part of an exported file.

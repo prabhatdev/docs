@@ -1,0 +1,95 @@
+---
+title: "App, Website and Mac Steps"
+sidebarTitle: "Apps and Websites"
+description: "Use your connected apps, Dume Office documents, websites and Mac apps in a workflow, with pictures of every setting."
+icon: "grid-2"
+keywords: ['Gmail automation', 'connected apps', 'MCP workflow', 'website automation', 'Mac app automation', 'browser step', 'workflow nodes']
+---
+
+Pick the first one that can do the job. A connected app is faster and more reliable than a website, and a website more than a Mac app.
+
+## Your connected apps
+
+Uses an app you've connected: Gmail, Google Calendar, Notion, Slack and other [integrations](/integrations/overview), or your own [MCP servers](/integrations/mcp/overview). To add one, choose **Connect an app**.
+
+<Frame caption="An email to each customer in a list. The address and name come from the spreadsheet">
+  <img src="/images/workflows/steps/app-action.png" alt="Gmail Compose email with recipient, subject, message and Ask me before it runs turned on" />
+</Frame>
+
+<Steps>
+  <Step title="Choose the app, then what to do">
+    For example **Gmail**, then **Compose email**. You can also search for "send email" right away.
+  </Step>
+  <Step title="Fill in the fields">
+    They differ for each action. Press **+** to insert results, or click **Fill in with AI** and say what the step should do. Fields you rarely need are under **More options**.
+  </Step>
+  <Step title="Decide whether it asks you">
+    Keep **Ask me before it runs** on for anything that sends, posts, changes or deletes. Turn it off only for actions that look something up.
+  </Step>
+</Steps>
+
+**Later steps can use** what the app answers: **Result** is all of it as text. Insert it into an **Ask AI** step to pick out what you need.
+
+<Tip>
+For emails, look for an action that creates a draft if your app has one. Then you can still read it in your mailbox before it goes out.
+</Tip>
+
+## Dume documents
+
+Works with files in the [Dume Office](/office/overview) editors. Most of its actions change a document that's open.
+
+<Frame caption="Opens a new document and tells the copilot what to write">
+  <img src="/images/workflows/steps/dume-documents.png" alt="Open office app with the Docs editor and an instruction for the copilot" />
+</Frame>
+
+**Open office app** is the most useful one. Choose the editor, and say under **Handoff instruction** what the copilot should do there. To open an existing file, insert its path under **More options**.
+
+If you only want to create or read a file, use the [file steps](/workflows/file-steps). They're simpler and don't open a window.
+
+## Use a website
+
+Choose **Websites** in the list. The AI uses a website the way you would: it looks around, clicks and fills in forms.
+
+**Use it when** the website has no connection in Dume, or you need something only visible after signing in.
+
+<Frame caption="Finds the prices on a website and describes each plan">
+  <img src="/images/workflows/steps/website.png" alt="Use a website with a task, a website and the question before every click" />
+</Frame>
+
+| Setting | What to put there |
+|---|---|
+| **What should it do there?** | The task, and what you want to know at the end. |
+| **Website** | Where it starts. It doesn't open other addresses itself, though it can follow links. Leave it empty to let it look around the web. |
+| **Ask me before every click and entry** | Turn it on where a wrong click matters. |
+| **What should the AI give back?** | **One answer** or **Several details**, as in [Ask AI](/workflows/ai-steps#one-answer-or-several-details). |
+| **Stop and ask me after this many tries** (under **Advanced options**) | 25 unless you change it, 50 at most. Each try uses AI once. |
+
+- **Signing in:** the run waits while you sign in yourself. The step uses a browser of its own and stays signed in for next time. If you've allowed [Chrome profile access](/do-work-with-it/control-the-browser#using-your-existing-logins), it uses your Chrome logins instead.
+- **Before it sends or buys:** it asks you before buttons such as Send, Buy or Delete, though it may not recognize every one.
+- **In a test:** it really opens the website, but only shows those buttons instead of pressing them.
+
+**Later steps can use** the **Answer**, or each detail by its name.
+
+## Use a Mac app
+
+Choose **Mac apps** in the list. The AI uses an app on your Mac with mouse and keyboard. This step works only on a Mac with Apple Silicon.
+
+**Use it when** nothing else can do the job, because it's the slowest way and you can't use the Mac meanwhile.
+
+<Frame caption="Creates a reminder in the Reminders app">
+  <img src="/images/workflows/steps/mac-app.png" alt="Use a Mac app with Reminders as the only allowed app and a task" />
+</Frame>
+
+| Setting | What to put there |
+|---|---|
+| **Which apps may it use?** | Up to five. It can't touch any other app. |
+| **What should it do there?** | The task, as you'd explain it to a colleague. |
+| **Ask me before every click and key** | Turn it on where a wrong click matters. |
+| **What should the AI give back?** | **One answer** or **Several details**. |
+
+- It needs the Accessibility permission for **Dume Pilot**. See [Set up Dume Pilot](/pilot/setup). It doesn't need an OpenAI key.
+- It always asks before it starts, and again before buttons such as Send, Delete or Pay, though it may not recognize every one.
+- If you keep using the mouse or keyboard yourself, it stops and asks. Press **Continue** when you're done.
+- A test never touches the apps.
+
+**Later steps can use** the **Answer**, or each detail by its name.

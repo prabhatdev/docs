@@ -29,7 +29,13 @@ Dume.ai is an AI executive assistant you talk to like a person. It reads your in
 ## Workflows (Cowork desktop 4.4 and later)
 - [Workflows](/workflows/overview) - Build a repeated job from steps; saved only on the user's computer
 - [Build a Workflow](/workflows/build-a-workflow) - Describe it to Dume or drag and connect steps, then test it
-- [Steps](/workflows/steps) - AI, files, spreadsheets, web, images, connected apps, websites, Mac apps, decisions, repeats, waits, code
+- [All Steps at a Glance](/workflows/steps) - Which step to use for what
+- [Start and AI Steps](/workflows/ai-steps) - Start, Ask AI, Give AI a task
+- [File and Spreadsheet Steps](/workflows/file-steps) - List, read, save and move files; read and add rows
+- [Web and Image Steps](/workflows/web-and-image-steps) - Search the web, read a page, create or edit an image
+- [App, Website and Mac Steps](/workflows/app-steps) - Connected apps, Dume documents, websites, Mac apps
+- [Steps That Steer the Workflow](/workflows/flow-steps) - Decide, repeat, wait for approval, wait, run another workflow, show the result
+- [Advanced Steps](/workflows/advanced-steps) - Prepare values, code, web request, sticky note
 - [Start Automatically](/workflows/start-automatically) - Set times, new files, new app items, shortcut, another workflow
 - [Runs and Approvals](/workflows/runs-and-approvals) - Approving steps, retrying failed runs, privacy
 - [Templates](/workflows/templates) - Company research, SEO audit, competitor finder, invoice intake, LinkedIn post, inbox triage

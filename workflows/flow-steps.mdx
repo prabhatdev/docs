@@ -1,0 +1,127 @@
+---
+title: "Steps That Steer the Workflow"
+sidebarTitle: "Decide, Repeat, Wait"
+description: "Decide yes or no, repeat for each item, wait for your OK, wait for a time, run another workflow, and show the result."
+icon: "code-branch"
+keywords: ['condition', 'if else', 'loop', 'for each', 'approval step', 'delay', 'sub-workflow', 'show result', 'workflow nodes']
+---
+
+## Decide yes or no
+
+Splits the workflow into two ways, **Yes** and **No**. Add steps under each one. A way without steps simply ends there.
+
+### Compare a value
+
+Best when there's something exact to check. It uses no AI and always decides the same way.
+
+<Frame caption="Invoices over 1000 go one way, the rest the other">
+  <img src="/images/workflows/steps/decide-compare.png" alt="Decide yes or no, comparing the total with 1000" />
+</Frame>
+
+Under **Go to "Yes" when**, insert the value to check, choose the comparison, and enter what to compare it with. You can choose **is**, **is not**, **contains**, **does not contain**, **is more than**, **is less than**, **is empty** and **is not empty**.
+
+### Let AI judge
+
+Best for questions a rule can't answer.
+
+<Frame caption="AI reads each customer's row and decides whether a reminder makes sense">
+  <img src="/images/workflows/steps/decide-ai.png" alt="Let AI judge with a question about an offer" />
+</Frame>
+
+Write a question that can be answered with yes or no, and insert the text it's about. If it depends on the date, insert **Today's date** too.
+
+**Later steps can use** the decision as **Yes or no**, and with AI also the **Reason**.
+
+The two ways can meet again: drag from the last step of each one to the same next step.
+
+## Repeat for each item
+
+Does the same steps for everything in a list, one after another: files in a folder, rows in a spreadsheet, or a list from an AI step.
+
+<Frame caption="Goes through the invoices found by the step before">
+  <img src="/images/workflows/steps/repeat-for-each-item.png" alt="Repeat for each item with a list of files and a limit of 50" />
+</Frame>
+
+It has two ways out:
+
+- **Each item** leads to the steps that run once per item. There, insert **This item** for the current one, such as **This item › Name**.
+- **When done** goes on once, after the last item.
+
+| Setting | What to put there |
+|---|---|
+| **Repeat for everything in** | A list from an earlier step, such as **Files** or **Rows**. |
+| **If something goes wrong with an item** | **Stop** the run, or **Go on with the rest**. |
+| **Most items at once** (under **Advanced options**) | 50 unless you change it, 500 at most. If the list is longer, the run asks you before it goes on. |
+
+**After "When done", steps can use** **All results** (what the last step gave for each item), **Number of items**, **Items that failed** and **What went wrong**.
+
+<Tip>
+Every AI step under **Each item** runs once per item, so 50 invoices with two AI steps use AI 100 times. Try it with two or three items first.
+</Tip>
+
+## Wait for my OK
+
+Stops and asks you something. The run goes on when you answer.
+
+**Use it before** something you'd want to read first, such as a reply the AI wrote.
+
+<Frame caption="Shows the summary and lets you correct it. Below, you see what the question will look like">
+  <img src="/images/workflows/steps/wait-for-my-ok.png" alt="Wait for my OK with a question, a text to review and a preview" />
+</Frame>
+
+| Setting | What to put there |
+|---|---|
+| **What do you want to be asked?** | A question, such as "Is this summary right?" |
+| **Show me something to review** | Turn it on and insert the text you want to see. |
+| **Let me change it before it goes on** | Lets you correct the text during the run. |
+
+You answer with **Continue** or **Stop the run**.
+
+**Later steps can use** **Reviewed text**: what you were shown, with your changes.
+
+<Warning>
+Insert **Reviewed text** in the steps that follow, not the AI's **Answer**. Otherwise your corrections are lost.
+</Warning>
+
+Steps that send or save something already ask you themselves. You need this step only when you want to check or correct something earlier.
+
+## Wait
+
+Pauses the run and goes on by itself later.
+
+**Use it for** a reminder after three days, or to send something the next morning.
+
+<Frame caption="Goes on after three days">
+  <img src="/images/workflows/steps/wait.png" alt="Wait for three days" />
+</Frame>
+
+- **For some time:** a number of minutes, hours or days.
+- **Until a date or time:** write `2026-12-24`, `2026-12-24 09:00`, or only `09:00` for the next time it's nine.
+
+A wait can last up to a year. You can close Dume or let the computer sleep meanwhile. The run goes on once the time has come and Dume is open. A test doesn't wait.
+
+## Run another workflow
+
+Uses one of your other workflows as a step. That way you build something once, such as "Make a picture for a post", and use it in several places.
+
+<Frame caption="Runs another workflow and fills in what it asks for at the start">
+  <img src="/images/workflows/steps/run-another-workflow.png" alt="Run another workflow with the workflow to run and its question" />
+</Frame>
+
+Choose the **Workflow to run**. The questions from its **Start** step appear below it, for you to fill in or to insert results.
+
+It asks before every change, as it would when you run it yourself. To let it work without asking, open it and [turn it on](/workflows/start-automatically) with **Another workflow** as the start.
+
+**Later steps can use** **Result**: the message the other workflow ends with.
+
+## Show the result
+
+Says what you see when the workflow is done. Without it, you'd have to look through the steps.
+
+<Frame caption="Shows the file's name and the text at the end of the run">
+  <img src="/images/workflows/steps/show-the-result.png" alt="Show the result with a text and two inserted results" />
+</Frame>
+
+Write a short message and insert the results you want to see. You can read and copy it in the run.
+
+If your workflow splits into two ways, add one at the end of each.

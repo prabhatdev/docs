@@ -16,9 +16,14 @@ Each time a workflow runs, you can follow it step by step. Click **Runs** in the
 
 Steps that send, save, change or delete something show you exactly what they're about to do and wait:
 
+<Frame caption="Nothing is saved until you click Approve">
+  <img src="/images/workflows/approve-step.png" alt="A run waiting for approval to save a file, with the folder, name and content" />
+</Frame>
+
 - **Approve** lets the step go ahead.
-- **Decline, go on without it** skips it and continues.
-- **Stop the run** ends it there.
+- **Stop the run** ends it there. If you only want to change the step, correct it in the workflow and run it again.
+
+Inside a [Give AI a task](/workflows/ai-steps#give-ai-a-task) step, you can also choose **Decline, go on without it**. The AI then looks for another way.
 
 Nothing has been sent or changed until you approve. Dume shows a notification when a run is waiting, finished or failed, unless you've turned notifications off.
 

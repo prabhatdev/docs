@@ -42,7 +42,7 @@ Choose **New workflow → Start from scratch**.
     Click the **Start** step to add what the workflow should ask for each time: a short or long text, a number, yes or no, a file or a folder. Leave it empty if it needs nothing.
   </Step>
   <Step title="Add steps">
-    Click the **+** on a line and pick what should happen next. See [Steps you can use](/workflows/steps).
+    Click the **+** on a line and pick what should happen next. See [All steps at a glance](/workflows/steps).
   </Step>
   <Step title="Fill in each step">
     Click a step to open its settings. An open question is marked on the step until you've answered it.
@@ -54,7 +54,13 @@ Choose **New workflow → Start from scratch**.
 
 ### Use the result of an earlier step
 
-Type **/** in a field, or press the **+** next to it, and choose what you want to put there, such as the customer's message or the summary from the step before. It appears as a small label in your text. When the workflow runs, the real content takes its place.
+Type **/** in a longer text, or press the **+** in a field, and choose what you want to put there, such as the customer's message or the summary from the step before. It appears as a small label in your text. When the workflow runs, the real content takes its place.
+
+<Frame caption="Results are grouped by the step they come from">
+  <img src="/images/workflows/insert-result.png" alt="The list of earlier results, such as the text of a file and the answers from the start" />
+</Frame>
+
+You can use only results from steps that come before this one. If something you need isn't in the list, check that the steps are connected.
 
 If an app action has a lot of fields, use **Fill in with AI** and say in your own words what the step should do.
 
@@ -62,9 +68,13 @@ If an app action has a lot of fields, use **Fill in with AI** and say in your ow
 
 - Drag a step to move it. **Tidy up** puts everything back in order.
 - Drag from the dot below one step to another to connect them.
-- Right-click a step to rename, duplicate or delete it, add a step after it, or use **Link to** and **Unlink from**.
+- Right-click a step, or click its **…**, to rename, duplicate or delete it, add a step after it, or use **Link to** and **Unlink from**.
 - Right-click the background to add a step or a sticky note there.
 - **Undo** and **Redo** are in the bar at the lower left.
+
+<Frame caption="The menu of a step">
+  <img src="/images/workflows/step-menu.png" alt="The menu of a step with Rename, Duplicate, Add a step after this, Unlink from and Delete" />
+</Frame>
 
 ## Test it, then run it
 
@@ -80,6 +90,14 @@ You can also start a workflow from a chat. Write "run my invoice workflow" and D
 ## Pick the AI model
 
 Each AI step uses your default model unless you choose another one in its settings. Dume's models and [your own API keys](/account-settings/ai-providers) both work. A light model is usually enough to sort or pick out details; use a stronger one for long texts and difficult decisions.
+
+## Find your workflows again
+
+<Frame caption="Your workflows, with how each one starts and how the last run went">
+  <img src="/images/workflows/list.png" alt="The list of workflows with name, start and last run" />
+</Frame>
+
+The **Workflows** page lists them all. The switch lets a workflow start by itself, the arrow runs it, and the **…** menu has **Rename**, **Duplicate**, **Export…** and **Delete…**.
 
 ## Share or back up a workflow
 
