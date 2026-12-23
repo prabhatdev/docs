@@ -98,8 +98,56 @@
       "destination": "/account-settings/profile-and-security"
     },
     {
-      "source": "/workflows/:slug*",
-      "destination": "/"
+      "source": "/workflows/getting-started",
+      "destination": "/workflows/overview"
+    },
+    {
+      "source": "/workflows/how-to-create-workflows",
+      "destination": "/workflows/build-a-workflow"
+    },
+    {
+      "source": "/workflows/trigger-node",
+      "destination": "/workflows/start-automatically"
+    },
+    {
+      "source": "/workflows/condition-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/delay-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/http-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/input-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/llm-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/loop-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/note-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/output-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/template-node",
+      "destination": "/workflows/steps"
+    },
+    {
+      "source": "/workflows/tool-node",
+      "destination": "/workflows/steps"
     },
     {
       "source": "/agents/:slug*",
@@ -107,11 +155,11 @@
     },
     {
       "source": "/system-workflows/:slug*",
-      "destination": "/"
+      "destination": "/workflows/overview"
     },
     {
       "source": "/workflow-examples/:slug*",
-      "destination": "/"
+      "destination": "/workflows/templates"
     },
     {
       "source": "/integrations/confluence",
@@ -190,7 +238,8 @@
           "core-workspace/workspace",
           "core-workspace/voice-mode",
           "core-workspace/history",
-          "features/multiple_llm"
+          "features/multiple_llm",
+          "features/image_gen"
         ]
       },
       {
@@ -224,6 +273,18 @@
           "office/markdown",
           "office/html",
           "office/whiteboard"
+        ]
+      },
+      {
+        "group": "Workflows",
+        "pages": [
+          "workflows/overview",
+          "workflows/build-a-workflow",
+          "workflows/steps",
+          "workflows/start-automatically",
+          "workflows/runs-and-approvals",
+          "workflows/templates",
+          "workflows/troubleshooting"
         ]
       },
       {

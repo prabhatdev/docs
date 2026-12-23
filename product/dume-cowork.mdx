@@ -1,7 +1,7 @@
 ---
 title: "Dume Cowork"
 sidebarTitle: "Dume Cowork"
-description: "Dume Cowork is the desktop version of Dume: local file access, seven file editors, file search, browser automation, Dume Pilot voice control on Mac, your own API keys, a Skill Library, on-device routines, and WhatsApp control."
+description: "Dume Cowork is the desktop version of Dume: local file access, seven file editors, file search, browser automation, Dume Pilot voice control on Mac, your own API keys, workflows, a Skill Library, on-device routines, and WhatsApp control."
 keywords: ['Dume Cowork', 'desktop AI assistant', 'WhatsApp AI assistant', 'Electron app']
 "og:title": "Dume Cowork - Desktop AI Assistant"
 "og:description": "The desktop app for Dume: the same assistant as the web app, plus local file access, browser automation, a Skill Library, and on-device routines."
@@ -34,6 +34,12 @@ Dume Cowork is the desktop app version of Dume, for macOS and Windows. It's the 
   </Card>
   <Card title="Skill Library" icon="puzzle-piece">
     Manage bundled skills and build your own locally; not available on web. See [Skills](/skills/overview).
+  </Card>
+  <Card title="Workflows" icon="diagram-project">
+    Lay out a job you do often as steps and let Dume repeat it, by hand or automatically, with your OK where it counts. See [Workflows](/workflows/overview).
+  </Card>
+  <Card title="Pictures" icon="image">
+    Make a picture or change one in a chat, a document or a workflow, with your own OpenAI or Google key. See [Create and edit pictures](/features/image_gen).
   </Card>
   <Card title="Local routines" icon="hard-drive">
     Routines that run on your machine's own scheduler, independent of Dume's servers. See [Local vs. cloud routines](/routines/local-vs-cloud).
@@ -83,8 +89,11 @@ Use WhatsApp for describing what you want; if a task needs a specific file path 
   <Accordion title="Do I need to keep Cowork open for routines to run?">
     Local routines need Cowork running (they use your machine's own scheduler and catch up after sleep). Cloud routines run on Dume's servers regardless, whether Cowork is open or not. See [Local vs. cloud routines](/routines/local-vs-cloud).
   </Accordion>
+  <Accordion title="Do workflows run while my computer is off?">
+    No. Workflows run on your computer, so it has to be on and awake. After it was off, Dume can run a missed one once it's back. See [Start a workflow automatically](/workflows/start-automatically#your-computer-has-to-be-on).
+  </Accordion>
   <Accordion title="Does closing the window stop Dume?">
-    No. Cowork keeps running in your system tray so background sessions and local routines keep going. Quit from the tray icon to actually exit.
+    No. Cowork keeps running in your system tray so background sessions, workflows and local routines keep going. Quit from the tray icon to actually exit.
   </Accordion>
   <Accordion title="Is this different from a regular chat AI?">
     Cowork can act on your actual filesystem and browser, and on a Mac the apps on your screen, not just generate text about them, on top of the Skill Library and local routines the web app doesn't have.

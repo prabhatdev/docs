@@ -1,61 +1,55 @@
 ---
-title: "Image Generation"
-description: "Dume.ai simplifies image generation with its intuitive interface and powerful AI engine. Whether you need visuals for your blog, marketing materials, or creative projects, Dume.ai makes it easy to bring your ideas to life."
-sidebarTitle: "Image Generation"
+title: "Create and Edit Pictures"
+sidebarTitle: "Pictures"
+description: "Make a new picture or change an existing one in a chat, in any Dume Office editor, or in a workflow, with your own OpenAI or Google key."
 icon: "image"
-keywords: ['image generation', 'AI images', 'visual content creation', 'marketing materials', 'creative projects', 'AI art', 'high-resolution images', 'visual design']
-"og:title": "AI Image Generation - Create Visuals with Dume.ai"
-"og:description": "Generate high-quality images with AI using simple prompts. Perfect for marketing, creative projects, and visual content creation."
-"twitter:card": "summary"
-"twitter:title": "AI Image Generation - Dume.ai"
-"twitter:description": "Create stunning visuals with AI-powered image generation. Simple prompts, fast results, high quality."
+keywords: ['image generation', 'AI images', 'edit pictures', 'AI image editing', 'OpenAI images', 'Google images', 'Dume Office pictures']
 ---
 
-## Key Features
+Describe a picture and Dume makes it. Or point at one you have and say what should change: a darker sky, no text, a plain background.
 
-- **Simple Prompts:** Describe your desired image in plain language.
-- **Fast Generation:** Get results quickly.
-- **High-Quality Output:** Generate high-resolution images suitable for various applications.
+<Info>
+This page is about [Cowork desktop](/product/dume-cowork) 4.4 and later.
+</Info>
 
-## How to Use Dume.ai for Image Generation
+## Add a key first
 
-1. **Enter Your Prompt:** Type a description of the image you want to create. Be as specific as possible to guide the AI.
-2. **Generate:** Click the "Generate" button.
-3. **Review and Refine:** Evaluate the generated image and refine your prompt if needed for better results.
+Pictures are made with your own OpenAI or Google key, and that provider charges you for each one. Add it once under **Settings → AI providers**; see [Use your own API keys](/account-settings/ai-providers). An Anthropic key can't make pictures.
 
-## Example Prompts
+<Note>
+Without a key, Dume tries its own image service for new pictures in chats and editors. That service isn't always available, and it can't edit pictures. Workflows always need a key.
+</Note>
 
-Here are a few examples to get you started:
+## In a chat
 
-- "A futuristic cityscape at sunset"
+Ask for it. The picture is saved as a file in the folder you're working in, unless you name another place.
 
-  <img
-    src="/images/Screenshot2025-07-09at8.48.10AM.png"
-    alt="Screenshot 2025-07-09 at 8.48.10 AM.png"
-    title="Screenshot 2025-07-09 at 8.48.10 AM.png"
-    style={{ width:"41%" }}
-  />
-- "A cat wearing a hat"
+```
+Make a picture of a lighthouse at dawn, in soft colors, wide format
+```
 
-  <img
-    src="/images/Screenshot2025-07-09at8.49.13AM.png"
-    alt="Screenshot 2025-07-09 at 8.49.13 AM.png"
-    title="Screenshot 2025-07-09 at 8.49.13 AM.png"
-    style={{ width:"40%" }}
-  />
-- "Abstract art with blue and green colors
+## In a document
 
-  <img
-    src="/images/Screenshot2025-07-09at8.56.09AM.png"
-    alt="Screenshot 2025-07-09 at 8.56.09 AM.png"
-    title="Screenshot 2025-07-09 at 8.56.09 AM.png"
-    style={{ width:"50%" }}
-  />
+All seven [Dume Office](/office/overview) editors can add a picture and change one that's already there. Open the file and ask the copilot:
 
-## Use Cases
+```
+Add an illustration of a small team at a whiteboard below the first heading
+Make the background of the picture on slide 3 plain white
+Remove the text from the logo at the top
+```
 
-- **Content Creation:** Enhance blog posts and articles with relevant visuals.
-- **Marketing:** Create eye-catching images for social media campaigns.
-- **Design:** Generate mockups and prototypes for design projects.
+The new version takes the old picture's place. If you don't like it, use Undo.
 
-With Dume.ai, image generation is now accessible to everyone. Start creating today and bring your ideas to life\!
+In Markdown and HTML, save the file once before you add pictures, so Dume has a place to keep them.
+
+## In a workflow
+
+Choose **Images** when you add a step, then **Create an image** or **Edit an image**. The step asks you before it runs, because each picture costs money. It saves a new file and leaves the original as it was, and you see the picture in the result. See [Workflows](/workflows/overview).
+
+To edit a picture, use a PNG, JPEG or WebP file.
+
+## Getting a good result
+
+- Say what's in the picture, the style, and where it will be used: "flat illustration for a slide title, two colors".
+- Put words that should appear in the picture in quotes, and check the spelling afterwards.
+- For an edit, also say what should stay the same: "make the sky darker, leave the building as it is".
