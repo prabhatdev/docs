@@ -1,51 +1,63 @@
 ---
 title: "Dume for Chrome"
 sidebarTitle: "Chrome Extension"
+description: "Install the Dume Chrome extension to summarize web pages, ask questions about them, draft replies, group tabs and research across several sites."
+"og:title": "Dume for Chrome: AI Extension to Summarize Any Page"
 icon: "chrome"
-description: "Beginner-friendly guide to Dume for Chrome. Learn setup, key features, prompts, shortcuts, and browser workflows to work faster with an AI assistant."
 keywords: ['Dume for Chrome', 'Chrome AI assistant', 'browser productivity extension', 'web page summarizer', 'AI writing assistant', 'Chrome workflow automation']
 "og:image": "https://www.dume.ai/api/media/file/chrome-extension-docs.png"
 "twitter:image": "/api/media/file/chrome-extension-docs.png"
 ---
 
-An AI browser assistant that reads your current tab, summarizes it, drafts replies, and researches across open tabs without you leaving the page.
+Dume for Chrome is a browser extension that reads the page you have open. It can summarize the page, answer questions about it, draft replies, and research across your open tabs.
 
 ![Dume for Chrome Overview](https://www.dume.ai/api/media/file/chrome-extension-docs.png)
 
-<Info>
-Best results come from clear instructions, like "Summarize this page in 5 bullet points for a beginner."
-</Info>
+## Install Dume for Chrome
 
-## Why use Dume for Chrome
+<Steps>
+  <Step title="Install the extension">
+    Open the [Chrome Web Store](https://chrome.google.com/webstore), find **Dume for Chrome**, and click **Add to Chrome**.
+  </Step>
+  <Step title="Pin it to the toolbar">
+    Click the Chrome extensions puzzle icon and pin Dume, so it's always visible. If you don't, you have to open the extensions menu every time.
+  </Step>
+  <Step title="Sign up or log in">
+    Open the extension and sign in with Google or email.
+  </Step>
+  <Step title="Try it on a page">
+    Open any long page and ask: "Summarize this in 5 beginner-friendly bullets."
+  </Step>
+</Steps>
 
-Dume for Chrome understands your current tab and helps you:
-
-- Summarize articles, docs, and reports quickly
-- Draft responses in tools like Gmail
-- Extract structured data from websites
-- Ask questions about the page you're viewing
-- Keep research and notes organized with less effort
+## What you can do with it
 
 <CardGroup cols={2}>
-  <Card title="Context-aware help" icon="brain">
-    Ask questions about the exact page you're currently viewing.
+  <Card title="Ask about a page" icon="brain">
+    Ask questions about the page you're viewing.
   </Card>
-  <Card title="Quick summaries" icon="bolt">
-    Turn long pages into short, useful takeaways.
+  <Card title="Summarize" icon="bolt">
+    Turn long articles, docs, and reports into short summaries.
   </Card>
-  <Card title="Smart tab grouping" icon="layer-group">
-    Automatically organize related tabs to clear browser clutter.
+  <Card title="Group tabs" icon="layer-group">
+    Sort related tabs into groups automatically.
   </Card>
-  <Card title="Deep research" icon="magnifying-glass-chart">
-    Pull information from multiple sources into one answer.
+  <Card title="Research" icon="magnifying-glass-chart">
+    Bring information from several sources together in one answer.
   </Card>
 </CardGroup>
 
-## Use cases
+It also helps you:
+
+- draft replies in tools like Gmail
+- collect information from websites and long documents in an organized form, without retyping it
+- keep research and notes organized
+
+## Examples
 
 <Tabs>
   <Tab title="Ask about this page" icon="comments">
-    Ask Dume to explain, summarize, or answer questions about the active tab.
+    Ask Dume to explain, summarize, or answer questions about the tab you have open.
 
     <CodeGroup>
       ```text
@@ -57,8 +69,8 @@ Dume for Chrome understands your current tab and helps you:
       <img src="https://www.dume.ai/api/media/file/explain_page.png" width="500" />
     </Frame>
   </Tab>
-  <Tab title="Summarize fast" icon="file-lines">
-    Compress long articles and docs into quick bullet summaries.
+  <Tab title="Summarize" icon="file-lines">
+    Turn long articles and docs into short bullet summaries.
 
     <CodeGroup>
       ```text
@@ -70,8 +82,8 @@ Dume for Chrome understands your current tab and helps you:
       <img src="https://www.dume.ai/api/media/file/Chrome_extension_summarize.png" width="500" />
     </Frame>
   </Tab>
-  <Tab title="Tab grouping" icon="layer-group">
-    Automatically group related tabs and manage your workspace.
+  <Tab title="Group tabs" icon="layer-group">
+    Have Dume put related tabs into groups.
 
     <CodeGroup>
       ```text
@@ -83,8 +95,8 @@ Dume for Chrome understands your current tab and helps you:
       <img src="https://www.dume.ai/api/media/file/tab_grouping.png" width="500" />
     </Frame>
   </Tab>
-  <Tab title="Deep research" icon="magnifying-glass-chart">
-    Research across multiple sources at once for a fuller view of a topic.
+  <Tab title="Research" icon="magnifying-glass-chart">
+    Research a topic across several sources at once.
 
     <CodeGroup>
       ```text
@@ -98,62 +110,44 @@ Dume for Chrome understands your current tab and helps you:
   </Tab>
 </Tabs>
 
-## Quick start
-
-<Steps>
-  <Step title="Install the extension">
-    Open the [Chrome Web Store](https://chrome.google.com/webstore), find **Dume for Chrome**, and click **Add to Chrome**.
-  </Step>
-  <Step title="Pin for one-click access">
-    Click the Chrome extensions puzzle icon and pin Dume so it's always visible. Without pinning, you'll need to dig through the extensions menu every time.
-  </Step>
-  <Step title="Sign up or log in">
-    Open the extension popup and authenticate with Google or email.
-  </Step>
-  <Step title="Run your first task">
-    Open any long page and ask: "Summarize this in 5 beginner-friendly bullets."
-  </Step>
-</Steps>
-
-## Quick prompts to try
+## Prompts to try
 
 | Goal | Prompt |
 | :--- | :--- |
 | Manage tabs | "Group all my open tabs related to travel planning and suggest which ones to close." |
 | Compare options | "Compare the features listed across my 5 open product tabs in a table." |
-| Understand quickly | "Explain this page in simple terms as if I'm new to this topic." |
+| Understand a page | "Explain this page in simple terms as if I'm new to this topic." |
 | Plan next steps | "Create a 3-step action plan based on this page." |
 
-<Note>
-Include audience and format in your prompt for better results, like "for non-technical stakeholders" or "as a table."
-</Note>
+<Tip>
+For better results, say who it's for and what format you want, like "in 5 bullet points for a beginner" or "as a table". Start with simple summaries. Move on to research and collecting data once you trust the results.
+</Tip>
 
-## Keyboard shortcut
+## Open Dume with a keyboard shortcut
 
-Open the Dume sidebar instantly:
-- Mac: `Cmd + Shift + D`
-- Windows: `Ctrl + Shift + D`
+This shortcut opens the Dume sidebar:
 
-Customize this anytime at `chrome://extensions/shortcuts`.
+- **Mac:** `Cmd + Shift + D`
+- **Windows:** `Ctrl + Shift + D`
 
-## FAQ
+You can change it at any time at `chrome://extensions/shortcuts`.
+
+## If the extension doesn't work
 
 <AccordionGroup>
-  <Accordion title="What should I do if the extension isn't opening?">
-    Refresh the current tab, confirm the extension is pinned, and check for conflicting extensions.
+  <Accordion title="The extension doesn't open">
+    Refresh the current tab, check that the extension is pinned, and look for other extensions that may conflict with it.
   </Accordion>
-  <Accordion title="Why am I seeing 'Not logged in'?">
-    Open the extension popup and sign in again with the same method, Google or email, that you use for the Dume web app.
+  <Accordion title="It says &quot;Not logged in&quot;">
+    Open the extension and sign in again. Use the same method, Google or email, that you use for the [Dume web app](/product/web-app).
   </Accordion>
-  <Accordion title="Why aren't action buttons showing on some sites?">
-    Some complex site layouts load slowly. Refresh the page and make sure it's fully loaded before opening the Dume sidebar.
+  <Accordion title="The action buttons don't show on some sites">
+    Some complex pages load slowly. Refresh the page and wait until it's fully loaded before you open the Dume sidebar.
   </Accordion>
 </AccordionGroup>
 
-<Tip>
-Start with simple summary prompts to get a feel for the results, then move to research and data-extraction tasks once you trust the output.
-</Tip>
+## Related
 
-## Why teams keep it enabled
-
-Support teams draft reply options in Gmail without leaving the ticket. Sales and marketing use deep research to prep a call or a competitive brief in minutes instead of a dozen open tabs. Product and ops teams pull structured data out of long docs and reports without retyping it. The common thread: less tab-switching, less manual reading, more of the actual work.
+- [Use Dume in your browser](/product/web-app): the full web app, with nothing to install.
+- [Let Dume use a browser](/do-work-with-it/control-the-browser): have the desktop app open pages, click and fill in forms for you.
+- [Connect Gmail](/integrations/gmail): read, write and organize email from a Dume chat.

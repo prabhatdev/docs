@@ -1,43 +1,48 @@
 ---
-title: "Chat Sessions"
+title: "Chat Sessions and Tabs"
 sidebarTitle: "Sessions"
-description: "How Dume's dashboard handles multiple conversations, tracks progress on multi-step tasks, and asks before it does anything sensitive."
+description: "Keep several Dume chats open in tabs, let tasks run in the background, follow each step in the Progress panel, and open the files Dume makes."
+"og:title": "Dume Chat Sessions: Run Several Tasks in Tabs"
 icon: "message-lines"
 keywords: ['chat sessions', 'dashboard', 'tabs', 'progress tracking', 'AI assistant']
 ---
 
-The Dashboard is where you talk to Dume. Every conversation is a session, and you can keep several open as tabs at once.
+A session is one conversation with Dume. You chat on the dashboard, and you can keep several sessions open as tabs at once.
 
 <Frame caption="Two chats open as tabs">
   <img src="/images/chat/two-tabs.png" alt="Two chat tabs at the top, with a question and an answer in a table below" />
 </Frame>
 
-## Tabs run in the background
+## Work in several tabs at once
 
-Open a new tab from the **+** next to your current tabs, or click into a saved session from History. There's no cap on how many you can have open at once. A tab you're not looking at keeps working: start a research task in one tab, switch to another, and come back once it's done instead of waiting on it.
+To open a new tab, click the **+** next to your current tabs. You can also open a saved session from [History](/core-workspace/history). There's no limit on how many you can have open.
 
-## Watching a task run
+A tab keeps working when you look at another one. You can start a research task in one tab, switch to another, and come back once it's done.
 
-For anything with more than one step, a **Progress** panel on the right lists what Dume is doing and checks items off as it finishes them. A **Context** panel below it shows which model is handling the session and how much of its context window is in use.
+## Follow a task while it runs
+
+When a task has more than one step, a **Progress** panel on the right lists what Dume is doing. It checks off each step as Dume finishes it.
+
+Below it, the **Context** panel shows which AI model is handling the session. It also shows how much of the model's context window is in use, which is how much text it can keep in mind at once.
 
 <Frame caption="A finished task, with the Progress and Context panels on the right">
   <img src="/images/chat/session.png" alt="A chat where Dume wrote an email, with four finished steps listed in the Progress panel" />
 </Frame>
 
-## Files show up in the chat
+## Open files Dume makes
 
-When Dume makes or downloads a file for you, it appears in the conversation, so you don't have to go looking for it.
+When Dume makes or downloads a file for you, it appears in the chat, so you don't have to look for it.
 
 - **Images, video, and audio** open and play right in Dume.
 - **PDF, Word (`.docx`), Excel (`.xlsx`), and PowerPoint (`.pptx`) files, and whiteboards,** open in the matching [Dume Office](/office/overview) editor in Cowork desktop. Older formats such as `.doc`, `.xls`, and `.ppt` open in your computer's default app.
 - **Show in folder** takes you to the file on your computer (Cowork desktop).
 
-If a file scrolled out of sight, ask for it: "show me the chart" or "where's that video?" If it says the file was moved or deleted, it's no longer where Dume saved it.
+If you can't see a file anymore, ask for it: "show me the chart" or "where's that video?" If Dume says the file was moved or deleted, it's no longer where Dume saved it.
 
-## Sending a message
+## Send a message
 
-Every session shares the same message box: text, attachments, connected tools, and voice input. See [Chat with Dume](/getting-started/chat-interface) for how to write an effective prompt and what each control does.
+Every session has the same message box. You can type, speak, use your connected tools, and attach files (web app only). See [Chat with Dume](/getting-started/chat-interface) for what each control does and how to write a good prompt.
 
-## Permission and clarifying prompts
+## When Dume stops to ask you
 
-A session stops and asks before anything hard to undo, and asks for missing details instead of guessing. See [When Dume asks you something back](/getting-started/chat-interface#when-dume-asks-you-something-back) for what that looks like in practice.
+Dume asks before it does anything that's hard to undo. If details are missing, it asks for them instead of guessing. For examples, see [When Dume asks you something back](/getting-started/chat-interface#when-dume-asks-you-something-back).

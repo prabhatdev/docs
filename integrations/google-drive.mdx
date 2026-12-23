@@ -1,73 +1,74 @@
 ---
-title: "Google Drive Integration"
+title: "Connect Google Drive to Dume"
 sidebarTitle: "Google Drive"
+description: "Connect Google Drive and ask Dume to find files, read what's in them, create folders and move or delete files. Setup steps and examples."
+"og:title": "Connect Google Drive to Dume: Find and Move Files"
 icon: "google-drive"
 keywords: ['Google Drive', 'files', 'storage', 'integration', 'OAuth', 'file search']
-description: "Connect Google Drive to Dume so it can find and organize files through chat."
-"og:title": "Google Drive Integration - Dume.ai"
-"og:description": "Connect Google Drive to find and organize files through natural language commands."
-"twitter:card": "summary"
-"twitter:title": "Google Drive Integration - Dume.ai"
-"twitter:description": "Manage Google Drive files with AI assistance."
 ---
 
-## Overview
-Connect Google Drive so Dume can find files, check what's in a folder, move files around, and pull a file's contents into a conversation.
+Connect Google Drive and you can ask Dume to find files, check what's in a folder and move files around. Dume can also bring a file's contents into your conversation.
 
 <Warning>
-Google Drive is one of the newer integrations and still being rolled out. If a Drive request doesn't work yet, try again shortly, or fall back to [Google Docs](/integrations/google_docs) or [Google Sheets](/integrations/google_sheets) if the file is one of those types.
+Google Drive is one of the newer integrations and is still being rolled out. If a Drive request doesn't work yet, try again shortly. If the file is a Google Doc or Sheet, you can use [Google Docs](/integrations/google_docs) or [Google Sheets](/integrations/google_sheets) instead.
 </Warning>
 
-## 1. Connect (OAuth)
+## Connect Google Drive
+
 <Steps>
-  <Step title="Open Integrations">Go to **Integrations**.</Step>
-  <Step title="Authenticate">Click **Connect Integration** on the Google Drive card and choose the right Google account.</Step>
-  <Step title="Grant Access">Allow the requested Drive permissions.</Step>
-  <Step title="Test">Ask: "Find my recent Google Drive files."</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Sign in to Google">Click **Connect Integration** on the Google Drive card and choose the right Google account.</Step>
+  <Step title="Allow access">Allow the Drive permissions Dume asks for.</Step>
+  <Step title="Check that it works">Ask Dume: "Find my recent Google Drive files."</Step>
 </Steps>
 
-<Tip>Revoke anytime: Google Account → Security → Third-party access.</Tip>
+## What Dume can do in Google Drive
 
-## 2. Supported actions
 - Find files or folders by name or keyword
 - Download a file's contents into the conversation
 - Create a folder
 - Move a file to a different folder
 - Delete a file
 
-## 3. Quick commands
+## Example requests
+
+Type requests like these in chat, in your own words.
+
+<Tabs>
+<Tab title="Find and review">
 ```
 Find files about the Q4 budget
-List everything in my "Marketing" folder
-Move "Old Contract.pdf" to Archive
-Create a folder called "2025 Contracts"
-```
-
-## 4. Common patterns
-<Tabs>
-<Tab title="Find & review">
-```
 Find spreadsheets modified this week
+List everything in my "Marketing" folder
 What's in my "Q1 Planning" folder?
 ```
 </Tab>
 <Tab title="Organize">
 ```
+Move "Old Contract.pdf" to Archive
 Move all files tagged "draft" to Archive
 Create a folder called "2025 Contracts"
 ```
 </Tab>
 </Tabs>
 
-## 5. Troubleshooting
+## If Google Drive doesn't work
+
 | Issue | Fix |
 | ----- | --- |
-| File not found | Use the exact filename, or search by keyword instead |
-| Permission error | Reconnect and grant Drive access |
-| Wrong file affected | Include the full filename and folder to disambiguate |
+| File not found | Use the exact file name, or search by keyword instead. |
+| Permission error | Reconnect and allow access to Drive. |
+| Wrong file changed | Give the full file name and its folder, so Dume picks the right one. |
 
-## 6. Security
-- OAuth tokens only, no passwords stored
-- Scoped to the Drive access you grant
-- Revocable anytime
-- Move and delete actions can request confirmation
+## Security and access
+
+- **Your password stays private.** You sign in on Google's own page (this is called OAuth). Google gives Dume a limited key, called a token, so Dume never stores your password.
+- **Access is limited.** Dume can only use the Drive access you allow.
+- **Confirming changes:** Dume can ask you to confirm before it moves or deletes a file.
+- **You can remove access at any time.** Go to Google Account → Security → Third-party access.
+
+## Related pages
+
+- [Google Docs](/integrations/google_docs): work with documents.
+- [Google Sheets](/integrations/google_sheets): work with spreadsheets.
+- [All integrations](/integrations/overview): see every app you can connect.

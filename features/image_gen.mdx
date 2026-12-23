@@ -1,20 +1,21 @@
 ---
 title: "Create and Edit Pictures"
 sidebarTitle: "Pictures"
-description: "Make a new picture or change an existing one in a chat, in any Dume Office editor, or in a workflow, with your own OpenAI or Google key."
+description: "Make new pictures or change existing ones in a chat, a document or a workflow. Learn which key you need and how to describe what you want."
+"og:title": "Create and Edit Images With AI in Dume"
 icon: "image"
 keywords: ['image generation', 'AI images', 'edit pictures', 'AI image editing', 'OpenAI images', 'Google images', 'Dume Office pictures']
 ---
 
-Describe a picture and Dume makes it. Or point at one you have and say what should change: a darker sky, no text, a plain background.
+Dume can make a new picture from your description, or change one you already have. Ask in a chat, a document, or a workflow in Cowork desktop.
 
 <Info>
 This page is about [Cowork desktop](/product/dume-cowork) 4.4 and later.
 </Info>
 
-## Add a key first
+## Add an OpenAI or Google key first
 
-Pictures are made with your own OpenAI or Google key, and that provider charges you for each one. Add it once under **Settings → AI providers**; see [Use your own API keys](/account-settings/ai-providers). An Anthropic key can't make pictures.
+Pictures are made with your own OpenAI or Google API key, a private code from that provider. The provider charges you for each picture. Add the key once under **Settings → AI providers**; see [Use your own API keys](/account-settings/ai-providers). An Anthropic key can't make pictures.
 
 <Frame caption="Add your OpenAI or Google key here. Google is listed as Gemini API key">
   <img src="/images/settings/ai-providers.png" alt="The AI providers tab with a list of providers and Add key buttons" />
@@ -24,17 +25,17 @@ Pictures are made with your own OpenAI or Google key, and that provider charges 
 Without a key, Dume tries its own image service for new pictures in chats and editors. That service isn't always available, and it can't edit pictures. Workflows always need a key.
 </Note>
 
-## In a chat
+## Make a picture in a chat
 
-Ask for it. The picture is saved as a file in the folder you're working in, unless you name another place.
+Describe the picture you want. The picture is saved as a file in the folder you're working in, unless you name another place.
 
 ```
 Make a picture of a lighthouse at dawn, in soft colors, wide format
 ```
 
-## In a document
+## Add or change a picture in a document
 
-All seven [Dume Office](/office/overview) editors can add a picture and change one that's already there. Open the file and ask the copilot:
+All seven [Dume Office](/office/overview) editors can add a picture and change one that's already there. Open the file and ask the copilot (the chat inside the editor):
 
 ```
 Add an illustration of a small team at a whiteboard below the first heading
@@ -46,13 +47,13 @@ The new version takes the old picture's place. If you don't like it, use Undo.
 
 In Markdown and HTML, save the file once before you add pictures, so Dume has a place to keep them.
 
-## In a workflow
+## Make or edit pictures in a workflow
 
-Choose **Images** when you add a step, then **Create an image** or **Edit an image**. The step asks you before it runs, because each picture costs money. It saves a new file and leaves the original as it was, and you see the picture in the result. See [Workflows](/workflows/overview).
+Choose **Images** when you add a step, then **Create an image** or **Edit an image**. The step asks you before it runs, because each picture costs money. It saves a new file and leaves the original as it was. You see the picture in the result. See [Workflows](/workflows/overview).
 
 To edit a picture, use a PNG, JPEG or WebP file.
 
-## Getting a good result
+## How to describe the picture you want
 
 - Say what's in the picture, the style, and where it will be used: "flat illustration for a slide title, two colors".
 - Put words that should appear in the picture in quotes, and check the spelling afterwards.

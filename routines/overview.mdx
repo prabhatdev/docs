@@ -1,47 +1,52 @@
 ---
 title: "Routines"
 sidebarTitle: "Overview"
-description: "A routine is a plain-language instruction on a schedule. Set one up once and Dume runs it without you asking again."
+description: "Give Dume an instruction and a schedule, such as a briefing every weekday at 8am, and it does the job by itself. Learn to create and manage routines."
+"og:title": "Dume Routines: Schedule AI Tasks That Repeat"
 icon: "clock"
 keywords: ['routines', 'scheduled tasks', 'automation', 'Dume', 'recurring tasks']
 ---
 
-A routine is an instruction paired with a schedule: "Send me a morning briefing every weekday at 8am," "Check my inbox for anything urgent every hour." Once it's set up, Dume runs it on its own and the result lands in [History](/core-workspace/history) like any other session.
+A routine is an instruction that Dume runs on a schedule, such as "Send me a morning briefing every weekday at 8am". Dume runs it by itself, and the result appears in [History](/core-workspace/history) like any other session.
 
 <Frame caption="The Routines page">
   <img src="/images/routines/list.png" alt="Three routines with their status, instruction and next run" />
 </Frame>
 
-## Creating one
+## Create a routine
 
 From **Routines**, click **New Routine** and fill in:
 
-- **Name** — how it shows up in your list
-- **Instruction** — what Dume should do each time it runs, in plain language
-- **Model** — which model handles it (see [Choosing a model](/features/multiple_llm)). Routines use Dume's models, not [your own API keys](/account-settings/ai-providers)
-- **Schedule** — see [Scheduling & templates](/routines/scheduling-and-templates)
-- **Local** or **Remote** — where it runs: on your computer (Cowork desktop only) or in the cloud; see [Local vs. cloud routines](/routines/local-vs-cloud)
+- **Name:** how it shows up in your list.
+- **Instruction:** what Dume should do each time it runs, in plain language. For example, "Check my inbox for anything urgent every hour."
+- **Model:** the AI model that does the work. See [Choosing a model](/features/multiple_llm). Routines use Dume's models, not [your own API keys](/account-settings/ai-providers).
+- **Schedule:** when it runs. See [Scheduling & templates](/routines/scheduling-and-templates).
+- **Local** or **Remote:** where it runs, on your computer (Cowork desktop only) or in the cloud.
 
 <Frame caption="A new routine">
   <img src="/images/routines/new.png" width="448" alt="The New Routine window with a name, an instruction, a model and a weekly schedule" />
 </Frame>
 
-Rather not start from a blank instruction? Click **Templates** for a set of pre-built routines you can customize before saving; see the full list in [Scheduling & templates](/routines/scheduling-and-templates).
+To start from a ready-made routine, click **Templates**. You can change it before you save. See the [list of routine templates](/routines/scheduling-and-templates).
 
-## Managing a routine
+## Choose local or cloud
 
-Hover over an active routine's card for three buttons: pause or resume it, edit it, or delete it. Editing lets you change the name, instruction, schedule, or model, but not the run type. Local and cloud are locked in at creation; to switch a routine from one to the other, delete it and create it again.
+A local routine runs on your computer. A cloud routine, marked **Remote**, runs on Dume's servers. You can't change this after you create the routine. Compare [local and cloud routines](/routines/local-vs-cloud) before you choose.
+
+## Pause, edit, or delete a routine
+
+Hover over an active routine's card. Three buttons appear: pause or resume, edit, and delete.
+
+You can edit the name, instruction, schedule, or model. You can't switch between local and cloud. To do that, delete the routine and create it again.
 
 ## Turn a routine into a workflow
 
-A routine decides how to do the job each time it runs. If you'd rather have fixed steps, approvals along the way, or a start when a file or email arrives, choose **Turn into workflow** on the routine in Cowork desktop. Dume draws up the steps for you to check, and your routine stays as it is. See [Workflows](/workflows/overview).
+A routine decides how to do the job each time it runs. A [workflow](/workflows/overview) follows fixed steps, can ask for approval along the way, and can start when a file or email arrives.
 
-## What it costs
+To change to one, choose **Turn into workflow** on the routine in Cowork desktop. Dume draws up the steps for you to check, and your routine stays as it is.
 
-Running a routine isn't a separate line item. It's billed exactly like sending Dume a message: by the tokens the model actually uses, at that model's rate, converted to credits. A routine on a cheap or free model costs less per run than the same instruction on a premium one. See [Billing & plans](/account-settings/billing-and-plans) for how credits work.
+## What a routine costs
 
-If your account runs out of credits, a scheduled routine fails to run rather than pushing you into debt; you'll need to wait for your next billing cycle or upgrade to get it running again.
+Each run costs credits, exactly like sending Dume a message. The cost depends on how much text the model reads and writes, and on that model's rate. The same instruction costs less on a cheap or free model than on a premium one. See [Billing & plans](/account-settings/billing-and-plans) for how credits work.
 
-## Local or cloud
-
-Routines run one of two ways: local on your desktop, or in the cloud. The difference matters for where a routine can run and what it needs to keep running; see [Local vs. cloud routines](/routines/local-vs-cloud).
+If you run out of credits, a scheduled routine doesn't run, and you don't go into debt. It can run again after your next billing cycle starts or you upgrade.

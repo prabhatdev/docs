@@ -1,89 +1,63 @@
 ---
-title: "Google Docs Integration"
+title: "Connect Google Docs to Dume"
 sidebarTitle: "Google Docs"
+description: "Connect Google Docs and ask Dume to find, describe, create, update and download documents. Setup steps, example requests and fixes."
+"og:title": "Connect Google Docs to Dume: Create and Edit by Chat"
 icon: "google"
 keywords: ['Google Docs', 'document integration', 'document commands', 'OAuth', 'automation']
-description: "Connect Google Docs to find, create, and update documents from chat."
-"og:title": "Google Docs Integration - Dume.ai"
-"og:description": "Connect Google Docs to create, search, and update documents from chat."
-"twitter:card": "summary"
-"twitter:title": "Google Docs Integration - Dume.ai"
-"twitter:description": "Connect Google Docs and manage documents with Dume."
 ---
 
-## Overview
-Connect Google Docs to search for documents, generate new ones, update existing content, and get structured descriptions using natural language.
+Connect Google Docs and you can ask Dume, in plain words, to find, create and update documents. Dume can also describe how a document is organized.
 
-## 1. Connect (OAuth)
+## Connect Google Docs
+
 <Steps>
-  <Step title="Open Integrations">Go to **Integrations**.</Step>
-  <Step title="Authenticate">Click **Connect Integration** on the Google Docs card and choose the right Google account.</Step>
-  <Step title="Grant access">Allow the requested Docs/Drive permissions.</Step>
-  <Step title="Test">Ask: "Find my recent Google Docs."</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Sign in to Google">Click **Connect Integration** on the Google Docs card and choose the right Google account.</Step>
+  <Step title="Allow access">Allow the Docs and Drive permissions Dume asks for.</Step>
+  <Step title="Check that it works">Ask Dume: "Find my recent Google Docs."</Step>
 </Steps>
 
-<Tip>Revoke anytime: Google Account → Security → Third-party access.</Tip>
+## What Dume can do in Google Docs
 
-## 2. Supported actions
 - Find documents by name or keyword
-- Describe a document (structure, sections, length)
-- Create a document (optionally with headings or starter content)
-- Update a document (append, replace section, add summary)
+- Describe a document: its structure, sections and length
+- Create a document, with headings or starter content if you want
+- Update a document: add text at the end, replace a section or add a summary
 - Download a document's contents into the conversation
 
-## 3. Quick commands
+## Example requests
+
+Type requests like these in chat, in your own words.
+
+<Tabs>
+<Tab title="Find and describe">
 ```
 Find documents about Q4 strategy
-Describe document "Product Vision"
-Create document: Launch Checklist (Sections: Overview, Tasks, Owners)
-Add a summary to "Marketing Plan"
-Append competitive analysis to "Strategy Draft"
-```
-
-## 4. Common patterns
-<Tabs>
-<Tab title="Find & describe">
-```
 Find docs with "pricing"
-Describe document "Sales Playbook"
+Describe document "Product Vision"
 ```
 </Tab>
 <Tab title="Create">
 ```
+Create document: Launch Checklist (Sections: Overview, Tasks, Owners)
 Create document: Sprint Retro Template (Sections: Highlights, Issues, Actions)
 ```
 </Tab>
 <Tab title="Update">
 ```
+Add a summary to "Marketing Plan"
+Append competitive analysis to "Strategy Draft"
 Add conclusion to "Board Report"
 Replace introduction in "Investor Overview" with updated market positioning
 ```
 </Tab>
 </Tabs>
 
-## 5. Best practices
-| Goal | Tip |
-| ---- | ---- |
-| Faster search | Use clear, specific titles |
-| Clean updates | Reference exact section or heading |
-| Summaries | Ask: "Summarize document X for execs" |
-| Structured docs | Provide section list when creating |
+### Turn one document into a summary
 
-## 6. Troubleshooting
-| Issue | Fix |
-| ----- | --- |
-| Doc not found | Use exact title or fewer keywords |
-| Permission error | Reconnect and grant Docs/Drive scopes |
-| Update failed | Confirm the section exists; describe the doc first |
-| Wrong doc edited | Mention the full title and confirm before proceeding |
+Send these one after another in the same conversation:
 
-## 7. Security
-- OAuth tokens only, no passwords
-- Scoped Docs/Drive access
-- Revocable anytime
-- Write actions may request confirmation
-
-## 8. Sample flow
 ```
 Find docs with "roadmap"
 Describe document "2025 Roadmap"
@@ -91,6 +65,34 @@ Create document "2025 Roadmap Summary" (Sections: Goals, Risks, Opportunities)
 Add executive summary to "2025 Roadmap Summary"
 ```
 
-<Note>Need deeper analysis? Ask Dume to combine data from Docs with Sheets or Calendar in the same conversation, or set it up as a [routine](/routines/overview).</Note>
+## Tips for better results
 
-<Tip>Want to edit a real local `.docx` file instead of one living in Drive? See [Dume Docs](/office/docs), part of [Dume Office](/office/overview) (Cowork desktop).</Tip>
+| Goal | Tip |
+| ---- | ---- |
+| Find documents faster | Give your documents clear, specific titles. |
+| Update the right part | Name the exact section or heading. |
+| Get a summary | Ask: "Summarize document X for execs" |
+| Create a well-organized document | List the sections you want when you ask for it. |
+
+## If Google Docs doesn't work
+
+| Issue | Fix |
+| ----- | --- |
+| Document not found | Use the exact title, or fewer keywords. |
+| Permission error | Reconnect and allow the Docs and Drive permissions. |
+| Update failed | Check that the section exists. Ask Dume to describe the document first. |
+| Wrong document edited | Give the full title, and confirm it before you go ahead. |
+
+## Security and access
+
+- **Your password stays private.** You sign in on Google's own page (this is called OAuth). Google gives Dume a limited key, called a token, so Dume never stores your password.
+- **Access is limited.** It covers the Docs and Drive permissions you allow.
+- **Confirming changes:** Dume may ask you to confirm before it changes a document.
+- **You can remove access at any time.** Go to Google Account → Security → Third-party access.
+
+## Related pages
+
+- [Dume Docs](/office/docs): edit a `.docx` file on your computer, in [Dume Office](/office/overview) (Cowork desktop).
+- [Google Sheets](/integrations/google_sheets) and [Google Calendar](/integrations/google-calendar): combine their data with your documents in one conversation.
+- [Routines](/routines/overview): run a request like this on a schedule.
+- [All integrations](/integrations/overview): see every app you can connect.

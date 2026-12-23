@@ -1,16 +1,17 @@
 ---
-title: "Control the Browser"
+title: "Let Dume Use a Browser"
 sidebarTitle: "Control the Browser"
-description: "How Dume automates a real browser session inside Cowork desktop."
+description: "Let Dume open websites, click, fill in forms and collect information for you in Cowork desktop, with or without your own Chrome logins."
+"og:title": "Browser Automation: Let Dume Click and Fill Forms"
 icon: "window-maximize"
 keywords: ['browser automation', 'agent browser', 'Cowork desktop', 'web scraping', 'form filling']
 ---
 
-Dume can drive an actual browser: open a page, click, fill in forms, scrape content, and take screenshots, the same as if you'd done it yourself. This runs through the **Agent browser** skill, which is only in [Cowork desktop](/product/dume-cowork), not the web app; driving a real browser only makes sense running locally.
+Dume can use a real web browser for you. It opens pages, clicks, fills in forms, collects information, and takes screenshots. This works only in [Cowork desktop](/product/dume-cowork), not the web app, because the browser runs on your computer.
 
-## How to use it
+## Ask Dume to do something on a website
 
-Just ask for the task in plain language. Dume picks the Agent browser skill on its own, the same way it picks any other skill:
+Describe the task in plain language. Dume chooses the **Agent browser** skill on its own, the same way it chooses any other [skill](/skills/overview).
 
 ```
 Go to our internal dashboard and pull this week's numbers into a summary
@@ -20,22 +21,21 @@ Fill out this form on the vendor portal with the details from my last email
 
 ## Using your existing logins
 
-By default, Dume automates a blank browser session with no logins. If you'd rather it reuse your actual Chrome profile, so it can act on sites you're already signed into, turn that on under **Settings → Cowork → Use my Chrome logins**. This is off by default and requires your explicit consent to enable. See [Desktop App settings](/account-settings/desktop-app).
+By default, Dume uses a blank browser with no logins. To let it work on sites you're already signed in to, turn on **Settings → Cowork → Use my Chrome logins**. Dume then uses your actual Chrome profile. This is off by default and needs your explicit consent. See [Desktop App settings](/account-settings/desktop-app).
 
 <Frame caption="Use my Chrome logins is in the Cowork tab, under Task Execution">
   <img src="/images/settings/cowork.png" alt="The Cowork tab in Settings with the Use my Chrome logins switch" />
 </Frame>
 
-<Note>
-This page is about browser automation: Dume acts inside the browser it's driving. To have Dume use other apps on your Mac, see [Control your Mac](/do-work-with-it/control-your-mac) and [Dume Pilot](/pilot/overview).
-</Note>
+## Repeat a website task in a workflow
 
-## In a workflow
+To repeat the same job on a website, add a **Websites** step to a [workflow](/workflows/app-steps#use-a-website). It uses a browser of its own and stays signed in between runs. If you turned on **Use my Chrome logins**, it uses those instead. It asks before buttons such as Send, Buy or Delete.
 
-To repeat the same job on a website, add a **Websites** step to a [workflow](/workflows/app-steps#use-a-website). It uses a browser of its own, stays signed in between runs, and asks before buttons such as Send, Buy or Delete.
+## Use apps outside the browser
+
+This page covers only what Dume does inside the browser. To have Dume use other apps on your Mac, by voice or from a session, see [Control your Mac](/do-work-with-it/control-your-mac) and [Dume Pilot](/pilot/overview).
 
 ## Related
 
-- [Control your Mac](/do-work-with-it/control-your-mac) — apps outside the browser, by voice or from a session
-- [Bundled skills](/skills/bundled-skills) — the Agent browser skill alongside everything else Cowork ships with
-- [Dume Cowork](/product/dume-cowork) — what else running locally gets you
+- [Bundled skills](/skills/bundled-skills): the Agent browser skill and the others that come with Dume
+- [Dume Cowork](/product/dume-cowork): what else you can do in the desktop app

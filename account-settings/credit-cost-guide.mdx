@@ -1,20 +1,24 @@
 ---
 title: "Credit Cost Guide"
 sidebarTitle: "Credit Costs"
-description: "Approximately how many credits common tasks cost, by model, so you can budget your monthly allowance."
+description: "See roughly how many credits common Dume tasks cost, from a quick question to a full morning briefing, and why some models cost far more."
+"og:title": "How Many Credits Do Dume Tasks Cost?"
 icon: "calculator"
 keywords: ['Dume credits', 'credit cost', 'AI model pricing', 'how many credits']
 ---
 
-Every response costs credits based on two things: which model handled it, and how much it actually had to read and write. There's no flat per-message fee. A one-line answer on a light model can cost a single credit; a long research task on a premium model can cost dozens. See [What uses credits](/do-work-with-it/what-uses-credits) for when spend actually starts and how to keep it down; this page is the numbers.
+A Dume task can cost a single credit or dozens. The cost depends on which AI model handled it and how much that model had to read and write. There's no flat fee per message.
 
-<Note>
-The numbers below are illustrative estimates based on typical token counts for each task, not measured averages. Your actual cost depends on your conversation history, how much context is loaded (connected integrations, prior messages, your profile), and how the model responds. Costs always round up to the nearest whole credit, so even a tiny request costs at least 1 credit once anything is generated.
-</Note>
+A one-line answer on a light model can cost a single credit. A long research task on a premium model can cost dozens. To see when Dume starts using credits and how to use fewer, read [What uses credits](/do-work-with-it/what-uses-credits).
 
 ## Approximate cost by task
 
-Costs shown for four models spanning the range: **Ternary Bonsai 27B** (always free), **GPT 5 Nano** (cheapest paid model), **Kimi K2.6** (the default for paid plans), and **GPT 5.6 Sol** (one of the most expensive).
+The table compares four models across the price range:
+
+- **Ternary Bonsai 27B:** always free
+- **GPT 5 Nano:** the cheapest paid model
+- **Kimi K2.6:** the default for paid plans
+- **GPT 5.6 Sol:** one of the most expensive
 
 | Task | Ternary Bonsai 27B | GPT 5 Nano | Kimi K2.6 | GPT 5.6 Sol |
 |---|---|---|---|---|
@@ -24,16 +28,30 @@ Costs shown for four models spanning the range: **Ternary Bonsai 27B** (always f
 | Research brief on a company or person | Free | ~1 credit | ~13 credits | ~60 credits |
 | Full routine (e.g. a morning briefing: gather calendar, email, news, then write and send) | Free | ~1 credit | ~18 credits | ~81 credits |
 
-At [Go plan](/account-settings/billing-and-plans) allowance (2,500 credits/month), that's room for hundreds of quick questions on Nano, or dozens of full routines on a premium model, in the same month.
+The [Go plan](/account-settings/billing-and-plans) includes 2,500 credits/month. That's room for hundreds of quick questions on Nano, or dozens of full routines on a premium model, in the same month.
 
-## Why the gap is so large
+<Note>
+These numbers are estimates based on typical text lengths for each task, not measured averages. Your actual cost depends on three things:
 
-A premium model like GPT 5.6 Sol costs roughly 100x more per token than GPT 5 Nano. That difference is invisible in response quality for a simple question, but it compounds fast on longer tasks with a lot of input (a 50-email summary reads far more tokens than it writes). See [Choosing a model](/features/multiple_llm) for the full model list and when a cheaper model is the better call.
+- your conversation history
+- how much other information is loaded (connected integrations, earlier messages, your profile)
+- how the model responds
 
-## Workflows
+Costs always round up to the nearest whole credit. Even a tiny request costs at least 1 credit once anything is generated.
+</Note>
 
-A [workflow](/workflows/overview) has no price of its own. Each AI step costs about as much as a chat message of the same size, and a step that repeats for each item costs that once per item. Before you turn a workflow on, Dume shows how often a run will use AI, and you can set a limit.
+## Why some models cost far more
 
-## Phone calls
+A premium model like GPT 5.6 Sol costs roughly 100x more than GPT 5 Nano per token (a small piece of text, often part of a word). For a simple question, you won't see that difference in the quality of the answer.
 
-Calls aren't purely per-minute. Every call is billed two ways at once: a fixed per-minute rate, plus an AI usage charge on top based on how much is actually said, the same usage-based mechanism as everything above. A quiet, short call costs closer to just the per-minute rate; a long, talkative one costs noticeably more. See [Phone Calls](/interfaces/phone) for the per-minute rates.
+The gap grows fast on longer tasks with a lot to read. A 50-email summary, for example, reads far more text than it writes. See [Choosing a model](/features/multiple_llm) for the full model list and when to use a cheaper one.
+
+## What a workflow costs
+
+A [workflow](/workflows/overview) has no price of its own. Each AI step costs about as much as a chat message of the same size. A step that repeats for each item costs that once per item. Before you turn a workflow on, Dume shows how often a run will use AI, and you can set a limit.
+
+## What a phone call costs
+
+Every call has two charges at once: a fixed rate per minute, plus an AI usage charge. The usage charge depends on how much is actually said, the same way a chat message is charged.
+
+A quiet, short call costs close to the per-minute rate alone. A long, talkative call costs noticeably more. See [Phone Calls](/interfaces/phone) for the per-minute rates.

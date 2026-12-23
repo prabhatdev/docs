@@ -1,18 +1,23 @@
 ---
-title: "All Steps at a Glance"
+title: "All Workflow Steps"
 sidebarTitle: "All Steps"
-description: "Every kind of workflow step, what it's for, and where to read more. Start here if you're not sure which step you need."
+description: "Find the right workflow step for the job. One list of every step in Dume, what each one does, and a link to a full explanation with pictures."
+"og:title": "All Workflow Steps in Dume and When to Use Them"
 icon: "list-check"
 keywords: ['workflow steps', 'workflow nodes', 'AI step', 'spreadsheet automation', 'web request', 'browser automation', 'Mac automation', 'code step', 'loop', 'condition']
 ---
 
-A workflow is a chain of steps. Each step does one thing and hands its result to the steps after it. Click a **+** in the editor to see everything you can add. You can also search, for example for "send email".
+This page lists every step you can use in a Dume [workflow](/workflows/overview) and when to use it. A workflow is a chain of steps. Each step does one thing and hands its result to the steps after it.
+
+To add a step, click a **+** in the [workflow editor](/workflows/build-a-workflow). You see everything you can add, and you can search, for example for "send email".
 
 <Frame caption="Choosing the next step. Your connected apps appear here too">
   <img src="/images/workflows/picker.png" alt="The window for choosing the next step, with AI steps, apps and files" />
 </Frame>
 
 ## Which step do I need?
+
+Find what you want to do on the left. The link explains the step, with a picture of its settings.
 
 | I want to… | Use |
 |---|---|
@@ -38,21 +43,29 @@ A workflow is a chain of steps. Each step does one thing and hands its result to
 | Talk to a service Dume can't connect to | [Web request](/workflows/advanced-steps#web-request) |
 | Leave a note for myself or a colleague | [Sticky note](/workflows/advanced-steps#sticky-note) |
 
-## What all steps have in common
+## Set up a step
 
-Click a step to open its settings on the right. A red star marks what you have to fill in.
+Click a step to open its settings on the right. A red star marks what you have to fill in. The basics below apply to most steps.
 
-**Name.** Give each step a name that says what it does, such as "Read the invoice". Right-click the step and choose **Rename**. Later steps show this name when you use its result.
+### Rename a step
 
-**Results from earlier steps.** Press **+** in a field, or type **/** in a longer text, to insert them. See [Use the result of an earlier step](/workflows/build-a-workflow#use-the-result-of-an-earlier-step).
+Give each step a name that says what it does, such as "Read the invoice". Right-click the step and choose **Rename**. Later steps show this name when you use its result.
 
-**Only looks up, or asks first.** When you choose an action, a label shows which kind it is:
+### Insert results from earlier steps
+
+Press **+** in a field, or type **/** in a longer text, and choose a result. See [Use the result of an earlier step](/workflows/build-a-workflow#use-the-result-of-an-earlier-step).
+
+### See which steps ask you first
+
+When you choose an action, a label shows whether it asks you before it runs:
 
 <Frame caption="The actions for files. The label on the right shows what asks you first">
   <img src="/images/workflows/app-actions.png" alt="The four file actions, two marked Only looks up and two marked Asks first" />
 </Frame>
 
 - **Only looks up** runs right away, because it changes nothing.
-- **Asks first** shows you exactly what it will do and waits for your OK. In a test, it only shows it.
+- **Asks first** shows you exactly what it will do and waits for your OK. In a test, it only shows it. See [Runs and approvals](/workflows/runs-and-approvals).
 
-**Fill in with AI.** In steps with several fields, click it and say in your own words what the step should do. Dume fills in the fields for you to check.
+### Let AI fill in the fields
+
+In steps with several fields, click **Fill in with AI** and say in your own words what the step should do. Dume fills in the fields for you to check.

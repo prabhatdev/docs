@@ -1,30 +1,34 @@
 ---
 title: "Dume PDF"
 sidebarTitle: "PDF"
-description: "Open, read, and edit PDF files in Cowork desktop with Dume's AI copilot built in."
+description: "Read, edit, fill in, mark up and sign PDF files with an AI copilot. Summarize long documents, ask questions, and make scans searchable on a Mac."
+"og:title": "Dume PDF: Edit, Sign and Fill In PDFs With AI"
 icon: "file-pdf"
 keywords: ['Dume PDF', 'AI PDF editor', 'PDF editor', 'PDF summarizer', 'Cowork desktop']
 ---
 
 <Note>Part of [Dume Office](/office/overview), in Cowork desktop for macOS and Windows.</Note>
 
-Dume PDF opens, reads, and edits real `.pdf` files on your machine in Cowork desktop, with Dume's AI copilot built into the editor itself.
+Dume PDF is a PDF editor in Cowork desktop. You can read, edit, fill in, mark up and sign real `.pdf` files on your computer. An AI copilot is built in: it's the panel beside your PDF where you ask questions or tell Dume what to change.
 
 <Frame caption="A contract in Dume PDF, with the copilot on the right">
   <img src="/images/office/pdf.png" alt="A service agreement, and the copilot answering how the agreement can be ended" />
 </Frame>
 
-## Opening a PDF
+## Open or create a PDF
 
-- **Ask in chat**: attach or reference a PDF and ask Dume to work on it; it opens in Dume PDF.
-- **New → PDF** on the [Workspace page](/core-workspace/workspace) if you're building a PDF from other content.
-- **Open an existing `.pdf`** with **Open file** on the Workspace page; it launches in Dume PDF already editable.
+- **Ask in chat:** Attach or mention a PDF and ask Dume to work on it. It opens in Dume PDF.
+- **Build a new PDF from other content:** On the [Workspace page](/core-workspace/workspace), choose **New → PDF**.
+- **Open an existing `.pdf`:** Choose **Open file** on the Workspace page. The PDF opens in Dume PDF, ready to edit.
 
-See [Dume Office](/office/overview) for all three entry points in detail.
+## What you can ask the copilot
 
-## What the copilot can do
+The copilot has your PDF open, so it can do most of what you'd otherwise do by hand. For example, it can:
 
-Because the copilot has the PDF open, it can do anything you'd otherwise do by hand: summarize a long document, answer questions about what's in it, fill out a form, or edit the text directly instead of you exporting it elsewhere first. Point it at a specific page or section rather than the whole file for a tighter result, or select the text and choose [Ask AI](/office/overview#ask-about-a-selection).
+- summarize a long document
+- answer questions about what's in it
+- fill out a form
+- edit the text directly, so you don't have to export it first
 
 ```
 Summarize this PDF in five bullet points
@@ -34,18 +38,21 @@ Edit page 2 to fix the typo in the second paragraph
 Pull the line items from this invoice into a table
 ```
 
+For a better result, name a specific page or section instead of the whole file. You can also select the text and choose [Ask AI](/office/overview#ask-about-a-selection).
+
 To show the copilot a chart, table, or part of a scan, use **Select region for AI** and drag a box around it.
 
-The toolbar has shortcuts for common jobs, including **AI Summarize**, **AI Key Points**, **AI Fill Form**, and **AI Review Summary**, which goes through the comments in a document and lists what still needs a decision.
+The toolbar has shortcuts for common jobs, including **AI Summarize**, **AI Key Points**, **AI Fill Form**, and **AI Review Summary**. **AI Review Summary** goes through the comments in a document and lists what still needs a decision.
 
 The copilot can also make a picture and add it, or change one that's already there. See [Create and edit pictures](/features/image_gen).
 
-## Doing it yourself
+## Mark up, organize and sign a PDF by hand
 
-- **Mark up**: highlight, underline, strike through, and add comments.
-- **Organize pages**: rotate, delete, reorder, crop, split, and merge pages, or extract some into a new PDF.
-- **Protect and sign**: set a password, or sign with a digital certificate (`.p12` or `.pfx`).
-- **Save As**: keep the original and save your changes as a new file.
+- **Mark up:** Highlight, underline, strike through, and add comments.
+- **Organize pages:** Rotate, delete, reorder, crop, split, and merge pages, or extract some into a new PDF.
+- **Protect and sign:** Set a password, or sign with a digital certificate (a `.p12` or `.pfx` file that proves who you are).
+
+The **Fill Form** tab has the tools for filling in a form.
 
 <Frame caption="The Fill Form tab">
   <img src="/images/office/pdf-form.png" alt="The Fill Form tools: AI Fill Form, Add text, Check, Cross, Sign and Insert image" />
@@ -53,12 +60,21 @@ The copilot can also make a picture and add it, or change one that's already the
 
 ## Scanned documents
 
-A scanned page is a picture, so there's no text to select, search, or edit until Dume recognizes it.
+A scanned page is a picture. You can't select, search, or edit its text until Dume recognizes it.
 
-**On a Mac**, choose **Recognize text** to read every scanned page. This happens on your computer, using the text recognition built into macOS. Then save the PDF to keep the text in the file, so you and [file search](/core-workspace/workspace) can find it later.
+**On a Mac**, choose **Recognize text** to read every scanned page. This happens on your computer, using the text recognition built into macOS. Then save the PDF to keep the text in the file. After that, you and [file search](/core-workspace/workspace) can find it later.
 
 **On Windows**, text recognition isn't available yet. You can still drag a box around part of a page with **Select region for AI** and ask about it.
 
 <Note>
 Recognition works best on clear, straight scans. Check names and numbers against the page.
 </Note>
+
+## Save your changes as a new PDF
+
+Use **Save As** to keep the original and save your changes as a new file.
+
+## Related
+
+- [Dume Docs](/office/docs) for Word documents
+- [Dume Sheets](/office/sheets) for Excel spreadsheets

@@ -1,14 +1,15 @@
 ---
 title: "Workflow Troubleshooting"
 sidebarTitle: "Troubleshooting"
-description: "Fixes for workflows that don't start, steps that fail, missing apps, image steps, websites and Mac apps."
+description: "Your workflow didn't start, stopped halfway or gave the wrong result? Find the cause and the fix for the most common Dume workflow problems."
+"og:title": "Fix a Dume Workflow That Won't Start or Fails"
 icon: "wrench"
 keywords: ['workflow not running', 'workflow failed', 'missing app action', 'image step key', 'workflow help']
 ---
 
-Start with the run itself: click **Runs**, open the one that failed, and read what the step says. **Fix with Dume** can often repair it.
+This page helps when a Dume [workflow](/workflows/overview) doesn't start, stops halfway or gives the wrong result. First look at the run: click **Runs**, open the one that failed, and read what the step says. **Fix with Dume** can often repair it. See [what each run status means](/workflows/runs-and-approvals).
 
-## Finding and starting workflows
+## If a workflow is missing or doesn't start
 
 <AccordionGroup>
   <Accordion title="I don't see Workflows in the sidebar">
@@ -17,43 +18,43 @@ Start with the run itself: click **Runs**, open the one that failed, and read wh
   <Accordion title="My workflow isn't on my other computer">
     Workflows are saved only where you made them. Use **Export…** on the first computer and **Import a file…** on the second.
   </Accordion>
-  <Accordion title="It didn't start by itself">
-    Check that it's turned on, the computer was on and awake, and you're signed in to Dume. For a folder, only files that arrive after you turned it on count. For an app, Dume looks every few minutes, not at once.
+  <Accordion title="My workflow didn't start by itself">
+    Check that it's turned on, the computer was on and awake, and you're signed in to Dume. For a folder, only files that arrive after you turned it on count. For an app, Dume looks every few minutes, not at once. See [what can start a workflow](/workflows/start-automatically#what-can-start-it).
   </Accordion>
-  <Accordion title="Automatic runs ignore my latest change">
-    They use the version you turned on. Click **Turn on the new version**.
+  <Accordion title="My workflow ignores my latest change">
+    Automatic runs use the version you turned on. Click **Turn on the new version**.
   </Accordion>
-  <Accordion title="The shortcut does nothing">
+  <Accordion title="The keyboard shortcut does nothing">
     Dume has to be open. Another app may already use the same keys, so try a different combination.
   </Accordion>
 </AccordionGroup>
 
-## Steps that don't work
+## If a step fails or gets stuck
 
 <AccordionGroup>
-  <Accordion title="An app or action is missing">
-    Connect the app under [Integrations](/integrations/overview) or as an [MCP server](/integrations/mcp/setup), then use the refresh button in the window for choosing a step. If an app's sign-in has expired, connect it again.
+  <Accordion title="I can't find an app or action">
+    Connect the app under [Integrations](/integrations/overview) or as an [MCP server](/integrations/mcp/setup) (an add-on connection). Then use the refresh button in the window for choosing a step. If an app's sign-in has expired, connect it again.
   </Accordion>
   <Accordion title="An image step says it needs a key">
-    Image steps run on your own OpenAI or Google key. Click **Add a key**, or see [Create and edit pictures](/features/image_gen).
+    Image steps run on your own OpenAI or Google key, a code from the provider that lets Dume use your account there. Click **Add a key**, or see [Create and edit pictures](/features/image_gen).
   </Accordion>
-  <Accordion title="A PDF has no text in it">
-    It's probably a scan, which workflows can't read yet. Open it in [Dume PDF](/office/pdf#scanned-documents) to recognize the text first.
+  <Accordion title="Dume can't read my PDF">
+    If the step says the PDF has no text in it, it's probably a scan, which workflows can't read yet. Open it in [Dume PDF](/office/pdf#scanned-documents) to recognize the text first.
   </Accordion>
-  <Accordion title="It says the list is longer than the limit">
+  <Accordion title="My workflow says the list is longer than the limit">
     A **Repeat for each item** step asks you before it goes through more items than you allowed. Continue to do all of them, or raise **Most items at once** in its settings, up to 500.
   </Accordion>
-  <Accordion title="It stopped because AI was used too often">
+  <Accordion title="My workflow stopped because AI was used too often">
     The run reached its limit and waits for you. Let it go on, or raise the limit under **Start automatically**.
   </Accordion>
   <Accordion title="A website step gets stuck">
     Check whether the run is waiting for you to sign in. Dume doesn't solve "I'm not a robot" checks. If the service has an integration, use that instead.
   </Accordion>
   <Accordion title="A Mac app step doesn't start">
-    Allow **Dume Pilot** under Accessibility in System Settings, as described in [Set up Dume Pilot](/pilot/setup). During the run, leave the mouse and keyboard alone; the step pauses while you use them.
+    Allow **Dume Pilot** under Accessibility in System Settings, as described in [Set up Dume Pilot](/pilot/setup). During the run, leave the mouse and keyboard alone. The step pauses while you use them.
   </Accordion>
-  <Accordion title="The result isn't what I expected">
-    Open the run and click through the steps to find the first one that's off. In an AI step, say more exactly what you want, add an example, or choose a stronger model.
+  <Accordion title="My workflow gives the wrong result">
+    Open the run and click through the steps to find the first one that's wrong. In an AI step, say more exactly what you want, add an example, or choose a stronger model.
   </Accordion>
 </AccordionGroup>
 

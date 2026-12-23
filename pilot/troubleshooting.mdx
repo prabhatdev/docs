@@ -1,40 +1,69 @@
 ---
 title: "Dume Pilot Troubleshooting"
 sidebarTitle: "Troubleshooting"
-description: "Fixes for the most common Dume Pilot problems: it won't start, can't hear you, can't see or click, or won't stop talking to itself."
+description: "Fix common Dume Pilot problems: it won't start, can't hear you, can't see your screen, doesn't click or type, or a Mac permission seems missing."
+"og:title": "Fix Dume Pilot: Can't Hear, See or Click"
 icon: "wrench"
 keywords: ['Dume Pilot troubleshooting', 'Pilot not working', 'macOS permissions', 'OpenAI key', 'microphone']
 ---
 
-<AccordionGroup>
-  <Accordion title="I don't see the Pilot button, or the Dume Pilot tab says it's macOS only">
-    Pilot is in Cowork desktop 4.3 and later, on Macs with Apple Silicon. It isn't in the web app or on Windows. On Windows the **Dume Pilot** settings tab is there, but it only says Pilot is available on macOS for now. Check your version under **Settings → Cowork** and update if needed.
-  </Accordion>
-  <Accordion title="&quot;Dume could not start listening&quot;">
-    The most common cause is the OpenAI key. Open **Settings → AI providers** and check that an OpenAI key is there and shows **Working**. Use **Test** to check it again, or **Replace key** if it was rejected. If the key works for chat but Pilot still won't start, check in your OpenAI account that billing is set up and that the account can use OpenAI's live voice models.
+Find your [Dume Pilot](/pilot/overview) problem below and follow the fix. Many of the fixes check your OpenAI key or a macOS permission. To add either one for the first time, see [Set up Dume Pilot](/pilot/setup).
 
-    If the page says using your own API keys is turned off, Pilot can't start until it's turned back on.
+## Pilot won't start
+
+<AccordionGroup>
+  <Accordion title="I can't find the Pilot button, or the Dume Pilot tab says it's macOS only">
+    Pilot is in Cowork desktop 4.3 and later, on Macs with Apple Silicon. It isn't in the web app or on Windows. On Windows the **Dume Pilot** settings tab is there, but it only says Pilot is available on macOS for now.
+
+    Check your version under **Settings → Cowork** and update if needed.
+  </Accordion>
+  <Accordion title="I see &quot;Dume could not start listening&quot;">
+    The most common cause is the OpenAI key. Open **Settings → AI providers** and check that an OpenAI key is there and shows **Working**. Use **Test** to check it again, or **Replace key** if it was rejected.
+
+    If the key works for chat but Pilot still won't start, look in your OpenAI account. Check that billing is set up and that the account can use OpenAI's live voice models.
+
+    If the page says using your own API keys is turned off, Pilot can't start until it's turned back on. See [Use your own API keys](/account-settings/ai-providers).
   </Accordion>
   <Accordion title="The welcome opens every time instead of a conversation">
-    The welcome has to be finished once. Go through to the last step, choosing **Share my screen** or **Voice only** on the way; closing it early with **Not now** doesn't count.
+    You have to finish the welcome once. Go through to the last step, choosing **Share my screen** or **Voice only** on the way. Closing it early with **Not now** doesn't count.
   </Accordion>
+  <Accordion title="The keyboard shortcut doesn't do anything">
+    Another app may already be using that combination. Pick a different one under **Settings → Dume Pilot → Shortcut**.
+
+    The shortcut only works while Dume is running. Turn on **Start Dume at login** to keep it available. See [Dume Pilot settings](/pilot/settings).
+  </Accordion>
+</AccordionGroup>
+
+## Pilot can't hear me or see my screen
+
+<AccordionGroup>
   <Accordion title="Pilot can't hear me">
-    Check the orb. If it's grey and the pill says "Microphone off", click the orb and then the microphone button. If the orb doesn't move when you speak, allow **Dume Pilot** under **System Settings → Privacy & Security → Microphone**, and check the right microphone is selected in **System Settings → Sound → Input**.
+    Check the orb. If it's grey and the pill (the small label under it) says "Microphone off", click the orb and then the microphone button.
+
+    If the orb doesn't move when you speak, allow **Dume Pilot** under **System Settings → Privacy & Security → Microphone**. Also check the right microphone is selected in **System Settings → Sound → Input**.
+  </Accordion>
+  <Accordion title="Pilot responds to its own voice">
+    Pilot cancels its own voice from the microphone, but loud speakers close to the microphone can still leak through. Lower the volume or use headphones.
   </Accordion>
   <Accordion title="Pilot says it can't see my screen">
-    Allow **Dume Pilot** under **System Settings → Privacy & Security → Screen Recording**, then quit and reopen Dume. If you chose **Voice only**, Pilot doesn't get live video; turn on **Share my screen** in **Settings → Dume Pilot** if you want it to.
-  </Accordion>
-  <Accordion title="Pilot talks but doesn't click or type">
-    Allow **Dume Pilot** under **System Settings → Privacy & Security → Accessibility**. Also check you didn't choose **Don't Allow** for that app. Pilot can't act in an app you declined, and it won't ask again in the same conversation. Stop Pilot, start a new conversation, ask again, and choose **Allow This Conversation**.
+    Allow **Dume Pilot** under **System Settings → Privacy & Security → Screen Recording**, then quit and reopen Dume.
+
+    If you chose **Voice only**, Pilot doesn't get live video. Turn on **Share my screen** in **Settings → Dume Pilot** if you want it to.
   </Accordion>
   <Accordion title="A permission is switched on, but Pilot still says it's missing">
-    macOS sometimes holds on to an old entry. In the relevant list under **Privacy & Security**, switch **Dume Pilot** off and on again, or select it, remove it with the minus button and add it back by dragging the icon from Pilot's permission guide. Then quit and reopen Dume.
+    macOS sometimes holds on to an old entry. In the relevant list under **Privacy & Security**, switch **Dume Pilot** off and on again.
+
+    Or select it, remove it with the minus button, and add it back by dragging the icon from Pilot's permission guide. Then quit and reopen Dume.
   </Accordion>
-  <Accordion title="The shortcut doesn't do anything">
-    Another app may already be using that combination. Pick a different one under **Settings → Dume Pilot → Shortcut**. The shortcut only works while Dume is running; turn on **Start Dume at login** to keep it available.
-  </Accordion>
-  <Accordion title="Pressing Escape twice doesn't stop Pilot">
-    The double-Escape gesture needs the Accessibility permission. Until it's allowed, stop Pilot with the stop button on the pill, the shortcut, or the Dume menu bar icon.
+</AccordionGroup>
+
+## Pilot doesn't click or type correctly
+
+<AccordionGroup>
+  <Accordion title="Pilot talks but doesn't click or type">
+    Allow **Dume Pilot** under **System Settings → Privacy & Security → Accessibility**.
+
+    Also check you didn't choose **Don't Allow** for that app. Pilot can't act in an app you declined, and it won't ask again in the same conversation. Stop Pilot, start a new conversation, ask again, and choose **Allow This Conversation**.
   </Accordion>
   <Accordion title="Pilot won't type into a field">
     If a password field has the keyboard, macOS blocks other apps from typing and Pilot stops on purpose. Type the password yourself, then ask Pilot to carry on.
@@ -42,15 +71,24 @@ keywords: ['Dume Pilot troubleshooting', 'Pilot not working', 'macOS permissions
   <Accordion title="Pilot keeps waiting and says I'm active">
     Pilot doesn't act while you're moving the mouse or typing. Pause for a moment and it continues.
   </Accordion>
-  <Accordion title="Pilot responds to its own voice">
-    Pilot cancels its own voice from the microphone, but loud speakers close to the microphone can still leak through. Lower the volume or use headphones.
-  </Accordion>
   <Accordion title="Pilot clicked the wrong thing">
-    Tell it what went wrong ("that was the wrong button, use the one labelled Export") and it tries again. Some apps describe very little of their interface to macOS, and Pilot is less precise in those. Naming the app and the exact label of what you want helps.
+    Tell it what went wrong ("that was the wrong button, use the one labelled Export") and it tries again.
+
+    Some apps describe very little of their interface to macOS, and Pilot is less precise in those. It helps to name the app and the exact label of what you want.
   </Accordion>
-  <Accordion title="I was charged more than I expected by OpenAI">
+</AccordionGroup>
+
+## Stopping Pilot and OpenAI charges
+
+<AccordionGroup>
+  <Accordion title="Pressing Escape twice doesn't stop Pilot">
+    Pressing Escape twice needs the Accessibility permission. Until it's allowed, stop Pilot with the stop button on the pill, the shortcut, or the Dume menu bar icon.
+  </Accordion>
+  <Accordion title="OpenAI charged me more than I expected">
     A conversation can keep costing money for as long as it is open, so stop Pilot with Escape twice when you're done. OpenAI sets the rates. You can see usage and set spending limits in your OpenAI account.
   </Accordion>
 </AccordionGroup>
 
-Still stuck? Click **Run Diagnostics** under **Settings → Advanced**; see [Troubleshooting](/account-settings/troubleshooting).
+## If you're still stuck
+
+Click **Run Diagnostics** under **Settings → Advanced**. See [Dume troubleshooting](/account-settings/troubleshooting) for more.

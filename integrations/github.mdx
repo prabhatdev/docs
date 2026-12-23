@@ -1,104 +1,55 @@
 ---
-title: "GitHub Integration"
+title: "Connect GitHub to Dume"
 sidebarTitle: "GitHub"
+description: "Connect GitHub and ask Dume about repositories, issues, pull requests and workflows in plain words. Setup, example requests, limits and fixes."
+"og:title": "Connect GitHub to Dume: Issues, PRs and Code Search"
 icon: "github"
 keywords: ['GitHub', 'repos', 'issues', 'pull requests', 'code review', 'CI', 'automation']
-description: "Connect GitHub to Dume so it can read and act on your repos, issues, and pull requests from chat."
-"og:title": "GitHub Integration - Dume.ai"
-"og:description": "Connect GitHub to Dume for repository, issue, and pull request access from chat."
-"twitter:card": "summary"
-"twitter:title": "GitHub Integration - Dume.ai"
-"twitter:description": "Manage GitHub repositories, issues, and PRs with AI assistance."
 ---
 
-## Overview
-Connect GitHub so Dume can work with your repos, branches, issues, and pull requests from chat.
+Connect GitHub and you can ask Dume to work with your repositories (repos), branches, issues and pull requests (PRs) from chat.
 
 <Warning>
-The specific action list below (create branches, merge PRs, manage security alerts, and so on) reflects what this integration is built to support. Some of these actions are still rolling out; if something in the list doesn't work yet when you try it, that's why, not a bug on your end.
+Some of the actions on this page are still rolling out. The page lists everything this integration is built to support, such as creating branches, merging PRs and managing security alerts. If an action doesn't work yet, that's the reason. You haven't done anything wrong.
 </Warning>
 
-## 1. Connect (OAuth)
+## Connect GitHub
+
 <Steps>
-  <Step title="Open Integrations">Settings → Integrations → GitHub.</Step>
-  <Step title="Authenticate">Click Connect GitHub and approve scopes (repo, workflow, org).</Step>
-  <Step title="Select Scope">Choose orgs / repos to expose (start small).</Step>
-  <Step title="Test">Ask: “List my open pull requests.”</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Sign in to GitHub">Click **Connect Integration** on the GitHub card. Approve the permissions (scopes) it asks for: repo, workflow and org.</Step>
+  <Step title="Choose what Dume can access">Select the organizations and repos to share with Dume. Start with a few.</Step>
+  <Step title="Check that it works">Ask Dume: "List my open pull requests."</Step>
 </Steps>
 
-<Tip>Revoke anytime in GitHub → Settings → Applications.</Tip>
+## What Dume can do in GitHub
 
-## 2. Capabilities
-<CardGroup cols={3}>
-  <Card title="Repos & branches" icon="code-fork">
-    Create/list repos, fork, create/list branches.
-  </Card>
-  <Card title="Files & content" icon="file-code">
-    View, create, update, delete files; push multiple changes.
-  </Card>
-  <Card title="Issues & sub-issues" icon="exclamation-circle">
-    Search/create/update issues, comments, manage sub-issues, assign Copilot.
-  </Card>
-  <Card title="Pull requests & reviews" icon="git-pull-request">
-    Create/update PRs, diffs, files, status, request/submit reviews, merge, update branch.
-  </Card>
-  <Card title="Discussions" icon="comments">
-    List/create/fetch discussions, categories, comments.
-  </Card>
-  <Card title="Gists" icon="sticky-note">
-    List, create, update personal gists.
-  </Card>
-  <Card title="Notifications" icon="bell">
-    List, detail, mark read, dismiss, manage subscriptions.
-  </Card>
-  <Card title="CI / workflows" icon="robot">
-    List workflows/runs/jobs, run/rerun/cancel, artifacts, logs, usage.
-  </Card>
-  <Card title="Security & quality" icon="shield">
-    Code scanning, secret scanning, Dependabot, advisories (repo/org/global).
-  </Card>
-  <Card title="Releases & tags" icon="tag">
-    List releases/tags, latest release, release by tag.
-  </Card>
-  <Card title="Search & discovery" icon="search">
-    Search code, issues, PRs, repos, users, orgs.
-  </Card>
-  <Card title="Teams & org" icon="users">
-    List teams, members, get profile (me).
-  </Card>
-  <Card title="Advanced" icon="wand-magic">
-    Request Copilot review, structured automation actions.
-  </Card>
-</CardGroup>
+| Area | Actions |
+| ---- | ------- |
+| Repos and branches | Create, list and fork repos. Create and list branches. |
+| Files | View, create, update and delete files. Push several changes at once. |
+| Issues and sub-issues | Search, create, update and comment on issues. Manage sub-issues. Assign Copilot. |
+| Pull requests and reviews | Create, update and merge PRs. See diffs, files and status. Request and submit reviews. Update the branch. |
+| Discussions | List, create and open discussions. See categories and comments. |
+| Gists | List, create and update your personal gists. |
+| Notifications | List and open notifications, mark them read, or dismiss them. Manage subscriptions. |
+| CI and workflows | List workflows, runs and jobs. Run, rerun or cancel them. See artifacts, logs and usage. |
+| Security and quality | See code scanning, secret scanning and Dependabot alerts. See advisories for a repo, an organization or all of GitHub. |
+| Releases and tags | List releases and tags. Get the latest release, or a release by tag. |
+| Search | Search code, issues, PRs, repos, users and organizations. |
+| Teams and organizations | List teams and members. Get your own profile. |
+| Advanced | Request a Copilot review. Run structured automation actions. |
 
-<Note>Write actions can prompt for confirmation before execution.</Note>
+## Example requests
 
-## 3. Quick commands
-```
-List my open pull requests
-Create branch feature/refactor-auth from main
-Create issue: Improve onboarding flow (labels: enhancement, ux)
-Add comment to issue 42: Clarify acceptance criteria
-Request review on PR 87
-Show diff for PR 87
-Merge PR 87 after checks pass
-Search code for "retryPolicy" in backend repo
-Run workflow "Deploy" on main
-List failed workflow runs today
-List Dependabot alerts in api-service
-Describe code scanning alerts for security-service
-List discussions in platform repo
-Create discussion: Release Planning Q1
-List my notifications
-Mark all notifications read
-Push updated README and CHANGELOG to main
-```
+Type requests like these in chat, in your own words.
 
-## 4. Common patterns
 <Tabs>
 <Tab title="Issues">
 ```
+Create issue: Improve onboarding flow (labels: enhancement, ux)
 Create issue: Payment timeout bug (labels: bug, high-priority)
+Add comment to issue 42: Clarify acceptance criteria
 Add sub-issue under issue 55: Investigate gateway logs
 Reprioritize sub-issue 55.2 to High
 Search issues: label=security state=open
@@ -106,78 +57,66 @@ Search issues: label=security state=open
 </Tab>
 <Tab title="Pull requests">
 ```
+List my open pull requests
 Create pull request: feature/cleanup → main title "Refactor caching layer"
+Show diff for PR 87
+Request review on PR 87
 Request Copilot review for PR 103
 Add comment to pending review: Consider extracting helper
 Submit pending review approving with summary
-Merge PR 103
+Merge PR 87 after checks pass
 ```
 </Tab>
-<Tab title="Security">
+<Tab title="Files and branches">
 ```
-List code scanning alerts in auth-service
-List secret scanning alerts in infra repo
-List Dependabot alerts severity=high
-Get global security advisories about OpenSSL
+Create branch feature/refactor-auth from main
+Get file contents src/auth/session.ts
+Update file src/auth/session.ts with patch
+Delete file docs/old-architecture.md
+Push updated README and CHANGELOG to main
 ```
 </Tab>
 <Tab title="Workflows">
 ```
 List workflows in infra
-Run workflow Deploy with ref=main
+List failed workflow runs today
+Run workflow "Deploy" on main
 Rerun failed jobs for run 8921
 Cancel workflow run 9002
 Get workflow run logs 9100
 ```
 </Tab>
-<Tab title="Files & branches">
+<Tab title="Security">
 ```
-Create branch hotfix/session-leak from main
-Get file contents src/auth/session.ts
-Update file src/auth/session.ts with patch
-Delete file docs/old-architecture.md
+List code scanning alerts in auth-service
+Describe code scanning alerts for security-service
+List secret scanning alerts in infra repo
+List Dependabot alerts in api-service
+List Dependabot alerts severity=high
+Get global security advisories about OpenSSL
 ```
 </Tab>
 <Tab title="Search">
 ```
+Search code for "retryPolicy" in backend repo
 Search repositories "analytics"
 Search pull requests author:alice state=open
-Search code "featureFlag" in web-frontend
+```
+</Tab>
+<Tab title="Discussions and notifications">
+```
+List discussions in platform repo
+Create discussion: Release Planning Q1
+List my notifications
+Mark all notifications read
 ```
 </Tab>
 </Tabs>
 
-## 5. Best practices
-| Goal | Tip |
-| ---- | ---- |
-| Clean PRs | Small focused branches + clear titles |
-| Fast reviews | Provide context & tests before requesting |
-| Issue clarity | Use labels + consistent templates |
-| Security hygiene | Triage new alerts daily |
-| Workflow efficiency | Retry only failed jobs, not entire runs |
-| Branch discipline | Delete merged branches regularly |
-| Noise reduction | Dismiss obsolete notifications in bulk |
-| Traceability | Link issues, PRs, discussions, releases |
+### Fix a bug from issue to merge
 
-## 6. Troubleshooting
-| Issue | Fix |
-| ----- | --- |
-| Missing repo | Expand scope or verify access rights |
-| Permission denied | Reconnect with required scopes / org approval |
-| PR merge blocked | Check required checks / branch protection |
-| File update failed | Verify branch exists & latest commit base |
-| Workflow run not found | Confirm workflow file path & branch |
-| Empty search | Broaden keywords or remove filters |
-| Security alerts missing | Ensure security scanning enabled in repo |
-| Notifications stale | Refresh after marking read |
+Send these one after another in the same conversation:
 
-## 7. Security
-- OAuth tokens only; revocable anytime
-- Scoped access (org/repo granularity)
-- No persistent code storage; processed transiently
-- Confirmation prompts for destructive actions (delete, merge, cancel)
-
-## 8. Sample flow
 ```
 Search issues label=bug in payments
 Create branch fix/payment-retry from main
@@ -190,4 +129,42 @@ Merge PR after checks pass
 List Dependabot alerts (ensure none new)
 ```
 
-<Note>Need deeper analytics? Ask Dume to combine GitHub data with other connected tools in the same conversation, or set it up as a [routine](/routines/overview).</Note>
+## Tips for better results
+
+| Goal | Tip |
+| ---- | ---- |
+| Clean PRs | Use small, focused branches and clear titles. |
+| Fast reviews | Add context and tests before you request a review. |
+| Clear issues | Use labels and the same templates each time. |
+| Good security habits | Go through new alerts daily. |
+| Efficient workflows | Rerun only the failed jobs, not the whole run. |
+| Tidy branches | Delete merged branches regularly. |
+| Fewer notifications | Dismiss old notifications in bulk. |
+| Easy to trace work | Link related issues, PRs, discussions and releases. |
+
+## If GitHub doesn't work
+
+| Issue | Fix |
+| ----- | --- |
+| Repo is missing | Give Dume access to more repos, or check that you have access yourself. |
+| Permission denied | Reconnect and approve the required scopes. Your organization may need to approve it too. |
+| PR merge blocked | Look at the required checks and the branch protection rules. |
+| File update failed | Check that the branch exists and that the change is based on the latest commit. |
+| Workflow run not found | Check the workflow file path and the branch. |
+| Search finds nothing | Use broader keywords, or remove filters. |
+| Security alerts missing | Make sure security scanning is turned on in the repo. |
+| Notifications out of date | Refresh after you mark them read. |
+
+## Security and access
+
+- **Your password stays private.** You sign in on GitHub's own page (this is called OAuth). GitHub gives Dume a limited key, called a token.
+- **Access is limited.** You choose which organizations and repos Dume can use.
+- **Your code isn't kept.** Dume processes it temporarily and doesn't store it permanently.
+- **Dume asks before destructive actions,** such as delete, merge and cancel. Other actions that change something can ask for confirmation too.
+- **You can remove access at any time.** In GitHub, go to Settings → Applications.
+
+## Related pages
+
+- [Routines](/routines/overview): have Dume run a GitHub request on a schedule.
+- [Slack](/integrations/slack): post messages to your team's channels.
+- [All integrations](/integrations/overview): see the other tools you can connect. Dume can combine their data with GitHub in the same conversation.

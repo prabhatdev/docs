@@ -1,48 +1,51 @@
 ---
 title: "MCP Servers"
 sidebarTitle: "MCP Overview"
+description: "MCP is an open standard for connecting AI to other tools. See when to use an MCP server with Dume, what it can do and how you stay in control."
+"og:title": "MCP Servers in Dume: Connect Any Tool by URL"
 icon: "plug-circle-check"
 keywords: ['mcp', 'model context protocol', 'custom integration', 'API integration', 'extensibility', 'developer tools', 'custom connectors']
-description: "Connect any Model Context Protocol server to Dume by URL to reach a tool that isn't a native integration."
-"og:title": "MCP Servers - Extend Dume.ai with Custom Tools"
-"og:description": "Connect any MCP server by URL to extend Dume beyond its native integrations."
-"twitter:card": "summary"
-"twitter:title": "MCP Servers - Dume.ai"
-"twitter:description": "Extend Dume with custom tool integrations using the Model Context Protocol."
 ---
 
-## What is MCP?
+MCP (Model Context Protocol) is an open standard that lets Dume talk to outside tools and data. If a tool isn't in the [integrations list](/integrations/overview), you can connect it to Dume through its MCP server. An MCP server is a program that gives AI apps access to a tool.
 
-MCP (Model Context Protocol) is an open standard that lets Dume talk to external tools and data sources it doesn't natively integrate with. If a tool isn't in the [Integrations](/integrations/overview) list, connecting its MCP server closes the gap.
+## When to use an MCP server
 
-## When to use it
+An MCP server can help when:
 
-- The tool isn't a native Dume integration.
-- You need access to an internal or self-hosted system.
-- You want to combine an external API with your existing integrations in the same conversation.
+- The tool isn't one of Dume's built-in integrations.
+- You need to reach a system inside your company, or one you host yourself.
+- You want to combine an outside service with your existing integrations in the same conversation.
 
-## Connecting a server
+## Connect an MCP server
 
-Unlike the native integrations, there's no catalog to browse: you connect any MCP server by pasting its URL. See [MCP Server Setup](/integrations/mcp/setup) for the full walkthrough.
+You connect any MCP server by pasting its address (URL) into Dume. There's no list of servers to choose from inside Dume. See [how to add an MCP server](/integrations/mcp/setup) for each step.
+
+The address looks like one of these:
 
 ```
 http://localhost:8080
 https://mcp.example.com
 ```
 
-## What it enables
+## What Dume can do with an MCP server
 
-- Query data from the connected server (records, metrics, documents)
-- Run actions the server exposes
-- Combine MCP data with your native integrations in one reply
+- Look up data from the connected server, such as records, metrics or documents
+- Run the actions the server offers
+- Combine the server's data with your built-in integrations in one reply
 
 ## Safety and control
 
-| Aspect | Summary |
+| Aspect | What to know |
 | ------ | ------- |
-| Scope | Only the actions the server exposes are callable |
-| Access | Disconnect any time from [MCP Servers](https://app.dume.ai/mcp-servers) |
-| Writes | May prompt for confirmation, depending on the server |
-| Credentials | Handled by the MCP server itself, not stored by Dume |
+| Actions | Dume can only use the actions the server offers. |
+| Access | Disconnect at any time from [MCP Servers](https://app.dume.ai/mcp-servers). |
+| Changes to your data | Dume may ask you to confirm first, depending on the server. |
+| Sign-in details | You sign in on the server's own page. Dume never sees your password. |
 
-<Tip>Start with a read-only server before connecting one that can write.</Tip>
+<Tip>Start with a server that can only read data. Connect one that can make changes later.</Tip>
+
+## Related pages
+
+- [Add an MCP server](/integrations/mcp/setup): connect a server step by step.
+- [Connect your first tool](/getting-started/connect-your-first-tool): connect a built-in integration, such as Gmail or Slack.

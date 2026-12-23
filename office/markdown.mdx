@@ -1,30 +1,54 @@
 ---
 title: "Dume Markdown"
 sidebarTitle: "Markdown"
-description: "Write linked notes as plain files on your computer, with tables, diagrams, and math, and Dume's AI copilot built in."
+description: "Write notes in ordinary Markdown (.md) files without learning Markdown. Link notes together, add tables and diagrams, and let the AI copilot help."
+"og:title": "Dume Markdown: AI Notes You Can Link Together"
 icon: "markdown"
 keywords: ['Dume Markdown', 'markdown editor', 'AI notes', 'linked notes', 'wiki links', 'Obsidian', 'graph view', 'Cowork desktop']
 ---
 
 <Note>Part of [Dume Office](/office/overview), in Cowork desktop for macOS and Windows.</Note>
 
-Dume Markdown is for notes and plain-text documents. Each note is an ordinary `.md` file on your computer, so any other app that reads Markdown can open it too. You see formatted text while you write, and you don't need to know Markdown to use it.
+Dume Markdown is an editor for notes and plain-text documents in Cowork desktop. Markdown is a simple way to format text with symbols, but you don't need to know it. You see formatted text while you write.
+
+Each note is an ordinary `.md` file on your computer, so any other app that reads Markdown can open it too. An AI copilot is built in: it's the panel beside your note where you ask Dume to write or change something.
 
 <Frame caption="Meeting notes in Dume Markdown, with the copilot on the right">
   <img src="/images/office/markdown.png" alt="Notes with a checklist, a table and a diagram, and the copilot listing what is still open" />
 </Frame>
 
-## Opening a note
+## Open or create a note
 
-- **Describe it**: on the [Workspace page](/core-workspace/workspace), choose **Create**, set the file type to **Markdown**, and type what you want written.
-- **Start blank**: **New → Markdown** on the Workspace page.
-- **Open a file**: **Open file → Markdown** opens `.md`, `.markdown`, `.txt`, and `.json` files.
+- **Describe it:** On the [Workspace page](/core-workspace/workspace), choose **Create**, set the file type to **Markdown**, and type what you want written.
+- **Start blank:** On the Workspace page, choose **New → Markdown**.
+- **Open a file:** **Open file → Markdown** opens `.md`, `.markdown`, `.txt`, and `.json` files.
 
-## Writing
+## What you can ask the copilot
 
-Type `/` on an empty line to insert a heading, list, table, picture, formula, or diagram. Diagrams use Mermaid and formulas use LaTeX. Choose **Source** to see and edit the raw Markdown.
+The toolbar has shortcuts for common jobs:
 
-## Linking notes together
+- **AI Summarize** pulls out the key points.
+- **AI Polish** makes the writing clearer.
+- **AI Format** fixes headings, lists, and spacing without changing your words.
+- **AI Mind Map** turns the note into a mind map you can insert into the note or export.
+
+You can ask for anything else in the AI panel. You can also select a passage and use [Ask AI](/office/overview#ask-about-a-selection).
+
+```
+Turn these meeting notes into decisions and next steps
+Add a table comparing the three options
+Break these tasks into smaller steps
+```
+
+The copilot can also make a picture and add it, or change one that's already there. See [Create and edit pictures](/features/image_gen).
+
+## Write and format a note by hand
+
+Type `/` on an empty line to insert a heading, list, table, picture, formula, or diagram.
+
+Diagrams use Mermaid and formulas use LaTeX. These are common ways to write diagrams and math as text. Choose **Source** to see and edit the raw Markdown.
+
+## Link notes together
 
 Type `[[` and pick a note to link to it. If the note doesn't exist yet, you can create it from the same menu. Then use:
 
@@ -38,25 +62,11 @@ These links use the same `[[ ]]` format as Obsidian, so notes you wrote there wo
 Links, tags, and the graph cover one folder at a time. For a note saved in Dume's own folder, that's the whole Dume folder. For a note anywhere else, it's the folder the note is in. Keep related notes together, up to 2,000 per folder.
 </Info>
 
-## What the copilot can do
+## Export a note as Word, PDF or images
 
-The toolbar has shortcuts for common jobs:
+You can export a note as Word, PDF, or images. **Convert and Open in Docs** makes a Word copy and opens it in [Dume Docs](/office/docs).
 
-- **AI Summarize** pulls out the key points.
-- **AI Polish** makes the writing clearer.
-- **AI Format** fixes headings, lists, and spacing without changing your words.
-- **AI Mind Map** turns the note into a mind map you can insert into the note or export.
+## Related
 
-You can also ask for anything else in the AI panel, or select a passage and use [Ask AI](/office/overview#ask-about-a-selection):
-
-```
-Turn these meeting notes into decisions and next steps
-Add a table comparing the three options
-Break these tasks into smaller steps
-```
-
-The copilot can also make a picture and add it, or change one that's already there. See [Create and edit pictures](/features/image_gen).
-
-## Exporting
-
-Export a note as Word, PDF, or images. **Convert and Open in Docs** makes a Word copy and opens it in [Dume Docs](/office/docs).
+- [Dume HTML](/office/html) for web pages
+- [Dume Whiteboard](/office/whiteboard) for flowcharts and mind maps

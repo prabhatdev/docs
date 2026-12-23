@@ -1,16 +1,17 @@
 ---
 title: "App, Website and Mac Steps"
 sidebarTitle: "Apps and Websites"
-description: "Use your connected apps, Dume Office documents, websites and Mac apps in a workflow, with pictures of every setting."
+description: "Use your connected apps, Dume documents, websites and Mac apps in a workflow. See how to set up each step and when Dume asks for your OK."
+"og:title": "Use Gmail, Websites and Mac Apps in Dume Workflows"
 icon: "grid-2"
 keywords: ['Gmail automation', 'connected apps', 'MCP workflow', 'website automation', 'Mac app automation', 'browser step', 'workflow nodes']
 ---
 
-Pick the first one that can do the job. A connected app is faster and more reliable than a website, and a website more than a Mac app.
+These steps let a Dume workflow use your connected apps, Dume documents, websites and Mac apps. Pick the first one on this page that can do the job. A connected app is faster and more reliable than a website, and a website is faster and more reliable than a Mac app. For other steps, see [all workflow steps](/workflows/steps).
 
 ## Your connected apps
 
-Uses an app you've connected: Gmail, Google Calendar, Notion, Slack and other [integrations](/integrations/overview), or your own [MCP servers](/integrations/mcp/overview). To add one, choose **Connect an app**.
+Uses an app you've connected, such as Gmail, Google Calendar, Notion, Slack and other [integrations](/integrations/overview). It also works with your own [MCP servers](/integrations/mcp/overview), which are add-on connections to other tools. To add an app, choose **Connect an app**.
 
 <Frame caption="An email to each customer in a list. The address and name come from the spreadsheet">
   <img src="/images/workflows/steps/app-action.png" alt="Gmail Compose email with recipient, subject, message and Ask me before it runs turned on" />
@@ -28,7 +29,7 @@ Uses an app you've connected: Gmail, Google Calendar, Notion, Slack and other [i
   </Step>
 </Steps>
 
-**Later steps can use** what the app answers: **Result** is all of it as text. Insert it into an **Ask AI** step to pick out what you need.
+**Later steps can use** what the app answers: **Result** is all of it as text. Insert it into an [Ask AI](/workflows/ai-steps#ask-ai) step to pick out what you need.
 
 <Tip>
 For emails, look for an action that creates a draft if your app has one. Then you can still read it in your mailbox before it goes out.
@@ -42,15 +43,15 @@ Works with files in the [Dume Office](/office/overview) editors. Most of its act
   <img src="/images/workflows/steps/dume-documents.png" alt="Open office app with the Docs editor and an instruction for the copilot" />
 </Frame>
 
-**Open office app** is the most useful one. Choose the editor, and say under **Handoff instruction** what the copilot should do there. To open an existing file, insert its path under **More options**.
+**Open office app** is the most useful one. Choose the editor, and say under **Handoff instruction** what the copilot (the AI helper in the editor) should do there. To open an existing file, insert its path under **More options**.
 
 If you only want to create or read a file, use the [file steps](/workflows/file-steps). They're simpler and don't open a window.
 
 ## Use a website
 
-Choose **Websites** in the list. The AI uses a website the way you would: it looks around, clicks and fills in forms.
+The AI uses a website the way you would: it looks around, clicks and fills in forms. To add this step, choose **Websites** in the list.
 
-**Use it when** the website has no connection in Dume, or you need something only visible after signing in.
+**Use it when** the website has no connection in Dume, or you need something only visible after signing in. To get the text of one public page, [Read a web page](/workflows/web-and-image-steps#read-a-web-page) is enough.
 
 <Frame caption="Finds the prices on a website and describes each plan">
   <img src="/images/workflows/steps/website.png" alt="Use a website with a task, a website and the question before every click" />
@@ -72,9 +73,9 @@ Choose **Websites** in the list. The AI uses a website the way you would: it loo
 
 ## Use a Mac app
 
-Choose **Mac apps** in the list. The AI uses an app on your Mac with mouse and keyboard. This step works only on a Mac with Apple Silicon.
+The AI uses an app on your Mac with mouse and keyboard. To add this step, choose **Mac apps** in the list. It works only on a Mac with Apple Silicon (Apple's own chips).
 
-**Use it when** nothing else can do the job, because it's the slowest way and you can't use the Mac meanwhile.
+**Use it when** nothing else can do the job, because it's the slowest way and you can't use the Mac while it runs.
 
 <Frame caption="Creates a reminder in the Reminders app">
   <img src="/images/workflows/steps/mac-app.png" alt="Use a Mac app with Reminders as the only allowed app and a task" />

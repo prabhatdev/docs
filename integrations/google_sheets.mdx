@@ -1,89 +1,63 @@
 ---
-title: "Google Sheets Integration"
+title: "Connect Google Sheets to Dume"
 sidebarTitle: "Google Sheets"
+description: "Connect Google Sheets and ask Dume to find, describe, create and update spreadsheets in plain words. Setup steps, example requests and fixes."
+"og:title": "Connect Google Sheets to Dume: Update Sheets by Chat"
 icon: "table"
 keywords: ['Google Sheets', 'spreadsheet integration', 'spreadsheet commands', 'OAuth', 'automation']
-description: "Connect Google Sheets to create, analyze, and update spreadsheets from chat."
-"og:title": "Google Sheets Integration - Dume.ai"
-"og:description": "Connect Google Sheets to create, analyze, and update spreadsheets from chat."
-"twitter:card": "summary"
-"twitter:title": "Google Sheets Integration - Dume.ai"
-"twitter:description": "Connect Google Sheets and manage spreadsheets with Dume."
 ---
 
-## Overview
-Connect Google Sheets to find sheets, describe structure, create new sheets, and update content or metadata using natural language.
+Connect Google Sheets and you can ask Dume, in plain words, to find, create and update spreadsheets. Dume can also describe a sheet's tabs and columns.
 
-## 1. Connect (OAuth)
+## Connect Google Sheets
+
 <Steps>
-  <Step title="Open Integrations">Go to **Integrations**.</Step>
-  <Step title="Authenticate">Click **Connect Integration** on the Google Sheets card and sign into the correct Google account.</Step>
-  <Step title="Grant access">Allow the requested Sheets/Drive permissions.</Step>
-  <Step title="Test">Ask: "Find my recent Google Sheets."</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Sign in to Google">Click **Connect Integration** on the Google Sheets card and choose the right Google account.</Step>
+  <Step title="Allow access">Allow the Sheets and Drive permissions Dume asks for.</Step>
+  <Step title="Check that it works">Ask Dume: "Find my recent Google Sheets."</Step>
 </Steps>
 
-<Tip>Revoke anytime: Google Account → Security → Third-party access.</Tip>
+## What Dume can do in Google Sheets
 
-## 2. Supported actions
-- Find sheets by name or keyword (search/filter)
-- Describe a sheet (tabs, columns, basic stats)
-- Create a sheet (optionally with starter headers)
-- Update a sheet (add/rename sheet/tab, modify headers, append rows)
+- Find sheets by name or keyword
+- Describe a sheet: its tabs, columns and basic stats
+- Create a sheet, with column headers if you want
+- Update a sheet: add or rename a sheet or tab, change headers, or add rows at the end
 - Download a sheet's contents into the conversation
 
-## 3. Quick commands
+## Example requests
+
+Type requests like these in chat, in your own words.
+
+<Tabs>
+<Tab title="Find and describe">
 ```
 Find sheets about Q4 forecast
-Describe sheet "Sales Pipeline"
-Create a sheet: Team Capacity Plan (Headers: Name, Role, Hours)
-Add a row to "Team Capacity Plan": Alice, Designer, 30
-Rename sheet "Old Metrics" to "Legacy Metrics"
-```
-
-## 4. Common patterns
-<Tabs>
-<Tab title="Find & describe">
-```
 Find sheets with "budget"
-Describe sheet "Marketing Spend"
+Describe sheet "Sales Pipeline"
 ```
 </Tab>
 <Tab title="Create">
 ```
+Create a sheet: Team Capacity Plan (Headers: Name, Role, Hours)
 Create sheet: Product Launch Tracker (Headers: Task, Owner, Status, Due)
 ```
 </Tab>
 <Tab title="Update">
 ```
+Add a row to "Team Capacity Plan": Alice, Designer, 30
 Add row to Product Launch Tracker: Final QA, Sarah, In Progress, Friday
+Rename sheet "Old Metrics" to "Legacy Metrics"
 Rename tab 'Sheet1' to 'Raw Data'
 ```
 </Tab>
 </Tabs>
 
-## 5. Best practices
-| Goal | Tip |
-| ---- | ---- |
-| Faster search | Use clear sheet names and consistent prefixes |
-| Clean structure | Standardize headers; avoid merged cells |
-| Reliable updates | Reference the exact sheet name and tab if needed |
-| Append accuracy | List values in header order |
+### Build a new sheet from an existing one
 
-## 6. Troubleshooting
-| Issue | Fix |
-| ----- | --- |
-| Sheet not found | Use exact title or simplify keywords |
-| Permission denied | Reconnect and grant Drive/Sheets scopes |
-| Update failed | Confirm the tab exists; describe the sheet first |
-| Wrong sheet modified | Include the full sheet name in the command |
+Send these one after another in the same conversation:
 
-## 7. Security
-- OAuth tokens only, no passwords stored
-- Limited to the granted Sheets/Drive scope
-- Revocable anytime
-- Write operations may request confirmation
-
-## 8. Sample flow
 ```
 Find sheets with "targets"
 Describe sheet "2025 Targets"
@@ -91,6 +65,34 @@ Create sheet "2025 Hiring Plan" (Headers: Role, Start Date, Status)
 Add row: Backend Engineer, Feb 3, Approved
 ```
 
-<Note>Need advanced analysis? Ask Dume to combine data from Sheets with Calendar or another connected tool in the same conversation, or set it up as a [routine](/routines/overview).</Note>
+## Tips for better results
 
-<Tip>Want to edit a real local `.xlsx` file instead of one living in Drive? See [Dume Sheets](/office/sheets), part of [Dume Office](/office/overview) (Cowork desktop).</Tip>
+| Goal | Tip |
+| ---- | ---- |
+| Find sheets faster | Use clear sheet names that start the same way for related sheets. |
+| Keep sheets easy to read | Use the same headers across sheets, and avoid merged cells. |
+| Update the right sheet | Give the exact sheet name, and the tab if needed. |
+| Add rows correctly | List the values in the same order as the headers. |
+
+## If Google Sheets doesn't work
+
+| Issue | Fix |
+| ----- | --- |
+| Sheet not found | Use the exact title, or simpler keywords. |
+| Permission denied | Reconnect and allow the Drive and Sheets permissions. |
+| Update failed | Check that the tab exists. Ask Dume to describe the sheet first. |
+| Wrong sheet changed | Include the full sheet name in your request. |
+
+## Security and access
+
+- **Your password stays private.** You sign in on Google's own page (this is called OAuth). Google gives Dume a limited key, called a token, so Dume never stores your password.
+- **Access is limited.** It covers only the Sheets and Drive permissions you allow.
+- **Confirming changes:** Dume may ask you to confirm before it changes a sheet.
+- **You can remove access at any time.** Go to Google Account → Security → Third-party access.
+
+## Related pages
+
+- [Dume Sheets](/office/sheets): edit an `.xlsx` file on your computer, in [Dume Office](/office/overview) (Cowork desktop).
+- [Google Calendar](/integrations/google-calendar): combine Sheets with Calendar, or another connected tool, in one conversation.
+- [Routines](/routines/overview): run a request like this on a schedule.
+- [All integrations](/integrations/overview): see every app you can connect.

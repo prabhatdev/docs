@@ -1,30 +1,35 @@
 ---
 title: "Dume Sheets"
 sidebarTitle: "Sheets"
-description: "A native .xlsx spreadsheet editor in Cowork desktop with Dume's AI copilot built in."
+description: "Build and analyze Excel (.xlsx) spreadsheets with an AI copilot: ask questions, add formulas and charts, and clean up data in plain words."
+"og:title": "Dume Sheets: Edit Excel Files With AI"
 icon: "file-excel"
 keywords: ['Dume Sheets', 'AI spreadsheet editor', 'xlsx editor', 'Cowork desktop']
 ---
 
 <Note>Part of [Dume Office](/office/overview), in Cowork desktop for macOS and Windows.</Note>
 
-Dume Sheets is a native `.xlsx` spreadsheet editor in Cowork desktop. It opens and saves real Excel files on your machine, and Dume's AI copilot is built into the editor itself.
+Dume Sheets is a spreadsheet editor in Cowork desktop that opens and saves real Excel files (`.xlsx`) on your computer. An AI copilot is built in. It's the panel beside your spreadsheet where you ask Dume questions or tell it what to change.
 
 <Frame caption="A spreadsheet in Dume Sheets, with the copilot on the right">
   <img src="/images/office/sheets.png" alt="A hiring plan with a chart, and the copilot answering which role has the highest salary" />
 </Frame>
 
-## Opening a sheet
+## Open or create a spreadsheet
 
-- **Ask in chat**: "Build a spreadsheet to track Q4 hiring" opens Dume Sheets with a starting structure.
-- **New → Sheets** on the [Workspace page](/core-workspace/workspace) for a blank spreadsheet.
-- **Open an existing `.xlsx`** with **Open file** on the Workspace page; it launches in Dume Sheets already editable.
+- **Ask in chat:** "Build a spreadsheet to track Q4 hiring" opens Dume Sheets with a starting structure.
+- **Start blank:** On the [Workspace page](/core-workspace/workspace), choose **New → Sheets**.
+- **Open an existing `.xlsx`:** Choose **Open file** on the Workspace page. The spreadsheet opens in Dume Sheets, ready to edit.
 
-See [Dume Office](/office/overview) for all three entry points in detail.
+## What you can ask the copilot
 
-## What the copilot can do
+The copilot has your spreadsheet open, so it can do most of what you'd otherwise do by hand. For example, it can:
 
-Because the copilot has the spreadsheet open, it can do anything you'd otherwise do by hand: build out a new sheet from a description, clean up messy data, add or fix formulas, restructure columns, or explain what a sheet is doing before you rely on it. Point it at a specific tab or range rather than the whole workbook for a tighter result, or select the cells and choose [Ask AI](/office/overview#ask-about-a-selection).
+- build a new sheet from a description
+- clean up messy data
+- add or fix formulas
+- restructure columns
+- explain what a sheet is doing before you rely on it
 
 ```
 Build a spreadsheet to track Q4 hiring: Role, Owner, Status, Start date
@@ -34,9 +39,11 @@ Explain what this sheet is calculating
 Restructure this so each region has its own tab
 ```
 
+For a better result, name a specific tab or range instead of the whole workbook. You can also select the cells and choose [Ask AI](/office/overview#ask-about-a-selection).
+
 The copilot can also make a picture and add it, or change one that's already there. See [Create and edit pictures](/features/image_gen).
 
-## File types
+## File types you can open and save
 
 | File | What happens |
 |---|---|
@@ -46,8 +53,17 @@ The copilot can also make a picture and add it, or change one that's already the
 
 Some things don't carry over when a file is converted. For `.ods`, for example, borders and charts are left out. Check the copy before you rely on it.
 
-A new spreadsheet isn't written to your computer until you save it, and you choose where it goes.
+A new spreadsheet isn't written to your computer until you save it. You choose where it goes.
 
-## Google Sheets vs. Dume Sheets
+## Edit a Google Sheet
 
-Dume Sheets edits a local `.xlsx` file. If you instead want Dume to edit a spreadsheet that lives in Google Drive without ever downloading it, use the [Google Sheets integration](/integrations/google_sheets). To move a Google Sheet into Dume Sheets, download it, edit it locally, then push it back to Drive when you're done; see [Working with Google Drive files](/office/overview#working-with-google-drive-files).
+Dume Sheets edits an `.xlsx` file on your computer, not a spreadsheet in Google Drive. You have two choices:
+
+- **Keep it in Google Drive:** Use the [Google Sheets integration](/integrations/google_sheets). Dume edits the spreadsheet there, and you never download it.
+- **Edit it in Dume Sheets:** Download the spreadsheet, edit it on your computer, then push it back to Drive when you're done. See [Working with Google Drive files](/office/overview#working-with-google-drive-files).
+
+## Related
+
+- [Dume Docs](/office/docs) for Word documents
+- [Dume Slides](/office/slides) for PowerPoint presentations
+- [Dume PDF](/office/pdf) for PDF files

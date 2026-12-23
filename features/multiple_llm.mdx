@@ -1,25 +1,21 @@
 ---
-title: "Choosing a Model"
-description: "Every model Dume offers, which ones are free, and how model choice affects your credit usage."
+title: "Choose an AI Model"
 sidebarTitle: "Choosing a Model"
+description: "See which AI models Dume offers, which one is free, how to switch models in a chat, set a default, and how your choice changes what a message costs."
+"og:title": "Choose an AI Model in Dume: GPT, Kimi, Qwen and More"
 icon: "brain-circuit"
 keywords: ['AI model selection', 'model picker', 'Dume settings', 'AI models', 'Dume credits']
-"og:title": "Choosing a Model - Dume.ai"
-"og:description": "Every AI model Dume offers, and how model choice affects your credit usage."
-"twitter:card": "summary"
-"twitter:title": "Choosing a Model on Dume.ai"
-"twitter:description": "See every model Dume offers and switch per message or set a default."
 ---
 
-Dume doesn't lock you into a single model. Switch models per message from the composer, or set a default in your profile. The model you pick changes two things: how the response feels, and how many [credits](/account-settings/billing-and-plans) it costs.
+Dume lets you choose which AI model answers you. Switch models for any message in the message box, or set a default in your profile. Your choice changes how the response feels and how many [credits](/account-settings/billing-and-plans) it costs.
 
 <Frame caption="The model picker in the message box">
   <img src="/images/chat/model-picker.png" alt="The model picker open, with a search field and a list of Dume models" />
 </Frame>
 
-## Available models
+## Models you can choose
 
-The picker groups models into two lists:
+The model picker has two lists:
 
 <Tabs>
 <Tab title="OpenAI">
@@ -30,41 +26,41 @@ Kimi K3, DeepSeek V4 Pro, MiniMax M2.7, MiniMax M3, Qwen 3.5 397B A17B, Qwen 3.5
 </Tab>
 </Tabs>
 
-**Ternary Bonsai 27B is always free**, on every plan, no credit cost per message. It's the default model for free-plan accounts. Paid accounts default to **Kimi K3**.
+**Ternary Bonsai 27B is always free**, on every plan, with no credit cost per message. It's the default model on the Free plan. Paid accounts default to **Kimi K3**.
 
-Every other model is priced individually and costs credits per message based on actual usage (see below). Which of them you can select depends on your plan: anything outside your plan shows a lock icon in the picker.
+Every other model has its own price and costs credits based on what each message uses. Your plan decides which ones you can select. A model outside your plan shows a lock icon in the picker.
 
 <Info>
-Free plans have access to a smaller set of models. Anything locked unlocks by upgrading; see [Billing & plans](/account-settings/billing-and-plans).
+Free plans include a smaller set of models. To use a locked model, upgrade your plan. See [Billing & plans](/account-settings/billing-and-plans).
 </Info>
 
-## Models from your own provider keys
+## Set a default model
 
-In Cowork desktop you can also connect your own OpenAI, Anthropic, Google or other provider account under **Settings → AI providers**. Those models then appear in the picker too, and messages sent to them are billed by the provider instead of using Dume credits. See [Use your own API keys](/account-settings/ai-providers).
-
-<Frame caption="Models from your own provider, under Your API keys">
-  <img src="/images/settings/own-models.png" alt="The model picker with a Your API keys section listing two models" />
-</Frame>
-
-## Favorites and hidden models
-
-Once you have a few models you rely on, tidy the picker:
-
-- **Add to favorites** (the star) keeps a model at the top of the list.
-- **Hide from the list** removes one you never use. Choose **Show hidden models** to bring it back.
-
-In Cowork desktop, the same list appears in your chats and in [Dume Office](/office/overview).
-
-## How model choice affects credits
-
-Dume doesn't charge a flat fee per message. Every Dume model has its own credit cost, and you're billed for what a message actually uses: a short question to a lighter model costs a fraction of a credit, while a long, complex request to a premium model costs more. Ternary Bonsai 27B costs nothing at all, on any plan.
-
-Model names like "Mini" and "Codex" are a rough guide to what each is tuned for; if you're trying to conserve credits, default to a smaller model for routine questions and reach for a premium one when the task actually needs it. See the [Credit Cost Guide](/account-settings/credit-cost-guide) for approximate costs on common tasks.
-
-## Setting a default
-
-Go to **Settings → Profile → System Preferences** and set your **Default AI Model**. New sessions start with this model unless you change it in the composer.
+Go to **Settings → Profile → System Preferences** and set your **Default AI Model**. New sessions start with this model unless you change it in the message box.
 
 <Frame caption="Language and default model, at the bottom of the Profile tab">
   <img src="/images/settings/default-model.png" width="618" alt="System Preferences with a language list and a Default AI Model list" />
+</Frame>
+
+## How your model choice affects credits
+
+There's no flat fee per message. Every Dume model has its own credit cost, and you're billed for what a message actually uses. A short question to a lighter model costs very little. A long, complex request to a premium model costs more. Ternary Bonsai 27B costs nothing, on any plan.
+
+To save credits, use a smaller model for routine questions, and a premium one when the task needs it. Names like "Mini" and "Codex" are a rough guide to what each model is tuned for. See the [Credit Cost Guide](/account-settings/credit-cost-guide) for approximate costs of common tasks.
+
+## Favorite or hide models
+
+You can shorten the list in the picker:
+
+- **Add to favorites** (the star) keeps a model at the top of the list.
+- **Hide from the list** removes a model you never use. Choose **Show hidden models** to bring it back.
+
+In Cowork desktop, the same list appears in your chats and in [Dume Office](/office/overview).
+
+## Use models from your own AI provider
+
+In Cowork desktop, you can connect your own OpenAI, Anthropic, Google, or other provider account under **Settings → AI providers**. Those models then appear in the picker too. The provider bills you for messages sent to them, and they don't use Dume credits. See [Use your own API keys](/account-settings/ai-providers).
+
+<Frame caption="Models from your own provider, under Your API keys">
+  <img src="/images/settings/own-models.png" alt="The model picker with a Your API keys section listing two models" />
 </Frame>

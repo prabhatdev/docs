@@ -1,111 +1,84 @@
 ---
-title: "Google Calendar Integration"
+title: "Connect Google Calendar to Dume"
 sidebarTitle: "Google Calendar"
+description: "Connect Google Calendar and ask Dume to show, create, move and delete events in plain words. Setup steps, example requests and fixes."
+"og:title": "Connect Google Calendar to Dume: Plan by Chat"
 icon: "calendar"
 keywords: ['Google Calendar', 'calendar integration', 'calendar events', 'OAuth', 'automation']
-description: "Connect Google Calendar and manage events, meetings, and schedules from chat."
-"og:title": "Google Calendar Integration - Dume.ai"
-"og:description": "Connect Google Calendar to create, update, and manage events from chat."
-"twitter:card": "summary"
-"twitter:title": "Google Calendar Integration - Dume.ai"
-"twitter:description": "Connect Google Calendar and manage events with Dume."
 ---
 
-## Overview
-Connect Google Calendar to list, search, create, update, delete, and describe events, and manage calendars and settings from chat.
+Connect Google Calendar and you can ask Dume to find, create, change and delete events from chat. Dume can also manage your calendars and their settings.
 
-## 1. Connect (OAuth)
+## Connect Google Calendar
+
 <Steps>
-  <Step title="Open Integrations">Go to **Integrations**.</Step>
-  <Step title="Authenticate">Click **Connect Integration** on the Google Calendar card and choose the right Google account.</Step>
-  <Step title="Grant access">Allow the requested calendar permissions.</Step>
-  <Step title="Test">Ask: "What's on my calendar today?"</Step>
+  <Step title="Open Integrations">In the sidebar, under **Tools**, click **Integrations**.</Step>
+  <Step title="Sign in to Google">Click **Connect Integration** on the Google Calendar card and choose the right Google account.</Step>
+  <Step title="Allow access">Allow the calendar permissions Dume asks for.</Step>
+  <Step title="Check that it works">Ask Dume: "What's on my calendar today?"</Step>
 </Steps>
 
-<Tip>Revoke anytime: Google Account → Security → Third-party access.</Tip>
+## What Dume can do in Google Calendar
 
-## 2. Supported actions
-- List events in a time window
+**Events**
+
+- List events in a period of time
 - Search events by keyword
-- Describe an event (details and attendees)
-- Create a new event
-- Update an existing event (time, attendees, title)
+- Describe an event, including its details and attendees
+- Create an event
+- Change an event's time, attendees or title
 - Delete an event
+
+**Calendars and settings**
+
 - List your calendars
-- Create a calendar
-- Delete a calendar
-- View calendar settings (timezone, reminders)
-- Update calendar settings
+- Create or delete a calendar
+- Show calendar settings, such as time zone and reminders
+- Change calendar settings
 
-## 3. Quick commands
-```
-What's on my calendar today?
-Show meetings tomorrow afternoon
-Create an event: Design Review tomorrow 2-3 PM with Sarah and Mike
-Move my 11 AM meeting to 1 PM
-Delete the 'Old Weekly Sync' event
-Search events about quarterly planning
-Describe the next board meeting
-List my calendars
-Create a calendar: Product Roadmap
-Update my default reminder settings
-```
+## Example requests
 
-## 4. Common patterns
+Type requests like these in chat, in your own words.
+
 <Tabs>
-<Tab title="View & search">
+<Tab title="View and search">
 ```
+Show meetings tomorrow afternoon
 List events this week
 Search events with "investor" next month
+Search events about quarterly planning
 Describe my first meeting tomorrow
 ```
 </Tab>
-<Tab title="Create & modify">
+<Tab title="Create and change">
 ```
+Create an event: Design Review tomorrow 2-3 PM with Sarah and Mike
 Schedule 30m sync with Alex Friday 10 AM
-Reschedule design review to 3 PM
+Move my 11 AM meeting to 1 PM
 Add Sarah to the strategy meeting
 ```
 </Tab>
-<Tab title="Delete & clean up">
+<Tab title="Delete">
 ```
+Delete the 'Old Weekly Sync' event
 Remove cancelled planning session
 Delete all past draft events named Test
 ```
 </Tab>
-<Tab title="Calendars & settings">
+<Tab title="Calendars and settings">
 ```
 List my calendars
-Create calendar: Team Operations
+Create a calendar: Product Roadmap
+Update my default reminder settings
 Update default event duration to 45 minutes
 ```
 </Tab>
 </Tabs>
 
-## 5. Best practices
-| Goal | Tip |
-| ---- | ---- |
-| Precise scheduling | Include date, start/end time, attendees |
-| Faster updates | Refer to event by clear title and day |
-| Avoid conflicts | Ask: "Find a 1h slot tomorrow afternoon" |
-| Clean calendar | Periodically: "List events older than last week named Draft" |
+### Plan a meeting step by step
 
-## 6. Troubleshooting
-| Issue | Fix |
-| ----- | --- |
-| No events returned | Specify a timeframe: "this week" or "today" |
-| Wrong account | Reconnect with the correct Google account |
-| Time zone off | Ask: "What is my calendar time zone?" then update settings |
-| Event not found | Use the exact title and date, or try the search command |
-| Permission error | Reconnect and approve all calendar scopes |
+Send these one after another in the same conversation:
 
-## 7. Security
-- OAuth tokens only, no password storage
-- Scoped access (events and selected calendars)
-- Revocable anytime in Google security settings
-- Modification actions can request confirmation
-
-## 8. Sample multi-step flow
 ```
 What's on my calendar tomorrow?
 Find a 45m slot with Sarah and Mike next week
@@ -113,4 +86,35 @@ Schedule strategy sync in that slot
 Add agenda: roadmap review + risks
 ```
 
-<Note>Need Outlook or Microsoft 365 calendar instead? See [Microsoft 365](/integrations/microsoft_365).</Note>
+## Tips for better results
+
+| Goal | Tip |
+| ---- | ---- |
+| Schedule at the right time | Include the date, start and end time, and attendees. |
+| Change events faster | Give the event's exact title and day. |
+| Avoid conflicts | Ask: "Find a 1h slot tomorrow afternoon" |
+| Keep your calendar tidy | From time to time, ask: "List events older than last week named Draft" |
+
+## If Google Calendar doesn't work
+
+| Issue | Fix |
+| ----- | --- |
+| No events returned | Say which period you mean, such as "this week" or "today". |
+| Wrong account | Reconnect with the correct Google account. |
+| Wrong time zone | Ask: "What is my calendar time zone?" Then ask Dume to update the setting. |
+| Event not found | Use the exact title and date, or ask Dume to search for it. |
+| Permission error | Reconnect and approve all the calendar permissions. |
+
+## Security and access
+
+- **Your password stays private.** You sign in on Google's own page (this is called OAuth). Google gives Dume a limited key, called a token, so Dume never stores your password.
+- **Access is limited.** It covers your events and the calendars you selected.
+- **Confirming changes:** Dume can ask you to confirm before it changes something.
+- **You can remove access at any time.** Go to Google Account → Security → Third-party access.
+
+## Related pages
+
+- [Gmail](/integrations/gmail): read, write and organize email from chat.
+- [Microsoft 365](/integrations/microsoft_365): use an Outlook or Microsoft 365 calendar instead.
+- [Routines](/routines/overview): have Dume run a task on a schedule.
+- [All integrations](/integrations/overview): see every app you can connect.

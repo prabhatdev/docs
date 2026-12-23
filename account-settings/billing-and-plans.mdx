@@ -1,18 +1,19 @@
 ---
-title: "Billing and Plans"
+title: "Plans, Prices, and Billing"
 sidebarTitle: "Billing & Plans"
-description: "What Free, Go, Pro, and Max include: credits, calling minutes, integrations, and model access. Manage billing from Settings."
+description: "Compare Dume's Free, Go, Pro and Max plans by price, monthly credits, calling minutes and models, and see what happens when credits run out."
+"og:title": "Dume Pricing: Free, Go, Pro and Max Plans Compared"
 icon: "credit-card"
 keywords: ['Dume pricing', 'Dume plans', 'billing', 'upgrade', 'Dume credits']
 ---
 
-Dume runs on a credit system. Every AI response costs some number of credits, based on the model you used and how much it had to process; sending an email or a WhatsApp message doesn't cost extra on top of that. Your plan sets your monthly credit allowance, along with limits on integrations, MCP servers, calling minutes, and which models you can use.
+Dume has Free, Go, Pro, Max, and Enterprise plans. Your plan sets how many credits you get each month, and credits pay for Dume's AI responses. It also sets your limits on integrations, MCP servers (connections to extra tools), calling minutes, and AI models.
 
 <Frame caption="Your plan and the credits you have left">
   <img src="/images/settings/billing.png" alt="The Billing tab showing the Pro plan, 3,160 of 5,000 credits left and the next refill date" />
 </Frame>
 
-## Plans
+## Compare plans and prices
 
 | Plan | Price | Credits / month | Calling minutes / month | Integrations | Models |
 |---|---|---|---|---|---|
@@ -22,25 +23,29 @@ Dume runs on a credit system. Every AI response costs some number of credits, ba
 | **Max** | $40/mo ($396/yr) | 12,000 | Unlimited | All integrations, unlimited MCP servers | All models |
 | **Enterprise** | Custom | Custom | Custom | Custom | Custom |
 
+Plans also differ in these ways:
+
+- **Go:** one-way messaging over WhatsApp and email. Dume can message you, but two-way conversation there needs Pro or higher.
+- **Pro:** adds two-way messaging and custom instructions.
+- **Max:** includes unlimited AI phone calling minutes and access to every model Dume offers. That includes the newest models as they ship.
+- **Enterprise:** for custom deployments. Contact sales, because you can't sign up for it yourself.
+
+## How credits work
+
+Every AI response costs credits, except from the free model Ternary Bonsai 27B. The number depends on the model you used and how much it had to process. Sending an email or a WhatsApp message doesn't cost extra on top of that.
+
 <Info>
-See the [Credit Cost Guide](/account-settings/credit-cost-guide) for approximately how many credits common tasks cost by model, and [Choosing a model](/features/multiple_llm) for the full model list.
+See the [Credit Cost Guide](/account-settings/credit-cost-guide) for roughly how many credits common tasks cost. See [Choosing a model](/features/multiple_llm) for the full model list.
 </Info>
 
-A few other differences between plans, beyond the table above:
+## Use your own API keys
 
-- **Go** limits you to inbound messaging only over WhatsApp and email (Dume can message you, but two-way conversation over those channels needs Pro or higher).
-- **Pro** adds two-way messaging and custom instructions.
-- **Max** includes unlimited AI phone calling minutes and access to every model Dume offers, including the newest ones as they ship.
-- **Enterprise** is for custom deployments; contact sales rather than self-serve signup.
-
-## Using your own API keys
-
-On any plan, including Free, you can connect your own AI provider account in [Cowork desktop](/product/dume-cowork). Those models are billed by your provider and don't use Dume credits. See [Use your own API keys](/account-settings/ai-providers).
+On any plan, including Free, you can connect your own AI provider account in [Cowork desktop](/product/dume-cowork). You do this with an API key, a private code from the provider. The provider bills you for those models, and they don't use Dume credits. See [Use your own API keys](/account-settings/ai-providers).
 
 ## What happens when you run out of credits
 
-Chat sessions and routines stop running once your credits are used up for the month. A scheduled routine simply fails to execute rather than running you into a negative balance; you'll see it pick back up once your credits reset or you upgrade.
+Chat sessions and [routines](/routines/overview) stop running once you've used up your credits for the month. A scheduled routine doesn't run, so your balance never goes negative. It starts running again when your credits reset or you upgrade.
 
-## Managing billing
+## Change your plan, payment method, or see invoices
 
-Manage your plan, payment method, and invoices from **Settings → Billing**.
+Go to **Settings → Billing**. You can manage your plan, payment method, and invoices there.
