@@ -8,7 +8,9 @@ keywords: ['routines', 'scheduled tasks', 'automation', 'Dume', 'recurring tasks
 
 A routine is an instruction paired with a schedule: "Send me a morning briefing every weekday at 8am," "Check my inbox for anything urgent every hour." Once it's set up, Dume runs it on its own and the result lands in [History](/core-workspace/history) like any other session.
 
-{/* TODO: Phase 3 screenshot — Routines list with an active routine card */}
+<Frame caption="The Routines page">
+  <img src="/images/routines/list.png" alt="Three routines with their status, instruction and next run" />
+</Frame>
 
 ## Creating one
 
@@ -18,9 +20,11 @@ From **Routines**, click **New Routine** and fill in:
 - **Instruction** — what Dume should do each time it runs, in plain language
 - **Model** — which model handles it (see [Choosing a model](/features/multiple_llm)). Routines use Dume's models, not [your own API keys](/account-settings/ai-providers)
 - **Schedule** — see [Scheduling & templates](/routines/scheduling-and-templates)
-- **Run type** — local (Cowork desktop only) or cloud; see [Local vs. cloud routines](/routines/local-vs-cloud)
+- **Local** or **Remote** — where it runs: on your computer (Cowork desktop only) or in the cloud; see [Local vs. cloud routines](/routines/local-vs-cloud)
 
-{/* TODO: Phase 3 screenshot — New Routine dialog */}
+<Frame caption="A new routine">
+  <img src="/images/routines/new.png" width="448" alt="The New Routine window with a name, an instruction, a model and a weekly schedule" />
+</Frame>
 
 Rather not start from a blank instruction? Click **Templates** for a set of pre-built routines you can customize before saving; see the full list in [Scheduling & templates](/routines/scheduling-and-templates).
 

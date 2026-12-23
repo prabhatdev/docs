@@ -13,14 +13,18 @@ description: "Connect a Model Context Protocol server to Dume by pasting its URL
 
 <Steps>
   <Step title="Open MCP Servers">
-    Go to **MCP Servers** in the sidebar.
+    Go to **MCP servers** in the sidebar, under **Tools**.
 
-    {/* TODO: Phase 3 screenshot — MCP Servers page, empty state */}
+    <Frame caption="The MCP servers page before anything is connected">
+      <img src="/images/integrations/mcp-empty.png" alt="The MCP servers page with an empty list" />
+    </Frame>
   </Step>
   <Step title="Enter the server URL">
     Paste the server's URL into **Connect New Server** (for example, `http://localhost:8080` or `https://mcp.example.com`) and click **Add Server**.
 
-    {/* TODO: Phase 3 screenshot — Connect New Server form filled in */}
+    <Frame caption="The address filled in, ready to add">
+      <img src="/images/integrations/mcp-form.png" alt="The Connect New Server box with a server address and the Add Server button" />
+    </Frame>
   </Step>
   <Step title="Authorize if the server requires it">
     If the server needs authentication, Dume starts an OAuth flow for it automatically. Servers that don't require auth connect right away.
@@ -28,7 +32,9 @@ description: "Connect a Model Context Protocol server to Dume by pasting its URL
   <Step title="Confirm it's connected">
     The server shows as **Connected** in your list. If something's wrong, it shows as **Needs Auth**, **Error**, or **Disconnected** instead, with the reason.
 
-    {/* TODO: Phase 3 screenshot — a connected server in the list */}
+    <Frame caption="A connected server">
+      <img src="/images/integrations/mcp-connected.png" alt="A server named acme marked Connected" />
+    </Frame>
   </Step>
   <Step title="Use it in chat">
     Once connected, Dume can call the server's tools automatically when a request needs them, alongside your native integrations.
