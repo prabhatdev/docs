@@ -88,13 +88,38 @@ Send this report to my phone
 WhatsApp me when it's done
 ```
 
-This only reaches your own linked phones. Dume can't write to anyone else.
+This only reaches your own linked phones. To write to other people, [connect your own WhatsApp Business number](#write-to-other-people-from-your-own-number).
 
 Dume also writes first when a task you started at the computer has a question or has ended, and with the results of routines and workflows. It does so only while you're away from the computer, not between 22:00 and 8:00, and at most five times a day. Choose what you want under **Settings → Connectors → When Dume writes first**.
 
 To keep a single one quiet, choose **Don't send results to my phone** for that routine on the **Routines** page, or in the workflow's menu.
 
 If you haven't written to Dume on WhatsApp for a day, WhatsApp only lets it send a short notice. Answer it, and you get the rest.
+
+## Use your own Telegram bot
+
+You can use a bot of your own in place of Dume's. Messages then go straight between Telegram and your computer, without Dume's server.
+
+In Telegram, write to **@BotFather**, send `/newbot`, and copy the token it gives you. Paste it under **Settings → Connectors → Your own Telegram bot**, then scan the code. Only you can give Dume tasks through the bot. Use a new bot: Dume doesn't take one that another service already uses.
+
+## Write to other people from your own number
+
+Dume's own number only writes to you. If you have a number on the WhatsApp Business Platform, Dume can write to other people from it when you ask:
+
+```
+Tell Lena on WhatsApp that her order is ready
+Send the price list to Tom and Maria on WhatsApp
+```
+
+Link your own phone first. Then open **Settings → Connectors → Your own WhatsApp business number** and follow the steps there. You need the phone number ID, the WhatsApp Business account ID, an access token and the app secret from Meta. The token and the secret stay on your computer.
+
+**Before anything is sent,** Dume shows you each recipient with their number and where it got it, the exact text, and any files. If two people fit the name, it asks which one you mean. A yes counts only for that message to those people.
+
+**To skip the question for someone,** turn on **Send without asking** next to their name. Dume still asks when you send files, when there are several people, when it read the number on a page or in a document, or when it isn't sure that the message fits what you asked for. **Sent to other people** lists what went out.
+
+**When someone writes to that number,** Dume tells you on your own phone, and you can tap a button to have an answer drafted. It doesn't answer by itself, and never takes what others write as a task. Someone who asks for no more messages doesn't get any, unless they write again.
+
+If a person hasn't written to you in the last 24 hours, WhatsApp only allows message templates that Meta has approved for your number. Dume tells you before it asks for your OK. Meta charges you for messages from your number.
 
 ## Set reminders
 
@@ -120,7 +145,7 @@ If your computer is off, Dume tells you and starts when it's back. If your messa
 
 ## What happens to your messages
 
-Your messages pass through WhatsApp or Telegram and Dume's server on the way to your computer. The server keeps them encrypted, and deletes them once your computer has them, or after a day. The work itself happens on your computer.
+Your messages pass through WhatsApp or Telegram and Dume's server on the way to your computer. The server keeps them encrypted, and deletes them once your computer has them, or after a day. What other people write to your own business number is kept for up to 7 days while your computer is off. The work itself happens on your computer.
 
 If you lose your phone, open **Settings → Connectors** on your computer and click **Remove** next to it. From then on, Dume no longer acts on its messages.
 
