@@ -1,76 +1,132 @@
 ---
 title: "Use Dume on WhatsApp"
 sidebarTitle: "WhatsApp"
-description: "Link your WhatsApp account to Dume and message your assistant from your phone. Setup with a QR code, what you can ask, and answers to common questions."
-"og:title": "Dume on WhatsApp: Message Your AI Assistant"
+description: "Give Dume tasks on your computer from WhatsApp. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone."
+"og:title": "Dume on WhatsApp: Your Computer's Assistant on Your Phone"
 icon: "whatsapp"
-keywords: ['WhatsApp AI assistant', 'WhatsApp bot', 'messaging assistant', 'mobile AI assistant', 'WhatsApp automation', 'chat assistant']
+keywords: ['WhatsApp AI assistant', 'remote control', 'mobile AI assistant', 'control computer from phone', 'WhatsApp automation', 'send files to phone']
 ---
 
-You can message Dume on WhatsApp when you're not at your desk. Link your account once, and you talk to the same assistant you use in the app.
+Write to Dume on WhatsApp, and it works on your computer. It uses the same files, apps and websites as when you sit in front of it, and sends the result back to your phone.
 
-<Frame caption="A linked WhatsApp account in Settings, Connectors">
-  <img src="/images/settings/whatsapp.png" width="618" alt="The WhatsApp card saying Ready to receive tasks, with a switch and a Forget Account button" />
-</Frame>
+You need [Cowork desktop](/product/dume-cowork), open and signed in. There's nothing to install on your phone except WhatsApp.
 
-## Link your WhatsApp account
+## Link your phone
 
 <Steps>
-  <Step title="Open Connectors">
-    Go to **Settings → Connectors** and find **WhatsApp Connection**.
+  <Step title="Show the code">
+    In the desktop app, open **Settings → Connectors** and click **Link a phone**. The introduction you see the first time you open the app offers the same step.
   </Step>
-  <Step title="Scan the code">
-    Click **Connect**. You get a QR code to scan, or a `wa.me` link you can open on your phone.
+  <Step title="Scan it and send the message">
+    Point your phone's camera at the code. WhatsApp opens with a message already written. Send it as it is.
   </Step>
-  <Step title="Send a message">
-    Send a message to the Dume WhatsApp number to finish linking. The card then shows **Ready to receive tasks**.
+  <Step title="Confirm your number">
+    The desktop app shows the number and asks **Is this you?** Click **Yes, link this phone** only if it's yours. The phone can then give Dume tasks on this computer.
   </Step>
 </Steps>
 
-<Tip>
-The switch on the WhatsApp card is for remote control. Leave it off if you want only notifications in WhatsApp. Your messages then don't trigger actions.
-</Tip>
+The code works once, for five minutes. Dume then sends you a short welcome with examples.
 
-## What you can ask on WhatsApp
+You can link more than one phone. Only one computer answers at a time: if you link a phone on another computer, your phones move there.
 
-You can ask for most things you'd ask in the app:
+## Give Dume a task
 
-- check your calendar
-- get a summary of your inbox
-- have Dume research something
-- check on a [routine](/routines/overview)
-- do something in your Chrome at home or at work, with [Dume for Chrome](/chrome/using-dume-for-chrome#ask-from-your-phone)
+Write what you want, the way you'd write to a person:
 
-Some things need the [web app](/product/web-app) or [Cowork desktop](/product/dume-cowork), mainly managing your account and integrations. What you can send also depends on your plan. See [Plans, prices and billing](/account-settings/billing-and-plans).
+```
+Find last month's invoice in my Downloads and send it to me
+Summarize the newest PDF on my desktop
+What's on my calendar tomorrow?
+```
 
-## Disconnect WhatsApp
+- **Photos, documents and voice messages** work too. Dume tells you what it understood from a voice message.
+- **Results** come as a message. Long answers come as a PDF, and files are sent to you. Files that could hold passwords or keys stay on your computer.
+- **To add something,** write again. To go back to an older task, reply to one of its messages.
+- **Each task is a normal chat** in the desktop app, marked with a phone. Open it there to carry on.
 
-Go to **Settings → Connectors** and click **Forget Account** on the WhatsApp card. You can connect again at any time by scanning a new code.
+These words do something special:
+
+| Write | What happens |
+|---|---|
+| **Status** | Dume says what it's working on |
+| **Stop** | Ends the current task |
+| **Stop all** | Ends everything and turns remote control off. You can turn it on again only on your computer |
+| **New** | Your next message starts a new task |
+| **Mute** | Dume no longer writes first about things like the last one |
+| **Help** | Shows these words |
+
+## Answer Dume's questions
+
+When Dume needs your OK, it asks on WhatsApp and shows exactly what it wants to do. Press **Allow once** or **Don't allow**. No answer for a day counts as a no.
+
+Some things you can only allow at the computer, such as deleting something for good or changing security settings. Dume doesn't take a yes from a voice message, because it could mishear you.
+
+### Sign-ins and codes
+
+Never send Dume a password or a code. When a website wants one, Dume tells you which site it is, keeps the tab open in Chrome on your computer, and goes on with what works without it. Sign in when you're back, then write to Dume.
+
+If Chrome is closed and the task needs it, Dume asks whether to open it. This works once you've [set up Dume for Chrome](/chrome/setup).
+
+## Get things on your phone while you work
+
+In any chat in the desktop app, ask Dume to send you something:
+
+```
+Send this report to my phone
+WhatsApp me when it's done
+```
+
+This only reaches your own linked phones. Dume can't write to anyone else.
+
+Dume also writes first when a task you started at the computer has a question or has ended, and with the results of routines and workflows. It does so only while you're away from the computer, not between 22:00 and 8:00, and at most five times a day. Choose what you want under **Settings → Connectors → When Dume writes first**.
+
+If you haven't written to Dume for a day, WhatsApp only lets it send a short notice. Answer it, and you get the rest.
+
+## Keep your computer reachable
+
+Your computer has to be on and awake, with Dume running. You can close Dume's window, but don't quit Dume. Two switches under **Settings → Connectors** help:
+
+- **Start Dume when I log in**
+- **Keep this computer awake while it is plugged in**
+
+A closed laptop on battery goes to sleep and can't be reached. Some do so when plugged in too, so leave the lid open to be sure.
+
+If your computer is off, Dume tells you and starts when it's back. If your message is more than an hour old by then, Dume asks first whether you still want it. After a day, the message is deleted and Dume lets you know.
+
+## What happens to your messages
+
+Your messages pass through WhatsApp and Dume's server on the way to your computer. The server keeps them encrypted, and deletes them once your computer has them, or after a day. The work itself happens on your computer.
+
+If you lose your phone, open **Settings → Connectors** on your computer and click **Remove** next to it. From then on, Dume no longer acts on its messages.
 
 ## Common questions about Dume on WhatsApp
 
 <AccordionGroup>
-  <Accordion title="I didn't get a response after scanning the code">
-    Check that you sent a message to the Dume number after scanning. Scanning alone doesn't finish the link. You can see your connection status under **Settings → Connectors**.
+  <Accordion title="Nothing happens after I scan the code">
+    Scanning alone isn't enough: send the message that WhatsApp shows, then confirm your number in the desktop app. If more than five minutes have passed, click **Show a new code**.
   </Accordion>
 
-  <Accordion title="Can I connect more than one WhatsApp number?">
-    No. You can link one WhatsApp number per Dume account. To switch, forget the current connection and link the new number.
+  <Accordion title="Dume says my computer is offline">
+    Check that the computer is on and awake, that Dume is running, and that it has internet. **Settings → Connectors** shows whether it's connected.
+  </Accordion>
+
+  <Accordion title="It says my number is linked to another Dume account">
+    A number belongs to one Dume account. Remove it in that account first, then link it again.
   </Accordion>
 
   <Accordion title="Does this work with WhatsApp Business?">
-    Yes. You can link both regular WhatsApp and WhatsApp Business accounts.
+    Yes. You can link a number from WhatsApp or from the WhatsApp Business app.
   </Accordion>
 </AccordionGroup>
 
 ## Next steps
 
 <CardGroup cols={2}>
-  <Card title="Web app" icon="browser" href="/product/web-app">
-    Use Dume in any browser.
+  <Card title="Dume for Chrome" icon="chrome" href="/chrome/overview">
+    Let Dume use the websites you're signed in to.
   </Card>
 
-  <Card title="Connect integrations" icon="plug" href="/integrations/overview">
-    See the full list of integrations and what you can do with each one.
+  <Card title="Phone calls" icon="phone" href="/interfaces/phone">
+    Call Dume, or have it call you.
   </Card>
 </CardGroup>

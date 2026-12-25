@@ -89,7 +89,7 @@
 - [Add an MCP Server](https://docs.dume.ai/integrations/mcp/setup): Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in five steps.
 
 ## Channels
-- [Use Dume on WhatsApp](https://docs.dume.ai/interfaces/whatsapp): Link your WhatsApp account to Dume and message your assistant from your phone. Setup with a QR code, what you can ask, and answers to common questions.
+- [Use Dume on WhatsApp](https://docs.dume.ai/interfaces/whatsapp): Give Dume tasks on your computer from WhatsApp. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone.
 - [Phone Calls With Dume](https://docs.dume.ai/interfaces/phone): Call Dume from any phone, or let Dume call you when a task is done. See the number, supported countries, credit costs and how to set it up.
 
 ## Account & Settings
