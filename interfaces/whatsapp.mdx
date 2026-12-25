@@ -1,27 +1,27 @@
 ---
-title: "Use Dume on WhatsApp"
-sidebarTitle: "WhatsApp"
-description: "Give Dume tasks on your computer from WhatsApp. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone."
-"og:title": "Dume on WhatsApp: Your Computer's Assistant on Your Phone"
+title: "Use Dume on WhatsApp and Telegram"
+sidebarTitle: "WhatsApp and Telegram"
+description: "Give Dume tasks on your computer from WhatsApp or Telegram. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone."
+"og:title": "Dume on WhatsApp and Telegram: Your Computer's Assistant on Your Phone"
 icon: "whatsapp"
-keywords: ['WhatsApp AI assistant', 'remote control', 'mobile AI assistant', 'control computer from phone', 'WhatsApp automation', 'send files to phone']
+keywords: ['WhatsApp AI assistant', 'Telegram AI assistant', 'remote control', 'mobile AI assistant', 'control computer from phone', 'WhatsApp automation', 'send files to phone']
 ---
 
-Write to Dume on WhatsApp, and it works on your computer. It uses the same files, apps and websites as when you sit in front of it, and sends the result back to your phone.
+Write to Dume on WhatsApp or Telegram, and it works on your computer. It uses the same files, apps and websites as when you sit in front of it, and sends the result back to your phone.
 
-You need [Cowork desktop](/product/dume-cowork), open and signed in. There's nothing to install on your phone except WhatsApp. It works on every plan, including Free.
+You need [Cowork desktop](/product/dume-cowork), open and signed in. There's nothing to install on your phone except WhatsApp or Telegram. It works on every plan, including Free.
 
 ## Link your phone
 
 <Steps>
   <Step title="Show the code">
-    In the desktop app, open **Settings → Connectors** and click **Link a phone**. The introduction you see the first time you open the app offers the same step.
+    In the desktop app, open **Settings → Connectors** and click **Link a phone**. If the app offers both WhatsApp and Telegram, choose one. The introduction you see the first time you open the app offers the same step.
   </Step>
   <Step title="Scan it and send the message">
-    Point your phone's camera at the code. WhatsApp opens with a message already written. Send it as it is.
+    Point your phone's camera at the code. WhatsApp opens with a message already written. Send it as it is. In Telegram, tap **Start**.
   </Step>
-  <Step title="Confirm your number">
-    The desktop app shows the number and asks **Is this you?** Click **Yes, link this phone** only if it's yours. The phone can then give Dume tasks on this computer.
+  <Step title="Confirm that it's you">
+    The desktop app shows your number, or your Telegram name, and asks **Is this you?** Click **Yes, link this phone** only if it's yours. The phone can then give Dume tasks on this computer.
   </Step>
 </Steps>
 
@@ -57,15 +57,27 @@ These words do something special:
 
 ## Answer Dume's questions
 
-When Dume needs your OK, it asks on WhatsApp and shows exactly what it wants to do. Press **Allow once** or **Don't allow**. No answer for a day counts as a no.
+When Dume needs your OK, it asks on your phone and shows exactly what it wants to do. Press **Allow once** or **Don't allow**. No answer for a day counts as a no.
 
 Some things you can only allow at the computer, such as deleting something for good or changing security settings. Dume doesn't take a yes from a voice message, because it could mishear you.
+
+For questions about a website, Dume sends a picture of that part of the page along when it can. It leaves the picture out when a password or card number would show.
+
+### Ask for a PIN
+
+If other people sometimes hold your phone, set a PIN under **Settings → Connectors → PIN for approvals**. Dume then asks for it each time you allow something from your phone. Saying no needs none. After five wrong PINs, Dume takes none for an hour, and you can still allow things at your computer.
+
+On Telegram, Dume deletes the message with your PIN. WhatsApp keeps it until you delete it there, so don't use a PIN that you use elsewhere.
 
 ### Sign-ins and codes
 
 Never send Dume a password or a code. When a website wants one, Dume tells you which site it is, keeps the tab open in Chrome on your computer, and goes on with what works without it. Sign in when you're back, then write to Dume.
 
 If Chrome is closed and the task needs it, Dume asks whether to open it. This works once you've [set up Dume for Chrome](/chrome/setup).
+
+## Leave your desk in the middle of a task
+
+Open the menu of a chat in the desktop app and choose **Continue on phone**. Dume sends you where things stand, and your next message goes on in that chat. In Chrome, the side panel of Dume for Chrome can do the same, and shows the tasks from your phone, so you can go on with them there.
 
 ## Get things on your phone while you work
 
@@ -80,7 +92,20 @@ This only reaches your own linked phones. Dume can't write to anyone else.
 
 Dume also writes first when a task you started at the computer has a question or has ended, and with the results of routines and workflows. It does so only while you're away from the computer, not between 22:00 and 8:00, and at most five times a day. Choose what you want under **Settings → Connectors → When Dume writes first**.
 
-If you haven't written to Dume for a day, WhatsApp only lets it send a short notice. Answer it, and you get the rest.
+To keep a single one quiet, choose **Don't send results to my phone** for that routine on the **Routines** page, or in the workflow's menu.
+
+If you haven't written to Dume on WhatsApp for a day, WhatsApp only lets it send a short notice. Answer it, and you get the rest.
+
+## Set reminders
+
+Ask Dume at your computer or from your phone:
+
+```
+Remind me to call the dentist at 3pm
+Every Friday at 4pm, remind me to submit my timesheet
+```
+
+The reminder appears on your computer and on your linked phone. Dume has to be running at that time. If it wasn't, it tells you at the next start. You find your reminders on the **Routines** page.
 
 ## Keep your computer reachable
 
@@ -95,15 +120,15 @@ If your computer is off, Dume tells you and starts when it's back. If your messa
 
 ## What happens to your messages
 
-Your messages pass through WhatsApp and Dume's server on the way to your computer. The server keeps them encrypted, and deletes them once your computer has them, or after a day. The work itself happens on your computer.
+Your messages pass through WhatsApp or Telegram and Dume's server on the way to your computer. The server keeps them encrypted, and deletes them once your computer has them, or after a day. The work itself happens on your computer.
 
 If you lose your phone, open **Settings → Connectors** on your computer and click **Remove** next to it. From then on, Dume no longer acts on its messages.
 
-## Common questions about Dume on WhatsApp
+## Common questions about Dume on your phone
 
 <AccordionGroup>
   <Accordion title="Nothing happens after I scan the code">
-    Scanning alone isn't enough: send the message that WhatsApp shows, then confirm your number in the desktop app. If more than five minutes have passed, click **Show a new code**.
+    Scanning alone isn't enough: send the message that WhatsApp shows, or tap **Start** in Telegram, then confirm your number in the desktop app. If more than five minutes have passed, click **Show a new code**.
   </Accordion>
 
   <Accordion title="Dume says my computer is offline">
