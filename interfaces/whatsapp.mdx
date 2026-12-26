@@ -15,7 +15,7 @@ You need [Cowork desktop](/product/dume-cowork), open and signed in. There's not
 
 <Steps>
   <Step title="Show the code">
-    In the desktop app, open **Settings → Connectors** and click **Link a phone**. If the app offers both WhatsApp and Telegram, choose one. The introduction you see the first time you open the app offers the same step.
+    In the desktop app, open **Settings → Phone** and click **Link a phone**. If the app offers both WhatsApp and Telegram, choose one. The introduction you see the first time you open the app offers the same step.
   </Step>
   <Step title="Scan it and send the message">
     Point your phone's camera at the code. WhatsApp opens with a message already written. Send it as it is. In Telegram, tap **Start**.
@@ -26,6 +26,10 @@ You need [Cowork desktop](/product/dume-cowork), open and signed in. There's not
 </Steps>
 
 The code works once, for five minutes. Dume then sends you a short welcome with examples.
+
+<Frame caption="A linked phone in Settings → Phone">
+  <img src="/images/settings/messages.png" width="618" alt="Messages switched on and Connected, with a linked phone, when Dume writes first and the PIN" />
+</Frame>
 
 You can link more than one phone, and [use one phone with several computers](#use-more-than-one-computer).
 
@@ -66,7 +70,7 @@ For questions about a website, Dume sends a picture of that part of the page alo
 
 ### Ask for a PIN
 
-If other people sometimes hold your phone, set a PIN under **Settings → Connectors → PIN for approvals**. Dume then asks for it each time you allow something from your phone. Saying no needs none. After five wrong PINs, Dume takes none for an hour, and you can still allow things at your computer.
+If other people sometimes hold your phone, set a PIN under **Settings → Phone → PIN for approvals**. Dume then asks for it each time you allow something from your phone. Saying no needs none. After five wrong PINs, Dume takes none for an hour, and you can still allow things at your computer.
 
 On Telegram, Dume deletes the message with your PIN. WhatsApp keeps it until you delete it there, so don't use a PIN that you use elsewhere.
 
@@ -97,13 +101,13 @@ Dume also writes first when:
 - a routine or workflow on this computer has a result, fails, or waits for you
 - someone writes to [your own WhatsApp Business number](#write-to-other-people-from-your-own-number)
 
-It does so only while you're away from the computer, not between 22:00 and 8:00, and at most five times a day. Choose what you want under **Settings → Connectors → When Dume writes first**.
+It does so only while you're away from the computer, not between 22:00 and 8:00, and at most five times a day. Choose what you want under **Settings → Phone → When Dume writes first**.
 
 When a [workflow](/workflows/runs-and-approvals) waits for your approval or asks you something, you can answer from your phone. Tap a button to let it go on or to stop it. If it asks you to check a text, reply to that message with a new text to change it. Dume shows you the new one before it goes on. If you set a PIN, Dume asks for it before the workflow goes on.
 
 Some things still need you at the computer: connecting an app, letting a workflow use a folder, signing in to a website, and letting Dume use your mouse and keyboard. Dume tells you on your phone when a workflow waits for one of these.
 
-To keep a single routine or workflow quiet, open its **…** menu and choose **Don't send results to my phone**. Routines marked **Remote** run in the cloud and don't use these settings.
+To keep a single routine or workflow quiet, open its **…** menu and choose **Don't send results to my phone**. Routines marked **In the cloud** don't use these settings.
 
 If you haven't written to Dume on WhatsApp for a day, WhatsApp only lets it send a short notice. Answer it, and you get the rest.
 
@@ -117,7 +121,7 @@ This is off until you turn on **Suggestions** under **When Dume writes first**. 
 
 ## Use more than one computer
 
-Link the same phone on each computer. If a computer already shows your phone under **Waiting for your confirmation**, click **Use here too**. What you write goes to the computer you linked last.
+Link the same phone on each computer. If a computer already shows your phone under **Linked on other computers**, click **Use here too**. What you write goes to the computer you linked last.
 
 - **To switch,** write **Computers** and choose one.
 - **To answer a computer,** reply to its message. Your next messages go there too.
@@ -129,7 +133,7 @@ While another computer gets your messages, a computer puts its name before what 
 
 You can use a bot of your own in place of Dume's. Messages then go straight between Telegram and your computer, without Dume's server.
 
-In Telegram, write to **@BotFather**, send `/newbot`, and copy the token it gives you. Paste it under **Settings → Connectors → Your own Telegram bot**, then scan the code. Only you can give Dume tasks through the bot. Use a new bot: Dume doesn't take one that another service already uses.
+In Telegram, write to **@BotFather**, send `/newbot`, and copy the token it gives you. In **Settings → Phone**, open **Use your own WhatsApp or Telegram accounts**. Under **Your own Telegram bot**, click **Add my bot** and paste the token. Then scan the code. Only you can give Dume tasks through the bot. Use a new bot: Dume doesn't take one that another service already uses.
 
 ## Write to other people from your own number
 
@@ -140,7 +144,7 @@ Tell Lena on WhatsApp that her order is ready
 Send the price list to Tom and Maria on WhatsApp
 ```
 
-Link your own phone first. Then open **Settings → Connectors → Your own WhatsApp business number** and follow the steps there. You need the phone number ID, the WhatsApp Business account ID, an access token and the app secret from Meta. The token and the secret stay on your computer.
+Link your own phone first. Then, in **Settings → Phone**, open **Use your own WhatsApp or Telegram accounts**. Under **Your own WhatsApp business number**, click **Add my number** and follow the steps there. You need the phone number ID, the WhatsApp Business account ID, an access token and the app secret from Meta. The token and the secret stay on your computer.
 
 **Before anything is sent,** Dume shows you each recipient with their number and where it got it, the exact text, and any files. If two people fit the name, it asks which one you mean. A yes counts only for that message to those people.
 
@@ -163,10 +167,10 @@ The reminder appears on your computer and on your linked phone. Dume has to be r
 
 ## Keep your computer reachable
 
-Your computer has to be on and awake, with Dume running. You can close Dume's window, but don't quit Dume. Two switches under **Settings → Connectors** help:
+Your computer has to be on and awake, with Dume running. You can close Dume's window, but don't quit Dume. Two settings under **Settings → General** help:
 
 - **Start Dume when I log in**
-- **Keep this computer awake while it is plugged in**
+- **Keep this computer awake:** choose **While plugged in** or **Always**
 
 A closed laptop on battery goes to sleep and can't be reached. Some do so when plugged in too, so leave the lid open to be sure.
 
@@ -176,7 +180,7 @@ If your computer is off, Dume tells you and starts when it's back. If your messa
 
 Your messages pass through WhatsApp or Telegram and Dume's server on the way to your computer. The server keeps them encrypted, and deletes them once your computer has them, or after a day. What other people write to your own business number is kept for up to 7 days while your computer is off. The work itself happens on your computer.
 
-If you lose your phone, open **Settings → Connectors** on your computer and click **Remove** next to it. If it's linked on several computers, choose **On all computers**. From then on, Dume no longer acts on its messages.
+If you lose your phone, open **Settings → Phone** on your computer and click **Remove…** next to it. If it's linked on several computers, choose **On all computers**. From then on, Dume no longer acts on its messages.
 
 ## Common questions about Dume on your phone
 
@@ -186,7 +190,7 @@ If you lose your phone, open **Settings → Connectors** on your computer and cl
   </Accordion>
 
   <Accordion title="Dume says my computer is offline">
-    Check that the computer is on and awake, that Dume is running, and that it has internet. **Settings → Connectors** shows whether it's connected.
+    Check that the computer is on and awake, that Dume is running, and that it has internet. **Settings → Phone** shows whether it's connected.
   </Accordion>
 
   <Accordion title="It says my number is linked to another Dume account">

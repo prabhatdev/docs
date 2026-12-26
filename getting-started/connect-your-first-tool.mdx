@@ -36,26 +36,23 @@ If your tool isn't listed, you can connect it yourself through [MCP servers](/in
 
 <Steps>
   <Step title="Open Integrations">
-    From the sidebar, go to **Integrations**.
+    In the sidebar, click **Integrations** (under **Tools** in Cowork desktop).
 
     <Frame caption="The Integrations page">
-      <img src="/images/integrations/grid.png" alt="The Integrations page with a card for each app and Connect Integration buttons" />
+      <img src="/images/integrations/grid.png" alt="The Integrations page with connected apps at the top and more apps with Connect buttons below" />
     </Frame>
 
-    Each card shows what the integration can access before you connect it.
+    Under each name you see what Dume can do with it.
   </Step>
 
   <Step title="Choose a tool and connect">
-    Click **Connect Integration** on the tool you want.
+    Click **Connect** next to the tool you want.
 
     <Warning>
     Dume never asks for your password directly. Connecting always sends you to the tool's own login page.
     </Warning>
 
-    Where the login opens depends on the tool:
-
-    - **Gmail, Google Calendar, Docs, Sheets, Drive, GitHub, Slack:** a sign-in window opens right away (this kind of sign-in is called OAuth).
-    - **Notion and Microsoft 365:** you connect from your [Dume dashboard settings](https://app.dume.ai/integrations) instead of a popup. The process is the same.
+    The sign-in page opens in your browser (this kind of sign-in is called OAuth). The desktop app waits until you're done. If you closed the page by accident, click **Open the page again**.
   </Step>
 
   <Step title="Approve access on the tool's site">
@@ -67,10 +64,10 @@ If your tool isn't listed, you can connect it yourself through [MCP servers](/in
   </Step>
 
   <Step title="Check that it works">
-    You return to Dume, and the card now shows as connected.
+    Go back to Dume. The tool is now in the list under **Connected**.
 
-    <Frame caption="Connected cards show your account instead of the Connect button">
-      <img src="/images/integrations/connected.png" alt="Connected Gmail and Google Calendar cards with account initials and a settings icon" />
+    <Frame caption="Connected tools show your account and a Manage button">
+      <img src="/images/integrations/connected.png" alt="Gmail, Google Calendar and Slack marked Connected, each with a Manage button" />
     </Frame>
 
     To test it, ask Dume something that needs the tool, like "What's on my calendar today?"
@@ -78,13 +75,13 @@ If your tool isn't listed, you can connect it yourself through [MCP servers](/in
 </Steps>
 
 <Info>
-Free plans limit how many integrations and connected accounts you can have at once. If a card shows as locked, you've reached that limit. See [Billing & plans](/account-settings/billing-and-plans).
+Free plans limit how many integrations and connected accounts you can have at once. If the page says your plan is full, and the other tools show a lock, you've reached that limit. Servers you add yourself don't count. See [Billing & plans](/account-settings/billing-and-plans).
 </Info>
 
 ## Disconnect a tool
 
-- **WhatsApp, Telegram and phone:** go to **Settings → Connectors**.
-- **Everything else:** go to the **Integrations** page.
+- **WhatsApp, Telegram and phone:** go to **Settings → Phone**.
+- **Everything else:** go to the **Integrations** page, click **Manage** next to the tool, then **Disconnect**.
 
 You can also remove Dume's access from the tool itself, in the "connected apps" settings of Google, GitHub or Slack. This cuts off Dume's access immediately.
 

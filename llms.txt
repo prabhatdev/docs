@@ -35,7 +35,7 @@
 - [Set Up Dume Pilot](https://docs.dume.ai/pilot/setup): Set up Dume Pilot in a few minutes: add your OpenAI key, choose what to share, and allow Microphone, Screen Recording and Accessibility on your Mac.
 - [Use Dume Pilot](https://docs.dume.ai/pilot/using-pilot): Start a Dume Pilot conversation, tell it what to do on your Mac, change your mind halfway, type instead of talking, and stop it at any time.
 - [Dume Pilot Privacy and Control](https://docs.dume.ai/pilot/privacy-and-control): See what Dume Pilot shares with OpenAI, how you approve each app, which parts of your Mac it can never touch, and the fastest ways to stop it.
-- [Dume Pilot Settings](https://docs.dume.ai/pilot/settings): Change Dume Pilot's keyboard shortcut, voice, screen sharing, cursor speed and always-allowed apps. A plain explanation of every setting.
+- [Dume Pilot Settings](https://docs.dume.ai/pilot/settings): Change Dume Pilot's keyboard shortcut, voice, screen sharing, model, cursor speed and allowed apps. A plain explanation of every setting.
 - [Dume Pilot Troubleshooting](https://docs.dume.ai/pilot/troubleshooting): Fix common Dume Pilot problems: it won't start, can't hear you, can't see your screen, doesn't click or type, or a Mac permission seems missing.
 
 ## Dume Office
@@ -71,7 +71,7 @@
 ## Skills
 - [Skills](https://docs.dume.ai/skills/overview): Skills are the things Dume knows how to do, such as sending email or researching the web. See how they work and how to turn them on or off.
 - [Skills Included With Dume](https://docs.dume.ai/skills/bundled-skills): See every skill that comes with Dume, what each one does, and which ones need the Cowork desktop app for Mac or Windows.
-- [Create Your Own Skill](https://docs.dume.ai/skills/custom-skills): Teach Dume a new skill in three ways: describe it and let AI write it, import a SKILL.md file, or import one from a public GitHub link.
+- [Create Your Own Skill](https://docs.dume.ai/skills/custom-skills): Teach Dume a new skill in three ways: describe it and let Dume write it, add a SKILL.md file, or add one from a public GitHub link.
 
 ## Integrations
 - [Integrations](https://docs.dume.ai/integrations/overview): See every app you can connect to Dume, including Gmail, Google Calendar, Slack, Notion, GitHub and Microsoft 365, and how connecting works.
@@ -86,7 +86,7 @@
 - [Connect Notion to Dume](https://docs.dume.ai/integrations/notion): Connect Notion and ask Dume to search, create, update and move pages and databases. Setup steps, example requests, fixes and security.
 - [Connect Microsoft 365 to Dume](https://docs.dume.ai/integrations/microsoft_365): Connect Microsoft 365 and ask Dume about your calendar, Teams chats, OneDrive files, Excel, tasks and SharePoint. Setup steps and examples.
 - [MCP Servers](https://docs.dume.ai/integrations/mcp/overview): MCP is an open standard for connecting AI to other tools. See when to use an MCP server with Dume, what it can do and how you stay in control.
-- [Add an MCP Server](https://docs.dume.ai/integrations/mcp/setup): Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in five steps.
+- [Add an MCP Server](https://docs.dume.ai/integrations/mcp/setup): Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in a few steps.
 
 ## Channels
 - [Use Dume on WhatsApp and Telegram](https://docs.dume.ai/interfaces/whatsapp): Give Dume tasks on your computer from WhatsApp or Telegram. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone.
@@ -96,7 +96,7 @@
 - [Profile and Security](https://docs.dume.ai/account-settings/profile-and-security): Update your Dume profile, change your password, see where you're logged in, and log out a device you don't recognize. All in Settings.
 - [Plans, Prices, and Billing](https://docs.dume.ai/account-settings/billing-and-plans): Compare Dume's Free, Go, Pro and Max plans by price, monthly credits, calling minutes and models, and see what happens when credits run out.
 - [Credit Cost Guide](https://docs.dume.ai/account-settings/credit-cost-guide): See roughly how many credits common Dume tasks cost, from a quick question to a full morning briefing, and why some models cost far more.
-- [Desktop App Settings](https://docs.dume.ai/account-settings/desktop-app): What each setting in the Cowork tab does: your workspace folder, notifications, keeping your computer awake, the browser and updates.
+- [Desktop App Settings](https://docs.dume.ai/account-settings/desktop-app): What each setting under General does: your work folder, starting with your computer, staying awake, notifications and updates.
 - [Use Your Own API Keys](https://docs.dume.ai/account-settings/ai-providers): Connect your own OpenAI, Anthropic, Google or other AI account (BYOK), or models on your own computer, and pay the provider instead of Dume credits.
 - [Dume Troubleshooting](https://docs.dume.ai/account-settings/troubleshooting): Something in Dume isn't working? Find the right fix for integrations, WhatsApp, phone calls, Chrome, Dume Pilot, workflows, API keys and file search.
 
