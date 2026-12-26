@@ -1,9 +1,9 @@
 # Dume.ai Documentation
 
-> Dume is an AI assistant that works in your email, calendar, documents and apps. You ask in plain words, and it reads, writes, researches and runs repeated jobs. It works in the browser (web app), in the Cowork desktop app for Mac and Windows, on WhatsApp and by phone.
+> Dume is an AI assistant that works in your email, calendar, documents and apps. You ask in plain words, and it reads, writes, researches and runs repeated jobs. It works in the browser (web app), in the Cowork desktop app for Mac and Windows, and by phone. From WhatsApp or Telegram, you can give it tasks on your computer.
 
 ## Get Started
-- [Dume: Your AI Executive Assistant](https://docs.dume.ai/): Dume is an AI assistant that works in your email, calendar, documents and apps. Use it on the web, on your computer, on WhatsApp or by phone.
+- [Dume: Your AI Executive Assistant](https://docs.dume.ai/): Dume is an AI assistant that works in your email, calendar, documents and apps. Use it on the web, on your computer, from WhatsApp or Telegram, or by phone.
 - [Get Started With Dume](https://docs.dume.ai/getting-started/getting-started): Create a Dume account, connect Gmail and Google Calendar, and send your first request. A three-step guide with example prompts you can copy.
 - [Personalize Dume](https://docs.dume.ai/getting-started/personalisation): Tell Dume your role, timezone, language and preferred style so its answers fit you. Set it once in Settings and it applies everywhere you use Dume.
 - [Connect Your First Tool](https://docs.dume.ai/getting-started/connect-your-first-tool): Connect Gmail, Google Calendar, Slack, GitHub and other tools to Dume step by step, see what access you give, and check that the connection works.
@@ -89,7 +89,7 @@
 - [Add an MCP Server](https://docs.dume.ai/integrations/mcp/setup): Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in five steps.
 
 ## Channels
-- [Use Dume on WhatsApp](https://docs.dume.ai/interfaces/whatsapp): Give Dume tasks on your computer from WhatsApp. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone.
+- [Use Dume on WhatsApp and Telegram](https://docs.dume.ai/interfaces/whatsapp): Give Dume tasks on your computer from WhatsApp or Telegram. Link your phone with a QR code, answer Dume's questions, send files, and stop everything from your phone.
 - [Phone Calls With Dume](https://docs.dume.ai/interfaces/phone): Call Dume from any phone, or let Dume call you when a task is done. See the number, supported countries, credit costs and how to set it up.
 
 ## Account & Settings
