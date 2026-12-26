@@ -1,28 +1,37 @@
 ---
 title: "Desktop App Settings"
 sidebarTitle: "Desktop App"
-description: "What each setting in the Cowork tab does: your workspace folder, notifications, keeping your computer awake, the browser and updates."
+description: "What each setting under General does: your work folder, starting with your computer, staying awake, notifications and updates."
 "og:title": "Dume Desktop App Settings: Folder, Sleep, Updates"
 icon: "desktop"
-keywords: ['Cowork desktop settings', 'auto-update', 'Dume desktop app', 'system tray']
+keywords: ['Cowork desktop settings', 'start at login', 'notifications', 'auto-update', 'Dume desktop app', 'system tray']
 ---
 
-The **Cowork** tab in Settings controls how the Cowork desktop app works on your computer. You choose your workspace folder, notifications, sleep, browser behavior, and updates there. The tab isn't in the web app.
+**General** in Settings controls how Cowork desktop runs on your computer: your work folder, starting by itself, sleep, notifications and updates. Changes save by themselves. In the web app, General has only the language.
 
-<Frame caption="The Cowork tab in Settings">
-  <img src="/images/settings/cowork.png" alt="The Cowork tab with the workspace folder, notifications, sleep and browser options" />
+<Frame caption="General in Settings">
+  <img src="/images/settings/general.png" alt="General with language, work folder, start at login, staying awake, notifications and the app version" />
 </Frame>
 
 ## What each setting does
 
-- **AI workspace folder:** the folder on your computer where Dume can manage files.
-- **Task complete notification:** a message when a long task finishes.
-- **Attention needed alert:** the app icon flashes when Dume needs you.
-- **Prevent Sleep:** keeps your computer from sleeping while Dume is actively working. This is useful for a long task or [local routine](/routines/local-vs-cloud) you don't want interrupted.
-- **Run AI without opening browser windows:** keeps the browser hidden while Dume works in it.
-- **Use my Chrome logins:** you see this only if you already used it before Cowork 4.5. For everyone else, [Dume for Chrome](/chrome/overview) takes its place.
-- **Show technical activity:** shows more detail about what Dume is doing, which helps when something goes wrong.
-- **Updates:** at the bottom, your current version and **Check for updates**. Cowork also checks by itself and can install updates in the background.
+- **Language:** English, Español or 中文.
+- **Work folder:** the folder on your computer where Dume keeps and finds your files.
+
+**Running in the background**
+
+- **Start Dume when I log in:** Dume is there when you need it, so routines, the Pilot shortcut and [your phone](/interfaces/whatsapp) always work.
+- **Keep this computer awake:** **Never**, **While plugged in** or **Always**. A sleeping computer can't run [local routines](/routines/local-vs-cloud) or answer your phone. A closed laptop can still go to sleep.
+
+**Notifications**
+
+- **When a task is done or fails:** a message on your screen.
+- **When Dume needs an answer:** a message when a task has a question for you. Click it to open the chat.
+- **Flash the app's icon too:** gets your attention without a message.
+
+If your computer doesn't let Dume show messages, the page says so and has a button to open your system settings.
+
+At the bottom, you see your version and **Check for updates**. Cowork also checks by itself and can install updates in the background.
 
 ## Quit Dume completely
 
@@ -34,15 +43,17 @@ macOS and Windows ask you before Dume can use the microphone for voice mode and 
 
 On a Mac, [Dume Pilot](/pilot/overview) needs its own permissions: Microphone, Screen Recording, and Accessibility. See [Set up Pilot](/pilot/setup).
 
-## Other settings only in the desktop app
+## The other parts of Settings
 
-Three more Settings tabs appear only in Cowork desktop:
+- **[About you](/getting-started/personalisation):** what Dume knows about you, and how it answers.
+- **[Account](/account-settings/profile-and-security):** your plan, sign-in and devices.
+- **[Phone](/interfaces/whatsapp):** link WhatsApp or Telegram, and add a number for [calls](/interfaces/phone).
 
-- **Dume for Chrome:** connect Dume to your own Chrome, see which websites and buttons you've allowed, and check what Dume did there. See [Set up Dume for Chrome](/chrome/setup).
-- **AI providers:** connect your own OpenAI, Anthropic, Google, or other provider keys. The provider then bills you for those requests, and they don't use Dume credits. See [Use your own API keys](/account-settings/ai-providers).
-- **Dume Pilot:** on a Mac, set the shortcut, voice, cursor speed, and always-allowed apps. You can also have Dume start at login, so the Pilot shortcut always works. On Windows, the tab only says Pilot is available on macOS for now. See [Dume Pilot settings](/pilot/settings).
+These are only in Cowork desktop:
 
-To change your name, password, or logged-in devices, see [Profile and security](/account-settings/profile-and-security).
+- **AI models:** your default model, and your own OpenAI, Anthropic, Google, or other provider keys. The provider then bills you for those requests, and they don't use Dume credits. See [Use your own API keys](/account-settings/ai-providers).
+- **Browser:** connect Dume to your own Chrome, see which websites and buttons you've allowed, and check what Dume did there. See [Set up Dume for Chrome](/chrome/setup). For Dume's own browser, **Work without showing the window** keeps it hidden. You see **Use my Chrome logins** only if you already used it before Cowork 4.5.
+- **Dume Pilot:** on a Mac, set the shortcut, voice, model and cursor speed. On Windows, it only says that Pilot is available on macOS for now. See [Dume Pilot settings](/pilot/settings).
 
 ## Why the web app doesn't have these settings
 

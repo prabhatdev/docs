@@ -15,22 +15,25 @@ You can't change this after you create a routine. To switch, delete the routine 
 
 | | Local | Cloud |
 |---|---|---|
-| Tag in your list | **Local** | **Remote** |
+| In the form | **Local** | **Remote** |
+| In your list | A computer icon and **On this computer** | A cloud icon and **In the cloud** |
 | Where it runs | Your computer | Dume's servers |
 | Where it's available | Cowork desktop only | Web app and Cowork desktop |
 | If Dume isn't open | Catches up the next time the app opens | Runs on time |
+| AI model | Your [default model](/features/multiple_llm#set-a-default-model) | The Dume model you choose |
+| Run now and past runs | On the Routines page | Not on the page. Results are in [History](/core-workspace/history) |
 | Can use [your Chrome](#use-your-chrome-in-a-local-routine) | Yes | No |
 | Best for | Tasks that need a file or app on your computer | Anything that should keep running unattended, like a daily briefing |
 
 Your Routines list can show both kinds side by side.
 
-<Frame caption="The tag next to each name shows where a routine runs">
-  <img src="/images/routines/list.png" alt="A list of routines, each tagged Remote" />
+<Frame caption="The icon and the text under each name show where a routine runs">
+  <img src="/images/routines/list.png" alt="A list of routines, some marked On this computer and some In the cloud" />
 </Frame>
 
 ## How local routines run
 
-A local routine uses your computer's own scheduler: launchd on macOS, or Task Scheduler on Windows. This means it survives sleep and restarts. If the desktop app isn't running when a local routine is due, the routine catches up the next time the app opens.
+A local routine uses your computer's own scheduler: launchd on macOS, or Task Scheduler on Windows. This means it survives sleep and restarts. If the desktop app isn't running when a local routine is due, the routine catches up the next time the app opens. To avoid that, turn on **Start Dume when I log in** and **Keep this computer awake** under [Settings → General](/account-settings/desktop-app).
 
 You need [Cowork desktop](/product/dume-cowork) for local routines.
 
