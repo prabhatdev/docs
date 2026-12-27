@@ -1,13 +1,13 @@
 ---
 title: "Add an MCP Server"
 sidebarTitle: "MCP Setup"
-description: "Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in five steps."
+description: "Paste a server address, sign in if the server asks for it, and check that it's connected. Add any MCP server to Dume in a few steps."
 "og:title": "How to Add an MCP Server to Dume"
 icon: "gear"
 keywords: ['mcp setup', 'server configuration', 'custom integrations', 'model context protocol']
 ---
 
-To add an MCP server to Dume, paste its address (URL) on the **MCP servers** page and click **Add Server**. MCP is an open standard that lets Dume use outside tools that aren't built-in [integrations](/integrations/overview). To learn when you need it, see the [MCP overview](/integrations/mcp/overview).
+To add an MCP server to Dume, open **Integrations**, click **Add custom server** and paste the server's address (URL). MCP is an open standard that lets Dume use outside tools that aren't built-in [integrations](/integrations/overview). To learn when you need it, see the [MCP overview](/integrations/mcp/overview).
 
 <Note>
 You need the address of a server you already have. It can be one you host yourself, one from your team, or one from a public MCP directory. Dume doesn't have its own list of servers.
@@ -16,28 +16,28 @@ You need the address of a server you already have. It can be one you host yourse
 ## Add a server
 
 <Steps>
-  <Step title="Open MCP servers">
-    Go to **MCP servers** in the sidebar, under **Tools**.
-
-    <Frame caption="The MCP servers page before anything is connected">
-      <img src="/images/integrations/mcp-empty.png" alt="The MCP servers page with an empty list" />
-    </Frame>
+  <Step title="Open Integrations">
+    In the sidebar, click **Integrations** (under **Tools** in Cowork desktop). Click **Add custom server** at the top right.
   </Step>
   <Step title="Enter the server address">
-    Paste the server's URL into **Connect New Server** and click **Add Server**. The URL looks like `http://localhost:8080` or `https://mcp.example.com`.
+    Paste the server's URL into **Address**. It looks like `http://localhost:8080` or `https://mcp.example.com`. Dume suggests a **Name**, which you can change. You see it in chats and workflows. Then click **Add**.
 
     <Frame caption="The address filled in, ready to add">
-      <img src="/images/integrations/mcp-form.png" alt="The Connect New Server box with a server address and the Add Server button" />
+      <img src="/images/integrations/mcp-form.png" width="512" alt="The Add custom server window with an address and a name" />
     </Frame>
+
+    <Warning>
+    Only add servers you trust. Dume can use everything they offer.
+    </Warning>
   </Step>
   <Step title="Sign in if the server asks for it">
-    If the server needs you to sign in, Dume starts the sign-in (called OAuth) automatically. Servers that don't need a sign-in connect right away.
+    If the server shows **Needs a sign-in** under **Needs you**, click **Sign in** and finish in your browser. Servers that don't need a sign-in connect right away.
   </Step>
   <Step title="Check that it's connected">
-    The server shows as **Connected** in your list. If something's wrong, it shows **Needs Auth** (you still have to sign in), **Error** or **Disconnected**, with the reason.
+    The server shows as **Connected** in your list, marked **Custom server**.
 
-    <Frame caption="A connected server">
-      <img src="/images/integrations/mcp-connected.png" alt="A server named acme marked Connected" />
+    <Frame caption="A connected server, below the connected apps">
+      <img src="/images/integrations/mcp-connected.png" alt="The Integrations list with a custom server named acme marked Connected" />
     </Frame>
   </Step>
   <Step title="Use it in chat">
@@ -45,6 +45,16 @@ You need the address of a server you already have. It can be one you host yourse
   </Step>
 </Steps>
 
+## If a server doesn't connect
+
+It moves to **Needs you** with the reason:
+
+| What it says | What to do |
+|---|---|
+| **Needs a sign-in** | Click **Sign in** |
+| **Can't be reached** | Nothing answers at this address. Check that the server is running, then click **Try again** |
+| **Didn't connect** | Read the reason under it, then click **Try again** |
+
 ## Turn off or remove a server
 
-Go back to the **MCP Servers** page. You can disable a server, sign in to it again, or remove it at any time.
+On the **Integrations** page, open the **…** menu next to the server. **Turn off** keeps it in your list, under **Off**, until you click **Turn on**. **Remove…** takes it away. To get it back, you add its address and sign in again.

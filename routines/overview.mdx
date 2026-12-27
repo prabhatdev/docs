@@ -10,40 +10,56 @@ keywords: ['routines', 'scheduled tasks', 'automation', 'Dume', 'recurring tasks
 A routine is an instruction that Dume runs on a schedule, such as "Send me a morning briefing every weekday at 8am". Dume runs it by itself, and the result appears in [History](/core-workspace/history) like any other session.
 
 <Frame caption="The Routines page">
-  <img src="/images/routines/list.png" alt="Three routines with their status, instruction and next run" />
+  <img src="/images/routines/list.png" alt="Routines grouped under On and Off, each with its schedule, last run and a switch" />
 </Frame>
 
 ## Create a routine
 
-From **Routines**, click **New Routine** and fill in:
+On the **Routines** page, click **New routine → Write it yourself** and fill in:
 
 - **Name:** how it shows up in your list.
-- **Instruction:** what Dume should do each time it runs, in plain language. For example, "Check my inbox for anything urgent every hour."
-- **Model:** the AI model that does the work. See [Choosing a model](/features/multiple_llm). Routines use Dume's models, not [your own API keys](/account-settings/ai-providers).
-- **Schedule:** when it runs. See [Scheduling & templates](/routines/scheduling-and-templates).
 - **Local** or **Remote:** where it runs, on your computer (Cowork desktop only) or in the cloud.
+- **Instruction:** what Dume should do each time it runs, in plain language. For example, "Check my inbox for anything urgent every hour."
+- **Model:** the AI model that does the work. See [Choosing a model](/features/multiple_llm). Cloud routines use Dume's models, not [your own API keys](/account-settings/ai-providers).
+- **Schedule:** when it runs. See [Scheduling & templates](/routines/scheduling-and-templates).
+
+A local routine has a few other fields. The instruction is called **Prompt**, and it uses your [default model](/features/multiple_llm#set-a-default-model). You can also choose its **Working Directory** (the folder it works in), and turn on **Autonomous mode** so it uses files and tools without asking.
 
 <Frame caption="A new routine">
   <img src="/images/routines/new.png" width="448" alt="The New Routine window with a name, an instruction, a model and a weekly schedule" />
 </Frame>
 
-To start from a ready-made routine, click **Templates**. You can change it before you save. See the [list of routine templates](/routines/scheduling-and-templates).
+To start from a ready-made routine, choose **New routine → Start from a template…**. You can change it before you save. See the [list of routine templates](/routines/scheduling-and-templates).
 
 ## Choose local or cloud
 
-A local routine runs on your computer. A cloud routine, marked **Remote**, runs on Dume's servers. You can't change this after you create the routine. Compare [local and cloud routines](/routines/local-vs-cloud) before you choose.
+A local routine runs on your computer. A cloud routine runs on Dume's servers. In the form they're called **Local** and **Remote**, and in your list you see **On this computer** or **In the cloud** under the name. You can't change this after you create the routine. Compare [local and cloud routines](/routines/local-vs-cloud) before you choose.
+
+## Read your list of routines
+
+The Routines page puts what needs your attention first:
+
+- **Needs you:** the last run failed, or a one-time run was missed.
+- **On:** these run on their schedule. You see when each one runs next.
+- **Off:** these don't run until you turn them on.
+
+Each routine also shows how its last run went. For a routine on your computer, click that to see its past runs. The page has a search field once you have six routines or more, and [reminders](/interfaces/whatsapp#set-reminders) you set in a chat are at the top.
 
 ## Pause, edit, or delete a routine
 
-Hover over an active routine's card. Three buttons appear: pause or resume, edit, and delete.
+- **Pause or resume:** use the switch.
+- **Run now:** click the arrow. Only routines on your computer have it.
+- **Edit:** click the name, or choose **Edit** in the **…** menu. You can change everything except whether it's local or cloud. To change that, delete the routine and create it again.
+- **See earlier runs:** choose **Past runs** in the **…** menu and open the chat of a run. Only routines on your computer have this. Cloud runs are in [History](/core-workspace/history).
+- **Delete:** choose **Delete…** in the **…** menu.
 
-You can edit the name, instruction, schedule, or model. You can't switch between local and cloud. To do that, delete the routine and create it again.
+If a routine was set to run once and that time has passed, turning it on opens it so you can choose a new time.
 
 ## Turn a routine into a workflow
 
 A routine decides how to do the job each time it runs. A [workflow](/workflows/overview) follows fixed steps, can ask for approval along the way, and can start when a file or email arrives.
 
-To change to one, choose **Turn into workflow** on the routine in Cowork desktop. Dume draws up the steps for you to check, and your routine stays as it is.
+To change to one, choose **Turn into workflow** in the routine's **…** menu in Cowork desktop. Dume draws up the steps for you to check, and your routine stays as it is.
 
 ## What a routine costs
 

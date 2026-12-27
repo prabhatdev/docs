@@ -12,11 +12,13 @@ You approve each connection on the app's own login page (this sign-in method is 
 
 ## Apps you can connect
 
-These are the apps on the **Integrations** page in the sidebar, under **Tools**. To connect one, click **Connect Integration** on its card. For a full walkthrough, see [connect your first tool](/getting-started/connect-your-first-tool).
+These are the apps on the **Integrations** page in the sidebar (under **Tools** in Cowork desktop). To connect one, click **Connect** next to it. For a full walkthrough, see [connect your first tool](/getting-started/connect-your-first-tool).
 
 <Frame caption="The Integrations page">
-  <img src="/images/integrations/grid.png" alt="The Integrations page with a card for each app and Connect Integration buttons" />
+  <img src="/images/integrations/grid.png" alt="The Integrations page with connected apps at the top and more apps with Connect buttons below" />
 </Frame>
+
+The page lists what needs you first, such as an app that signed you out, then what's connected, then more apps you can add.
 
 <CardGroup cols={3}>
   <Card title="Gmail" icon="inbox" href="/integrations/gmail">
@@ -50,15 +52,20 @@ These are the apps on the **Integrations** page in the sidebar, under **Tools**.
 
 ## Connect an app that isn't listed
 
-You can connect other tools yourself through [MCP servers](/integrations/mcp/overview). MCP is an open standard that lets Dume talk to outside tools. You don't have to wait for Dume to add the app.
+You can connect other tools yourself: click **Add custom server** on the same page. This works with any [MCP server](/integrations/mcp/overview). MCP is an open standard that lets Dume talk to outside tools.
 
 ## Use more than one account
 
 You can connect more than one account to the same integration and keep them separate. For example, you can have your work and personal Gmail side by side. See [how to use multiple accounts](/features/multiple_accounts).
 
 <Frame caption="Two accounts on one integration">
-  <img src="/images/integrations/accounts.png" alt="The Gmail panel listing two accounts with an Add Account button" />
+  <img src="/images/integrations/accounts.png" alt="The Gmail panel listing two accounts with a button to add another" />
 </Frame>
+
+## Fix or disconnect an app
+
+- **Signed out:** the app no longer accepts Dume's sign-in. Click **Sign in again**.
+- **Disconnect:** click **Manage** next to the app, then **Disconnect** next to the account. Dume asks first. Chats, routines and workflows can't use that account until you connect it again.
 
 <Info>
 Free plans have a limit on how many integrations and connected accounts you can have at once. Upgrading raises the limit. See [Billing & plans](/account-settings/billing-and-plans).

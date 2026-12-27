@@ -1,6 +1,6 @@
 ---
 title: "Use Your Own API Keys"
-sidebarTitle: "AI Providers"
+sidebarTitle: "Your Own API Keys"
 description: "Connect your own OpenAI, Anthropic, Google or other AI account (BYOK), or models on your own computer, and pay the provider instead of Dume credits."
 "og:title": "Use Your Own OpenAI, Anthropic or Google Key in Dume"
 icon: "key"
@@ -15,8 +15,8 @@ You can connect your own OpenAI, Anthropic, Google, or other AI account to [Cowo
 - An OpenAI or Google key also lets Dume [make and edit pictures](/features/image_gen).
 - An OpenAI key is also what [Dume Pilot](/pilot/overview), the voice assistant for Mac, runs on.
 
-<Frame caption="Settings, AI providers: your keys at the top, and the providers you can add below">
-  <img src="/images/settings/ai-providers.png" alt="The AI providers tab with one connected provider marked Working and a list of providers with Add key buttons" />
+<Frame caption="Settings, AI models: your default model, and your own keys below it">
+  <img src="/images/settings/ai-providers.png" alt="The AI models section with a default model and one connected provider marked Working" />
 </Frame>
 
 ## Add an API key
@@ -25,14 +25,14 @@ You can connect your own OpenAI, Anthropic, Google, or other AI account to [Cowo
   <Step title="Get an API key from your provider">
     You create it on the provider's own website, usually under "API keys". Most providers ask you to set up billing there first.
   </Step>
-  <Step title="Open AI providers">
-    In Dume, go to **Settings → AI providers**.
+  <Step title="Open AI models">
+    In Dume, go to **Settings → AI models** and click **Add a provider**.
   </Step>
   <Step title="Choose your provider">
-    Find it under **Add a provider** and click **Add key**. A few providers show **Sign in** instead (see below). OpenAI, Anthropic, Google (listed as **Gemini API key**), OpenRouter, Mistral, Groq, DeepSeek, Azure, and Amazon Bedrock are there, along with many more.
+    Search for it or pick it from the list. A few providers let you **Sign in** instead (see below). OpenAI, Anthropic, Google (listed as **Gemini API key**), OpenRouter, Mistral, Groq, DeepSeek, Azure, and Amazon Bedrock are there, along with many more.
   </Step>
   <Step title="Paste the key and save">
-    Dume sends one short test request to check that the key works. If the provider rejects it, the key isn't saved.
+    Click **Save key**. Dume sends one short test request to check that the key works. If the provider rejects it, the key isn't saved.
 
     <Frame caption="Adding an OpenAI key">
       <img src="/images/settings/add-key.png" width="448" alt="The Connect OpenAI window with a field for the API key and a Save key button" />
@@ -46,34 +46,34 @@ Your provider's models now appear in the model picker under **Your API keys**. S
   <img src="/images/settings/own-models.png" alt="The model picker with a Your API keys section listing two models" />
 </Frame>
 
-Connected providers are listed under **Your keys** with a status:
+Connected providers are listed under **Your own API keys**:
 
-| Status | Meaning |
+| What you see | Meaning |
 |---|---|
 | **Working** | The last test succeeded. |
-| **Key rejected** | The provider refused the key. Choose **Replace key**. |
-| **Not verified** | The key is saved but hasn't passed a test yet. Choose **Test**. |
+| "… no longer accepts this key" | The provider refused the key. Click **Enter a new key**. |
+| A **Check** button | The key is saved but hasn't passed a test yet. Click **Check**. |
 
 ## Sign in instead of using a key
 
-Some providers, such as GitHub Copilot, let you sign in with your account. Choose **Sign in**, finish in your browser, and come back to Dume.
+Some providers, such as GitHub Copilot, let you sign in with your account. Pick the provider, click **Sign in**, finish in your browser, and come back to Dume.
 
 ## Run AI on your own computer
 
 Dume can use models running in Ollama, LM Studio, vLLM, or any other server that works like OpenAI's API, including one your company runs.
 
 <Steps>
-  <Step title="Choose Add a custom endpoint">
-    It's under **Settings → AI providers**.
+  <Step title="Choose your own server">
+    Under **Settings → AI models**, click **Add a provider**, then **My own server, such as Ollama**.
   </Step>
   <Step title="Enter the address">
     Give it a name and the **Base URL**. For Ollama on the same computer, that's usually `http://localhost:11434/v1`.
   </Step>
   <Step title="Load the models">
-    Click **Load from endpoint**, or type the model names yourself, one per line.
+    Click **Load from endpoint**, or type the model names yourself, one per line. Then click **Save endpoint**.
 
-    <Frame caption="A custom endpoint for models on the same computer">
-      <img src="/images/settings/custom-endpoint.png" width="448" alt="The Add a custom endpoint window with a name, an address and two models" />
+    <Frame caption="A server for models on the same computer">
+      <img src="/images/settings/custom-endpoint.png" width="448" alt="The Add your own server window with a name, an address and two models" />
     </Frame>
   </Step>
 </Steps>
@@ -96,14 +96,14 @@ If the page says using your own API keys is turned off, your saved keys are kept
 
 ## Where your own models don't work
 
-- **Routines** use Dume's models only.
+- **Cloud routines** use Dume's models only. [Local routines](/routines/local-vs-cloud) use your default model, which can be one of your own.
 - **The web app** doesn't have this setting. Your keys stay on the computer where you added them, so add them again on a second computer.
 
 ## How Dume keeps your key safe
 
 - Your key is stored encrypted on your computer and only sent to that provider.
 - Logging out of Dume removes your keys and sign-ins from it. Have them ready for when you log back in.
-- To stop using one sooner, click the trash icon (**Remove**) next to it in **Settings → AI providers**. To cancel the key itself, delete it on the provider's website.
+- To stop using one sooner, click **Remove…** next to it in **Settings → AI models**. Chats and local routines that use its models stop working until you add it again. To cancel the key itself, delete it on the provider's website.
 
 ## If your key or model doesn't work
 
@@ -111,13 +111,13 @@ If the page says using your own API keys is turned off, your saved keys are kept
   <Accordion title="The key was rejected">
     Copy the whole key again, without spaces. Then check on the provider's website that the key is active and that billing is set up.
   </Accordion>
-  <Accordion title="The key shows as Not verified">
-    Dume couldn't confirm it, for example because the provider didn't answer. Click **Test** to try again.
+  <Accordion title="There's a Check button next to my key">
+    Dume couldn't confirm it, for example because the provider didn't answer. Click **Check** to try again.
   </Accordion>
   <Accordion title="The models aren't in the picker">
-    Check that the provider is listed under **Your keys**. If one model is missing, look under **Show hidden models** in the picker.
+    Check that the provider is listed under **Your own API keys**. If one model is missing, look under **Show hidden models** in the picker.
   </Accordion>
-  <Accordion title="A custom endpoint won't connect">
+  <Accordion title="My own server won't connect">
     Make sure the app running the model is open and that the address starts with `http://` or `https://`.
   </Accordion>
 </AccordionGroup>
